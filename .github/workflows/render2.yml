@@ -1,0 +1,72 @@
+name: 会話劇の動画を生成
+
+on:
+  push:
+    branches: [main]
+    paths: ["projects/**/episode.json"]
+  workflow_dispatch:
+    inputs:
+      episodes:
+        description: "エピソードのフォルダ（複数はスペース区切り。例: projects/shinigami/episodes/s01-sleep-trailer）"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    services:
+      voicevox:
+        image: voicevox/voicevox_engine:cpu-latest
+        ports:
+          - 50021:50021
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 2
+
+      - name: 準備
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ffmpeg fonts-noto-cjk
+          pip install pillow
+
+      - name: VOICEVOX の起動を待つ
+        run: |
+          for i in $(seq 1 60); do
+            curl -sf http://localhost:50021/version && exit 0
+            sleep 5
+          done
+          exit 1
+
+      - name: 対象のエピソードを決める
+        id: target
+        env:
+          INPUT_EPISODES: ${{ github.event.inputs.episodes }}
+        run: |
+          if [ -n "$INPUT_EPISODES" ]; then
+            dirs="$INPUT_EPISODES"
+          else
+            dirs=$(git diff --name-only HEAD^ HEAD -- 'projects/*/episodes/*/episode.json' | xargs -r -n1 dirname | sort -u | tr '\n' ' ')
+          fi
+          echo "dirs=$dirs" >> "$GITHUB_OUTPUT"
+
+      - name: 動画を生成
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          DIRS: ${{ steps.target.outputs.dirs }}
+        run: |
+          for d in $DIRS; do
+            python pipeline/render_v2.py "$d"
+          done
+
+      - name: 動画をアップロード
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: videos
+          path: |
+            projects/*/episodes/*/video.mp4
+            projects/*/episodes/*/build/*_raw.png
