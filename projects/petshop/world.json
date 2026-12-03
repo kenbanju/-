@@ -1,0 +1,44 @@
+{
+  "title": "人間ペットショップ（仮）",
+  "characters": {
+    "mofu": {
+      "name": "モフ店長",
+      "desc": "クリーム色のふわふわの頭とアンテナ、紫色の触手の体。肉球マークのエプロン。にこにこ笑顔",
+      "ref_url": "https://drive.usercontent.google.com/download?export=download&id=1Z4o2H8VGRajzTLIB_uob8SQD41Fevl5l",
+      "voice": {
+        "speaker": "四国めたん",
+        "style": "ノーマル"
+      },
+      "color": "#F7E6C8"
+    },
+    "kainushi": {
+      "name": "カイヌシさん",
+      "desc": "水色の細身の宇宙人。丸い頭にきょとんとした顔。人間の飼い方マニュアルとリードを持つ",
+      "ref_url": "https://drive.usercontent.google.com/download?export=download&id=1Rh9C7z9YcuVHXmvv_3q5GBjqD_u4LHUC",
+      "voice": {
+        "speaker": "雨晴はう",
+        "style": "ノーマル"
+      },
+      "color": "#CDEFE9"
+    },
+    "masaru": {
+      "name": "まさる",
+      "desc": "紫のパーカーを着たペットの人間。ビーズクッションでだらけている。エナジードリンク",
+      "ref_url": "https://drive.usercontent.google.com/download?export=download&id=196jEOgn2shFwEPqFB6FdpFGdmm9U2L00",
+      "voice": {
+        "speaker": "玄野武宏",
+        "style": "ノーマル"
+      },
+      "color": "#E3D4F5"
+    }
+  },
+  "style": "シンプルな手描き風のゆるいイラスト。太めの黒い輪郭線（少し不均一）、平面的なパステル調の塗り、少ない線、簡単なシルエット。ブサカワでとぼけた表情、左右非対称。汚れ・細かいシワ・リアルな陰影・グロテスクな表現は入れない。背景はシンプル",
+  "narrator": {
+    "name": "",
+    "voice": {
+      "speaker": "剣崎雌雄",
+      "style": "ノーマル"
+    }
+  },
+  "speed": 1.15
+}
