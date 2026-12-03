@@ -233,31 +233,62 @@ def compose_line(scene_png, name, color, text, out_png, size, font, credit):
     base.save(out_png)
 
 
-def compose_endcard(bg_png, title, sub, series, out_png, size, font, credit):
+def compose_card(bg_png, kind, title, sub, series, out_png, size, font, credit):
+    """カード画面。kind: end（続きは本編で）/ title（タイトル）/ point（健康のポイント）"""
     W, H = size
-    base = fit(bg_png, size).filter(ImageFilter.GaussianBlur(14))
-    d = ImageDraw.Draw(base, "RGBA")
-    d.rectangle((0, 0, W, H), fill=(20, 20, 30, 150))
     short = H > W
-    tf = ImageFont.truetype(font, 78 if short else 72)
-    lines = wrap_ja(title, 12 if short else 20)
-    y = int(H * (0.30 if short else 0.25))
-    sf = ImageFont.truetype(font, 44)
-    sw = d.textlength(series, font=sf)
-    d.text(((W - sw) / 2, y - 110), series, font=sf, fill=(255, 220, 120))
-    for line in lines:
-        tw = d.textlength(line, font=tf)
-        d.text(((W - tw) / 2, y), line, font=tf, fill="white", stroke_width=6, stroke_fill=(20, 20, 20))
-        y += int(tf.size * 1.3)
-    bf = ImageFont.truetype(font, 64)
-    bw = d.textlength(sub, font=bf)
-    by = y + 80
-    d.rounded_rectangle(((W - bw) / 2 - 50, by - 20, (W + bw) / 2 + 50, by + 90), radius=50,
-                        fill=(230, 60, 60, 255))
-    bb = d.textbbox((0, 0), sub, font=bf)
-    d.text(((W - bw) / 2, by + 35 - (bb[1] + bb[3]) / 2), sub, font=bf, fill="white")
+    if bg_png:
+        base = fit(bg_png, size).filter(ImageFilter.GaussianBlur(14))
+    else:
+        base = Image.new("RGB", size, (60, 60, 80))
+    d = ImageDraw.Draw(base, "RGBA")
+    if kind == "point":
+        d.rectangle((0, 0, W, H), fill=(255, 250, 240, 170))
+        paras = title.split("\n")
+        many = len(paras) > 1
+        tf = ImageFont.truetype(font, (56 if short else 52) if many else (76 if short else 68))
+        lines = [l for p in paras for l in wrap_ja(p, (15 if short else 26) if many else (11 if short else 18))]
+        lh = int(tf.size * 1.35)
+        ph = lh * len(lines) + 160
+        top = int(H * (0.18 if short else 0.12))
+        panel = (60, top, W - 60, top + ph)
+        d.rounded_rectangle(panel, radius=40, fill=(255, 255, 255, 250), outline=(30, 30, 30, 255), width=8)
+        y = top + 50
+        for line in lines:
+            tw = d.textlength(line, font=tf)
+            d.text(((W - tw) / 2, y), line, font=tf, fill=(30, 30, 30))
+            y += lh
+        if sub:
+            sf = ImageFont.truetype(font, 32)
+            sw = d.textlength(sub, font=sf)
+            d.text(((W - sw) / 2, y + 20), sub, font=sf, fill=(110, 110, 110))
+    else:
+        d.rectangle((0, 0, W, H), fill=(20, 20, 30, 150))
+        tf = ImageFont.truetype(font, 78 if short else 76)
+        lines = wrap_ja(title, 12 if short else 20)
+        y = int(H * (0.30 if short else 0.30))
+        sf = ImageFont.truetype(font, 44)
+        sw = d.textlength(series, font=sf)
+        d.text(((W - sw) / 2, y - 110), series, font=sf, fill=(255, 220, 120))
+        for line in lines:
+            tw = d.textlength(line, font=tf)
+            d.text(((W - tw) / 2, y), line, font=tf, fill="white", stroke_width=6, stroke_fill=(20, 20, 20))
+            y += int(tf.size * 1.3)
+        if sub and kind == "end":
+            bf = ImageFont.truetype(font, 64)
+            bw = d.textlength(sub, font=bf)
+            by = y + 80
+            d.rounded_rectangle(((W - bw) / 2 - 50, by - 20, (W + bw) / 2 + 50, by + 90), radius=50,
+                                fill=(230, 60, 60, 255))
+            bb = d.textbbox((0, 0), sub, font=bf)
+            d.text(((W - bw) / 2, by + 35 - (bb[1] + bb[3]) / 2), sub, font=bf, fill="white")
+        elif sub:
+            bf = ImageFont.truetype(font, 48)
+            bw = d.textlength(sub, font=bf)
+            d.text(((W - bw) / 2, y + 40), sub, font=bf, fill=(255, 255, 255))
     if credit:
-        d.text((30, H - 56), credit, font=ImageFont.truetype(font, 26), fill=(220, 220, 220))
+        d.text((30, H - 56), credit, font=ImageFont.truetype(font, 26),
+               fill=(80, 80, 80) if kind == "point" else (220, 220, 220))
     base.save(out_png)
 
 
@@ -294,8 +325,14 @@ def render(ep_dir, mock):
     for i, sc in enumerate(ep["scenes"], 1):
         log(f"場面 {i}/{len(ep['scenes'])}")
         raw = os.path.join(work, f"s{i:02d}_raw.png")
+        card = sc.get("card")
         if sc.get("endcard"):
-            src = last_img
+            ec = ep["endcard"]
+            card = {"kind": "end", "title": ec["title"], "sub": ec.get("sub", "続きは本編で")}
+        if card:
+            src = os.path.join(work, f"s{i:02d}_card.png")
+            compose_card(last_img, card.get("kind", "title"), card["title"], card.get("sub", ""),
+                         world["title"], src, size, font, credit)
         else:
             refs = [r for r in (fetch_ref(pdir, c, chars[c]) for c in sc.get("chars", [])) if r]
             if not os.path.exists(raw):
@@ -319,13 +356,12 @@ def render(ep_dir, mock):
             who = ln["who"]
             info = narrator if who == "narrator" else chars[who]
             voices.synth(ln["text"], info["voice"], wav, speed)
-            if sc.get("endcard"):
-                ec = ep["endcard"]
-                compose_endcard(src, ec["title"], ec.get("sub", "続きは本編で"), world["title"],
-                                frame, size, font, credit)
+            subtitle = ln.get("sub", ln["text"])
+            if card and not subtitle:
+                Image.open(src).save(frame)
             else:
                 compose_line(src, info.get("name", ""), info.get("color", "#FFE38A"),
-                             ln.get("sub", ln["text"]), frame, size, font, credit)
+                             subtitle, frame, size, font, None if card else credit)
             dur = seconds(wav) + ln.get("pause", 0.15)
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", frame, "-i", wav,
                             "-af", "apad", "-t", f"{dur:.2f}", "-r", "30", "-c:v", "libx264",
