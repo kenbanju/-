@@ -1,0 +1,44 @@
+{
+  "title": "地球人食料化計画（仮）",
+  "characters": {
+    "gurumo": {
+      "name": "グルモ博士",
+      "desc": "緑灰色の大きな頭の宇宙人。つり目でニヤリとした毒舌顔。白衣",
+      "ref_url": "https://drive.usercontent.google.com/download?export=download&id=1BskjCuQeS-lUREtXCt7k57vRj26fS1WT",
+      "voice": {
+        "speaker": "青山龍星",
+        "style": "ノーマル"
+      },
+      "color": "#CFE8DD"
+    },
+    "perorin": {
+      "name": "ペロリン",
+      "desc": "紫色の丸い体の宇宙人。先が黄色い玉の触角2本。大きな口からよだれ。食いしん坊",
+      "ref_url": "https://drive.usercontent.google.com/download?export=download&id=1CvdHwlbey1SU0sUAQVGDvfW9uQjvtE5-",
+      "voice": {
+        "speaker": "ずんだもん",
+        "style": "ノーマル"
+      },
+      "color": "#E3D4F5"
+    },
+    "ningenta": {
+      "name": "ニンゲン太",
+      "desc": "30代の太った男性会社員。ぼさぼさの黒髪、無精ひげ、ワイシャツと青いネクタイ、だらしない",
+      "ref_url": "https://drive.usercontent.google.com/download?export=download&id=1j0uHKJUE9mFro4k9xh6YAKxBiEAUZZL9",
+      "voice": {
+        "speaker": "玄野武宏",
+        "style": "ノーマル"
+      },
+      "color": "#F6D9B8"
+    }
+  },
+  "style": "シンプルな手描き風のゆるいイラスト。太めの黒い輪郭線（少し不均一）、平面的なパステル調の塗り、少ない線、簡単なシルエット。ブサカワでとぼけた表情、左右非対称。汚れ・細かいシワ・リアルな陰影・グロテスクな表現は入れない。背景はシンプル",
+  "narrator": {
+    "name": "",
+    "voice": {
+      "speaker": "剣崎雌雄",
+      "style": "ノーマル"
+    }
+  },
+  "speed": 1.15
+}
