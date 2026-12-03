@@ -1,0 +1,54 @@
+{
+  "title": "死神、過労で倒れる（仮）",
+  "characters": {
+    "shiniga": {
+      "name": "シニガー課長",
+      "desc": "紫の頭巾をかぶったベテラン死神。白いドクロ顔、目の下に濃いクマ、ピンクのネクタイ、鎌を持つ",
+      "ref_url": "https://drive.usercontent.google.com/download?export=download&id=1Vg4lOqyjm9KtcS5x2fNM-hdUJ4FzXTrA",
+      "voice": {
+        "speaker": "玄野武宏",
+        "style": "ノーマル"
+      },
+      "color": "#D9CCEB"
+    },
+    "honeta": {
+      "name": "ホネ田くん",
+      "desc": "白い骸骨の新人死神。黄色いネクタイ。元気で能天気",
+      "ref_url": "https://drive.usercontent.google.com/download?export=download&id=1wtRa0ttiWdpK4DYHeaA0h4EO1WG1UmbQ",
+      "voice": {
+        "speaker": "白上虎太郎",
+        "style": "ノーマル"
+      },
+      "color": "#FFE38A"
+    },
+    "reiko": {
+      "name": "レイ子",
+      "desc": "白い幽霊の事務担当。薄紫の髪、半目の無表情、メモ帳とペン",
+      "ref_url": "https://drive.usercontent.google.com/download?export=download&id=1mh8haLT0YN0Rin30yjYH8nbipQhSnckD",
+      "voice": {
+        "speaker": "冥鳴ひまり",
+        "style": "ノーマル"
+      },
+      "color": "#E6EAF5"
+    },
+    "tanaka": {
+      "name": "田中さん",
+      "desc": "薄毛の中年男性会社員。目の下にクマ、ワイシャツと青いネクタイ、疲れ切った顔",
+      "ref_url": "https://drive.usercontent.google.com/download?export=download&id=1dP-otJpDLaDT8QULXpyDEm-mFZ-_949S",
+      "voice": {
+        "speaker": "青山龍星",
+        "style": "ノーマル"
+      },
+      "color": "#F6D9B8"
+    }
+  },
+  "style": "シンプルな手描き風のゆるいイラスト。太めの黒い輪郭線（少し不均一）、平面的なパステル調の塗り、少ない線、簡単なシルエット。ブサカワでとぼけた表情、左右非対称。汚れ・細かいシワ・リアルな陰影・グロテスクな表現は入れない。背景はシンプル",
+  "narrator": {
+    "name": "",
+    "voice": {
+      "speaker": "剣崎雌雄",
+      "style": "ノーマル"
+    }
+  },
+  "speed": 1.15
+}
