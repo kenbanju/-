@@ -1,0 +1,1155 @@
+{
+  "v": 3,
+  "format": "long",
+  "title": "第1話 人間の4割が、夜ちゃんと寝ていません",
+  "speed": 1,
+  "bgm": "yuru",
+  "bgm_volume": 0.16,
+  "assets": {
+    "fine": {
+      "chars": [
+        "masaru"
+      ],
+      "image": "元気で顔色のいい人間（まさると同じ種類の人間）が、にっこり立っている"
+    },
+    "tired": {
+      "chars": [
+        "masaru"
+      ],
+      "image": "寝不足でボロボロの人間（まさると同じ種類の人間）。目の下に濃いクマ、髪ぼさぼさ、ふらふら"
+    }
+  },
+  "scenes": [
+    {
+      "chars": [
+        "masaru"
+      ],
+      "image": "真っ暗な部屋。ビーズクッションに埋もれたまさるの顔だけが、スマホの青白い光に照らされている。目はギンギン。床にエナジードリンクの空き缶が3本",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "",
+          "pause": 0.6,
+          "telop": "深夜2時30分",
+          "telop_style": "label",
+          "se": "pi"
+        },
+        {
+          "who": "narrator",
+          "text": "人間。昼行性の生き物である。",
+          "shot": {
+            "zoom": 1,
+            "focus": "center",
+            "move": "in"
+          }
+        },
+        {
+          "who": "masaru",
+          "text": "……あと1本だけ。",
+          "shot": {
+            "zoom": 1.5,
+            "focus": "center",
+            "move": "in"
+          }
+        },
+        {
+          "who": "narrator",
+          "text": "本日、5回目の『あと1本だけ』。",
+          "telop": "本日5回目",
+          "se": "pon"
+        }
+      ],
+      "id": "night"
+    },
+    {
+      "infographic": {
+        "type": "grid",
+        "total": 10,
+        "hit": 4,
+        "cols": 5,
+        "base": "fine",
+        "hit_img": "tired",
+        "title": "人間10匹のうち、約4匹は6時間未満しか寝ていない",
+        "note": "出典：厚生労働省「令和元年 国民健康・栄養調査」（20歳以上）"
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "そして、この生き物の約4割は、毎晩6時間も眠っていない。",
+          "telop": "約4割",
+          "telop_style": "num",
+          "se": "don"
+        }
+      ]
+    },
+    {
+      "chars": [
+        "mofu",
+        "kainushi"
+      ],
+      "image": "人間専門ペットショップの店内。カウンターの向こうでモフ店長が無表情で立ち、手前でカイヌシさんが身を乗り出して必死に訴えている。カイヌシさんの手にはまさるの写真",
+      "lines": [
+        {
+          "who": "kainushi",
+          "text": "店長！うちの人間が、全然寝てくれないんです！",
+          "shot": {
+            "zoom": 1,
+            "focus": "center",
+            "move": "in"
+          }
+        },
+        {
+          "who": "mofu",
+          "text": "何時に寝ますか？",
+          "shot": {
+            "zoom": 1.6,
+            "focus": "left",
+            "move": "none"
+          }
+        },
+        {
+          "who": "kainushi",
+          "text": "深夜2時半です。",
+          "shot": {
+            "zoom": 1.6,
+            "focus": "right",
+            "move": "none"
+          }
+        },
+        {
+          "who": "mofu",
+          "text": "夜行性の個体を購入されたんですか？",
+          "shot": {
+            "zoom": 1.8,
+            "focus": "left",
+            "move": "none"
+          },
+          "se": "pon"
+        },
+        {
+          "who": "kainushi",
+          "text": "普通の人間です！",
+          "shot": {
+            "zoom": 1.6,
+            "focus": "right",
+            "move": "none"
+          }
+        },
+        {
+          "who": "mofu",
+          "text": "寝る前は何を？",
+          "shot": {
+            "zoom": 1,
+            "focus": "center",
+            "move": "in"
+          }
+        },
+        {
+          "who": "kainushi",
+          "text": "スマホを見ながら、エナジードリンクを……。"
+        },
+        {
+          "who": "mofu",
+          "text": "寝かせる気あります？",
+          "shot": {
+            "zoom": 1.8,
+            "focus": "left",
+            "move": "none"
+          },
+          "telop": "寝かせる気あります？",
+          "se": "don"
+        }
+      ],
+      "id": "shop"
+    },
+    {
+      "chars": [
+        "masaru"
+      ],
+      "image": "夜の部屋。まさるが寝転がってスマホを見ながら、満足そうに独り言を言っている。スマホの画面にはネコ",
+      "lines": [
+        {
+          "who": "masaru",
+          "text": "……昨日は、ネコの動画が豊作だった。",
+          "shot": {
+            "zoom": 1.3,
+            "focus": "center",
+            "move": "in"
+          }
+        },
+        {
+          "who": "mofu",
+          "text": "知りません。",
+          "telop": "知りません",
+          "se": "suka"
+        }
+      ],
+      "id": "cat"
+    },
+    {
+      "card": {
+        "kind": "title",
+        "title": "人間の4割が、夜ちゃんと寝ていません",
+        "sub": "第1編 眠れない人間｜Day1〜10"
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "",
+          "pause": 2.2,
+          "sub": "",
+          "se": "chan"
+        }
+      ]
+    },
+    {
+      "reuse": "shop",
+      "lines": [
+        {
+          "who": "mofu",
+          "text": "ひとつ、人間について大事なことを教えます。",
+          "shot": {
+            "zoom": 1.6,
+            "focus": "left",
+            "move": "in"
+          }
+        },
+        {
+          "who": "mofu",
+          "text": "人間は、自分が寝不足だと、あまり気づけない生き物です。",
+          "shot": {
+            "zoom": 1.8,
+            "focus": "left",
+            "move": "none"
+          },
+          "telop": "寝不足は自分で気づきにくい"
+        },
+        {
+          "who": "kainushi",
+          "text": "いやいや、さすがに気づきますよ。眠いんだから。",
+          "shot": {
+            "zoom": 1.6,
+            "focus": "right",
+            "move": "none"
+          }
+        }
+      ]
+    },
+    {
+      "chars": [
+        "mofu"
+      ],
+      "image": "研究室風のボードの前でモフ店長が指し棒を持っている。ボードには、横に並んだ2本の温度計のようなメーターの絵（左は少しだけ上がっている、右は大きく上がっている）",
+      "lines": [
+        {
+          "who": "mofu",
+          "text": "アメリカで、こんな実験がありました。大人の人間を、毎晩6時間しか寝床にいられない生活にして、2週間。",
+          "shot": {
+            "zoom": 1,
+            "focus": "center",
+            "move": "in"
+          }
+        },
+        {
+          "who": "mofu",
+          "text": "すると、注意力などの成績は日ごとに下がり続けて、最後は、2晩徹夜したのと同じくらいまで落ちました。",
+          "telop": "6時間×2週間 ≒ 2晩徹夜",
+          "telop_style": "label"
+        },
+        {
+          "who": "mofu",
+          "text": "ところが、本人に『どれくらい眠いか』を聞くと、最初の数日のあとは、ほとんど変わらなかったんです。",
+          "shot": {
+            "zoom": 1.5,
+            "focus": "center",
+            "move": "none"
+          }
+        },
+        {
+          "who": "kainushi",
+          "text": "……つまり？"
+        },
+        {
+          "who": "mofu",
+          "text": "能力はどんどん下がるのに、本人は『まあ、こんなもんか』と慣れてしまう。",
+          "note": "出典：Van Dongen ほか（2003）Sleep誌",
+          "telop": "下がっているのに慣れる",
+          "se": "don"
+        }
+      ],
+      "id": "meter"
+    },
+    {
+      "chars": [
+        "masaru"
+      ],
+      "image": "昼間のリビング。目の下に濃いクマがあるまさるが、ソファで得意げに親指を立てている。よだれのあと",
+      "lines": [
+        {
+          "who": "masaru",
+          "text": "……ぼくは、平気。",
+          "shot": {
+            "zoom": 1.4,
+            "focus": "center",
+            "move": "in"
+          },
+          "se": "kira"
+        },
+        {
+          "who": "mofu",
+          "text": "今のが、典型的な症状です。",
+          "telop": "典型的な症状です",
+          "se": "pon"
+        }
+      ],
+      "id": "heiki"
+    },
+    {
+      "chars": [
+        "masaru"
+      ],
+      "image": "深夜1時の部屋。まさるが顔を赤くして、体をふらふら揺らしながらスマホを見ている。お酒は飲んでいない。時計は1時",
+      "lines": [
+        {
+          "who": "mofu",
+          "text": "もうひとつ。17時間から19時間ほど起き続けたあとの人間は、一部のテストで、お酒を少し飲んだときと同じか、それより悪い成績になった、という研究もあります。",
+          "note": "出典：Williamson & Feyer（2000）"
+        },
+        {
+          "who": "kainushi",
+          "text": "まさる、朝7時に起きて、夜中の1時まで起きてるから……",
+          "shot": {
+            "zoom": 1.3,
+            "focus": "center",
+            "move": "none"
+          }
+        },
+        {
+          "who": "mofu",
+          "text": "18時間。ほろ酔いの個体ですね。",
+          "telop": "しらふで、ほろ酔い",
+          "se": "boyon"
+        },
+        {
+          "who": "masaru",
+          "text": "……ノンアルコールで酔える。お得。",
+          "shot": {
+            "zoom": 1.6,
+            "focus": "center",
+            "move": "none"
+          }
+        },
+        {
+          "who": "mofu",
+          "text": "お得ではありません。さらに起き続けると、もっと多くお酒を飲んだときと同じくらいまで、成績が下がったそうです。"
+        },
+        {
+          "who": "kainushi",
+          "text": "夜中にゲームで負け続けるの、それだったんだ……。",
+          "shot": {
+            "zoom": 1.3,
+            "focus": "center",
+            "move": "none"
+          }
+        }
+      ],
+      "id": "tipsy"
+    },
+    {
+      "infographic": {
+        "type": "bars",
+        "title": "1日の睡眠が6時間未満の人の割合（20歳以上）",
+        "items": [
+          [
+            "男性",
+            37.5
+          ],
+          [
+            "女性",
+            40.6
+          ]
+        ],
+        "max": 100,
+        "unit": "％",
+        "hi": 1,
+        "note": "出典：厚生労働省「令和元年 国民健康・栄養調査」"
+      },
+      "lines": [
+        {
+          "who": "mofu",
+          "text": "国の調査でも、1日の睡眠が6時間未満の人間は、男性で37.5パーセント、女性で40.6パーセントいました。"
+        },
+        {
+          "who": "mofu",
+          "text": "男性の30代から50代、女性の40代と50代では、4割を超えています。",
+          "telop": "働き盛りほど眠れていない",
+          "telop_style": "label"
+        },
+        {
+          "who": "kainushi",
+          "text": "10匹いたら、4匹……。うちは1匹しかいないのに、その1匹が……。"
+        },
+        {
+          "who": "mofu",
+          "text": "確率の問題ではなく、飼い方の問題です。",
+          "se": "pon"
+        }
+      ]
+    },
+    {
+      "reuse": "shop",
+      "lines": [
+        {
+          "who": "kainushi",
+          "text": "でも、うちのまさるは特別にひどいだけで……",
+          "shot": {
+            "zoom": 1.6,
+            "focus": "right",
+            "move": "none"
+          }
+        },
+        {
+          "who": "mofu",
+          "text": "2025年の調査で、20代から50代の女性が『眠りのじゃまになっている』と答えたもの、第1位は何だと思いますか？",
+          "shot": {
+            "zoom": 1.6,
+            "focus": "left",
+            "move": "none"
+          }
+        },
+        {
+          "who": "kainushi",
+          "text": "……仕事、ですか？",
+          "shot": {
+            "zoom": 1.6,
+            "focus": "right",
+            "move": "none"
+          }
+        },
+        {
+          "who": "mofu",
+          "text": "寝る前のスマホやゲームです。",
+          "telop": "第1位：寝る前のスマホ・ゲーム",
+          "se": "don",
+          "note": "出典：厚生労働省「令和7年 国民健康・栄養調査」"
+        },
+        {
+          "who": "mofu",
+          "text": "ちなみに30代から50代の男性の第1位は、仕事でした。"
+        }
+      ]
+    },
+    {
+      "chars": [
+        "kainushi",
+        "mofu"
+      ],
+      "image": "カイヌシさんが自分のスマホを背中に隠して、目をそらして冷や汗をかいている。モフ店長がじっと見ている",
+      "lines": [
+        {
+          "who": "mofu",
+          "text": "……カイヌシさん。昨日は何時に寝ました？",
+          "shot": {
+            "zoom": 1,
+            "focus": "center",
+            "move": "in"
+          }
+        },
+        {
+          "who": "kainushi",
+          "text": "……まさるの寝顔を確認してからなので、3時です。",
+          "shot": {
+            "zoom": 1.6,
+            "focus": "left",
+            "move": "none"
+          }
+        },
+        {
+          "who": "mofu",
+          "text": "寝顔の確認、できていませんよね。まさるくんは起きていたので。",
+          "se": "pon"
+        },
+        {
+          "who": "kainushi",
+          "text": "……はい。",
+          "pause": 0.6
+        }
+      ],
+      "id": "guilty"
+    },
+    {
+      "reuse": "meter",
+      "lines": [
+        {
+          "who": "mofu",
+          "text": "ついでに、人間の国全体の話もしておきましょう。",
+          "shot": {
+            "zoom": 1,
+            "focus": "center",
+            "move": "in"
+          }
+        },
+        {
+          "who": "mofu",
+          "text": "海外の研究機関の試算では、睡眠不足による仕事の効率の低下や欠勤などによって、日本では1年に最大で約1,380億ドル、日本のGDPの約2.9パーセント分の損失があるとされています。",
+          "telop": "睡眠不足の損失　年間最大 約1,380億ドル",
+          "telop_style": "label",
+          "note": "出典：RAND Europe（2016）「Why sleep matters」"
+        },
+        {
+          "who": "kainushi",
+          "text": "国ごと寝不足……。",
+          "shot": {
+            "zoom": 1.4,
+            "focus": "center",
+            "move": "none"
+          }
+        },
+        {
+          "who": "mofu",
+          "text": "人間は、群れごと寝不足になる珍しい生き物です。",
+          "telop": "群れごと寝不足",
+          "se": "don"
+        }
+      ]
+    },
+    {
+      "reuse": "meter",
+      "lines": [
+        {
+          "who": "kainushi",
+          "text": "じゃあ、何時間寝かせればいいんですか？8時間ですか？",
+          "shot": {
+            "zoom": 1,
+            "focus": "center",
+            "move": "in"
+          }
+        },
+        {
+          "who": "mofu",
+          "text": "国の睡眠ガイドでは、大人はまず6時間以上が目安です。ちょうどいい長さは、だいたい6時間から8時間。",
+          "telop": "大人は6時間以上が目安",
+          "telop_style": "label",
+          "note": "出典：厚生労働省「健康づくりのための睡眠ガイド2023」"
+        },
+        {
+          "who": "mofu",
+          "text": "ただし、必要な時間には個体差があります。だから、時間だけでなく、昼間の様子を見るんです。"
+        },
+        {
+          "who": "mofu",
+          "text": "昼間にひどく眠い。休日に、長く寝だめしてしまう。これは、足りていないサインとされています。"
+        }
+      ]
+    },
+    {
+      "reuse": "heiki",
+      "lines": [
+        {
+          "who": "masaru",
+          "text": "……休日の寝だめは、自分へのご褒美。",
+          "shot": {
+            "zoom": 1.5,
+            "focus": "center",
+            "move": "none"
+          }
+        },
+        {
+          "who": "mofu",
+          "text": "ご褒美ではなく、請求書です。",
+          "telop": "請求書です",
+          "se": "don"
+        },
+        {
+          "who": "masaru",
+          "text": "……じゃあ、6時間寝ればいいなら、朝の7時から逆算して、夜中の1時まで起きてていい。",
+          "shot": {
+            "zoom": 1.5,
+            "focus": "center",
+            "move": "none"
+          }
+        },
+        {
+          "who": "mofu",
+          "text": "逆算の使い方が、間違っています。",
+          "telop": "逆算の使い方",
+          "se": "pon"
+        },
+        {
+          "who": "mofu",
+          "text": "6時間は、あくまで最低ラインの目安です。国のガイドでも、6時間とれば十分とは限らず、昼間の眠気や休めた感じを見ながら、それぞれに必要な時間を探ることが大切だとされています。",
+          "note": "出典：厚生労働省「健康づくりのための睡眠ガイド2023」"
+        }
+      ]
+    },
+    {
+      "chars": [
+        "kainushi"
+      ],
+      "image": "夜のリビング。カイヌシさんがノートパソコンでネット記事を読み、真っ青な顔で口に手を当てている。画面はぼやけて読めない",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Day1、夜。カイヌシさん、ネットで調べる。",
+          "telop": "Day1",
+          "telop_style": "label"
+        },
+        {
+          "who": "kainushi",
+          "text": "『8時間寝ないと、人間は病気になる』……『羊を1万匹数えると、必ず眠れる』……！",
+          "shot": {
+            "zoom": 1.4,
+            "focus": "center",
+            "move": "none"
+          }
+        },
+        {
+          "who": "kainushi",
+          "text": "まさる！今日から10時に寝ます！羊も数えます！",
+          "se": "pi"
+        }
+      ],
+      "id": "net"
+    },
+    {
+      "chars": [
+        "kainushi",
+        "masaru"
+      ],
+      "image": "夜10時の寝室。布団に押し込まれたまさるが目をぱっちり開けている。ベッドの横でカイヌシさんが羊の絵のカードを1枚ずつ見せながら数えている",
+      "lines": [
+        {
+          "who": "kainushi",
+          "text": "羊が1匹、羊が2匹……",
+          "shot": {
+            "zoom": 1,
+            "focus": "center",
+            "move": "in"
+          }
+        },
+        {
+          "who": "narrator",
+          "text": "1時間後。",
+          "telop": "1時間後",
+          "telop_style": "label"
+        },
+        {
+          "who": "kainushi",
+          "text": "羊が……1200匹……。",
+          "shot": {
+            "zoom": 1.6,
+            "focus": "left",
+            "move": "none"
+          }
+        },
+        {
+          "who": "masaru",
+          "text": "……カイヌシさんが、先に寝そう。",
+          "shot": {
+            "zoom": 1.6,
+            "focus": "right",
+            "move": "none"
+          }
+        },
+        {
+          "who": "narrator",
+          "text": "2時間後。まさるの目は、さらにさえていた。",
+          "se": "zun"
+        }
+      ],
+      "id": "sheep"
+    },
+    {
+      "reuse": "night",
+      "lines": [
+        {
+          "who": "masaru",
+          "text": "……眠くないのに寝ろというのは、睡眠への冒涜。",
+          "shot": {
+            "zoom": 1.5,
+            "focus": "center",
+            "move": "none"
+          }
+        },
+        {
+          "who": "mofu",
+          "text": "言い訳の語彙だけは、豊かですね。",
+          "telop": "言い訳だけは一流",
+          "se": "pon"
+        }
+      ]
+    },
+    {
+      "reuse": "shop",
+      "lines": [
+        {
+          "who": "mofu",
+          "text": "まず、ネットの記事は一度閉じてください。",
+          "shot": {
+            "zoom": 1.6,
+            "focus": "left",
+            "move": "none"
+          }
+        },
+        {
+          "who": "mofu",
+          "text": "眠くないうちに寝床に入れても、人間は眠れません。眠れないまま寝床で過ごす時間が長いと、寝床が『眠れない場所』として覚えられてしまうこともあります。"
+        },
+        {
+          "who": "kainushi",
+          "text": "じゃあ、どうすれば……",
+          "shot": {
+            "zoom": 1.6,
+            "focus": "right",
+            "move": "none"
+          }
+        },
+        {
+          "who": "mofu",
+          "text": "最初の10日間は、何も変えません。観察だけします。",
+          "telop": "まずは観察",
+          "telop_style": "label"
+        },
+        {
+          "who": "kainushi",
+          "text": "何も……しない……？",
+          "shot": {
+            "zoom": 1.8,
+            "focus": "right",
+            "move": "none"
+          },
+          "se": "boyon"
+        }
+      ]
+    },
+    {
+      "chars": [
+        "mofu"
+      ],
+      "image": "カウンターの上に置かれた、月の絵が表紙のノート。モフ店長の手がノートを差し出している",
+      "lines": [
+        {
+          "who": "mofu",
+          "text": "睡眠日誌です。何時に寝て、何時に起きて、昼間に眠そうだったか。毎日書いてください。",
+          "shot": {
+            "zoom": 1.2,
+            "focus": "center",
+            "move": "in"
+          }
+        },
+        {
+          "who": "mofu",
+          "text": "人間の睡眠の問題は、まず記録しないと、飼い主も本人も、見誤ります。"
+        }
+      ],
+      "id": "diary"
+    },
+    {
+      "reuse": "cat",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Day3。午前2時40分。観察対象は、ネコの動画を視聴中。",
+          "telop": "Day3",
+          "telop_style": "label",
+          "shot": {
+            "zoom": 1,
+            "focus": "center",
+            "move": "in"
+          }
+        },
+        {
+          "who": "masaru",
+          "text": "……このネコ、昨日のネコと、ちがうネコ。",
+          "shot": {
+            "zoom": 1.5,
+            "focus": "center",
+            "move": "none"
+          }
+        }
+      ]
+    },
+    {
+      "chars": [
+        "kainushi",
+        "masaru"
+      ],
+      "image": "深夜の寝室。カイヌシさんがドアのすき間から懐中電灯で、布団の中のまさるの顔を照らしてのぞき込んでいる。まさるはまぶしそうに目を開けている",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Day5。午前1時。飼い主による、夜間の見回り。",
+          "telop": "Day5",
+          "telop_style": "label"
+        },
+        {
+          "who": "kainushi",
+          "text": "……寝てるかな……。",
+          "shot": {
+            "zoom": 1.5,
+            "focus": "left",
+            "move": "none"
+          }
+        },
+        {
+          "who": "masaru",
+          "text": "……今、起きた。光で。",
+          "shot": {
+            "zoom": 1.6,
+            "focus": "right",
+            "move": "none"
+          },
+          "se": "boyon"
+        },
+        {
+          "who": "mofu",
+          "text": "観察のために、寝ている人間の顔に光を当てないでください。光のお話は、また今度、じっくりします。",
+          "telop": "寝顔に光を当てない"
+        }
+      ],
+      "id": "flash"
+    },
+    {
+      "chars": [
+        "kainushi",
+        "masaru"
+      ],
+      "image": "朝7時の部屋。布団が人の形に丸く盛り上がり、片手だけが出ている。カイヌシさんがノートを持って記録している",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Day6。午前7時50分。起こした回数、8回。",
+          "telop": "Day6",
+          "telop_style": "label"
+        },
+        {
+          "who": "masaru",
+          "text": "……記録しないで。",
+          "shot": {
+            "zoom": 1.6,
+            "focus": "rightbottom",
+            "move": "none"
+          }
+        },
+        {
+          "who": "kainushi",
+          "text": "記録しろって、店長が。",
+          "shot": {
+            "zoom": 1.5,
+            "focus": "left",
+            "move": "none"
+          }
+        }
+      ],
+      "id": "morning"
+    },
+    {
+      "reuse": "morning",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Day7。観察対象から、交渉の申し入れ。",
+          "telop": "Day7",
+          "telop_style": "label",
+          "shot": {
+            "zoom": 1,
+            "focus": "center",
+            "move": "in"
+          }
+        },
+        {
+          "who": "masaru",
+          "text": "……日誌、自分で書くから、夜ふかしは見逃して。",
+          "shot": {
+            "zoom": 1.6,
+            "focus": "rightbottom",
+            "move": "none"
+          }
+        },
+        {
+          "who": "kainushi",
+          "text": "それは、記録の意味がなくなるやつ。",
+          "shot": {
+            "zoom": 1.5,
+            "focus": "left",
+            "move": "none"
+          }
+        },
+        {
+          "who": "masaru",
+          "text": "……ちっ。",
+          "se": "suka"
+        }
+      ]
+    },
+    {
+      "chars": [
+        "masaru"
+      ],
+      "image": "休日の夕方。カーテンの閉まった薄暗い部屋で、まさるがようやく布団から上半身を起こしている。窓のすき間から夕焼け",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Day8。休日。起床、午後4時。",
+          "telop": "Day8 起床16:00",
+          "telop_style": "label"
+        },
+        {
+          "who": "masaru",
+          "text": "……おはよう。"
+        },
+        {
+          "who": "narrator",
+          "text": "この生き物は、休日になると、昼という時間帯を飛ばす習性がある。",
+          "se": "pon"
+        }
+      ]
+    },
+    {
+      "chars": [
+        "masaru"
+      ],
+      "image": "夜、まさるがノートに何かを熱心に書き込んでいる。にやけ顔",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Day9。観察対象が、自ら日誌に記入を始めた。",
+          "telop": "Day9",
+          "telop_style": "label"
+        },
+        {
+          "who": "masaru",
+          "text": "……就寝、3時。理由、ネコが豊作。",
+          "shot": {
+            "zoom": 1.5,
+            "focus": "center",
+            "move": "none"
+          }
+        },
+        {
+          "who": "kainushi",
+          "text": "理由の欄は、ないよ。"
+        }
+      ],
+      "id": "write"
+    },
+    {
+      "chars": [
+        "mofu"
+      ],
+      "image": "ペットショップのカウンター。モフ店長が質問の書かれた紙を1枚読み上げている。後ろの棚に人間用の小さなベッドが並ぶ",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "店長への、よくある質問。",
+          "telop": "よくある質問",
+          "telop_style": "label",
+          "note": "※番組で作成した質問例です"
+        },
+        {
+          "who": "narrator",
+          "text": "『うちの人間は、毎日9時間寝ているのに、昼間もずっと眠そうです』"
+        },
+        {
+          "who": "mofu",
+          "text": "長く寝ても昼間の眠気が強い場合は、眠りの質が下がる病気が隠れていることがあります。"
+        },
+        {
+          "who": "mofu",
+          "text": "代表的なのが、眠っている間に呼吸が何度も止まる、閉塞性睡眠時無呼吸です。大きないびき、強い昼間の眠気があるなら、医療機関に相談してください。",
+          "telop": "9時間寝ても眠い → 医療機関へ",
+          "telop_style": "label",
+          "note": "出典：厚生労働省「健康づくりのための睡眠ガイド2023」"
+        }
+      ],
+      "id": "faq"
+    },
+    {
+      "reuse": "faq",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "『寝ても、疲れがとれた気がしません』"
+        },
+        {
+          "who": "mofu",
+          "text": "それも大事なサインです。2025年の調査では、睡眠で休養がとれていると答えた人は約8割。でも、20代から50代では、74.2パーセントまで下がります。",
+          "telop": "働く世代の約4人に1人は、寝ても回復しない",
+          "telop_style": "label",
+          "note": "出典：厚生労働省「令和7年 国民健康・栄養調査」"
+        },
+        {
+          "who": "mofu",
+          "text": "国は、時間だけでなく、この『休めた感じ』も大事な目安にしています。"
+        }
+      ]
+    },
+    {
+      "infographic": {
+        "type": "bars",
+        "title": "まさるの10日間（平日の平均・物語上の記録）",
+        "items": [
+          [
+            "睡眠時間（時間）",
+            4.7
+          ],
+          [
+            "昼間の居眠り（回）",
+            12
+          ],
+          [
+            "起こした回数（回/日）",
+            6
+          ]
+        ],
+        "max": 12,
+        "unit": "",
+        "note": "※まさるの記録は物語上の設定です"
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Day10。観察結果。",
+          "se": "chan"
+        },
+        {
+          "who": "mofu",
+          "text": "平日の睡眠は、平均で4時間40分ほど。昼間の居眠りは、10日で12回。",
+          "telop": "平均4時間40分",
+          "telop_style": "num"
+        },
+        {
+          "who": "mofu",
+          "text": "休日の起床は午後4時。平日との差は、9時間です。"
+        },
+        {
+          "who": "kainushi",
+          "text": "数字にすると……ひどいですね……。"
+        }
+      ]
+    },
+    {
+      "reuse": "shop",
+      "lines": [
+        {
+          "who": "mofu",
+          "text": "いいえ。これで、やっと飼育が始められます。",
+          "shot": {
+            "zoom": 1.6,
+            "focus": "left",
+            "move": "none"
+          }
+        },
+        {
+          "who": "kainushi",
+          "text": "店長……！",
+          "shot": {
+            "zoom": 1.6,
+            "focus": "right",
+            "move": "none"
+          }
+        },
+        {
+          "who": "kainushi",
+          "text": "ところで、店長は毎日、何時間寝てるんですか？",
+          "shot": {
+            "zoom": 1,
+            "focus": "center",
+            "move": "in"
+          }
+        },
+        {
+          "who": "mofu",
+          "text": "……14時間です。",
+          "shot": {
+            "zoom": 1.8,
+            "focus": "left",
+            "move": "none"
+          },
+          "pause": 0.5
+        },
+        {
+          "who": "kainushi",
+          "text": "寝すぎでは！？",
+          "telop": "店長、寝すぎでは",
+          "se": "boyon"
+        },
+        {
+          "who": "mofu",
+          "text": "私は人間ではないので。",
+          "shot": {
+            "zoom": 1.8,
+            "focus": "left",
+            "move": "none"
+          },
+          "pause": 0.6
+        }
+      ]
+    },
+    {
+      "reuse": "night",
+      "lines": [
+        {
+          "who": "masaru",
+          "text": "……ずるい。",
+          "shot": {
+            "zoom": 1.6,
+            "focus": "center",
+            "move": "none"
+          },
+          "pause": 0.6,
+          "se": "pon"
+        }
+      ]
+    },
+    {
+      "card": {
+        "kind": "point",
+        "title": "本日の飼育メモ\n① 人間の約4割は6時間未満しか寝ていない\n② 寝不足は、本人が一番気づきにくい\n③ 昼間の強い眠気・寝だめは、足りていないサイン\n④ まずは10日間、睡眠日誌で観察する",
+        "sub": "出典：厚生労働省「健康づくりのための睡眠ガイド2023」"
+      },
+      "lines": [
+        {
+          "who": "mofu",
+          "text": "本日の飼育メモです。人間の約4割は、6時間も寝ていません。寝不足は、本人が一番気づきにくい。昼間の眠気と寝だめは、足りていないサイン。まずは10日間、日誌で観察しましょう。",
+          "pause": 0.5
+        }
+      ]
+    },
+    {
+      "chars": [
+        "kainushi",
+        "masaru"
+      ],
+      "image": "夕方5時のリビング。まさるが押し入れの戸のすき間から、気持ちよさそうな寝顔をのぞかせている。カイヌシさんが驚いて指さしている",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "次回。なぜ人間は、夜に眠くならないのか。",
+          "telop": "次回",
+          "telop_style": "label"
+        },
+        {
+          "who": "kainushi",
+          "text": "まさる！？なんで夕方に押し入れで寝てるの！？",
+          "shot": {
+            "zoom": 1.3,
+            "focus": "center",
+            "move": "none"
+          }
+        },
+        {
+          "who": "masaru",
+          "text": "……ここは、眠気の貯金箱。",
+          "shot": {
+            "zoom": 1.6,
+            "focus": "right",
+            "move": "none"
+          },
+          "se": "pon",
+          "pause": 0.8
+        }
+      ]
+    }
+  ]
+}
