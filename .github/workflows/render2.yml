@@ -59,7 +59,7 @@ jobs:
           DIRS: ${{ steps.target.outputs.dirs }}
         run: |
           for d in $DIRS; do
-            python pipeline/render_v2.py "$d"
+            python pipeline/render_v3.py "$d"
           done
 
       - name: 動画をアップロード
