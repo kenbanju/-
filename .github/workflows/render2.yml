@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
 
 jobs:
   render:
@@ -52,6 +53,19 @@ jobs:
             dirs=$(git diff --name-only HEAD^ HEAD -- 'projects/*/episodes/*/episode.json' | xargs -r -n1 dirname | sort -u | tr '\n' ' ')
           fi
           echo "dirs=$dirs" >> "$GITHUB_OUTPUT"
+
+      - name: 前回の画像を取ってくる（使い回し用）
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          DIRS: ${{ steps.target.outputs.dirs }}
+        run: |
+          for d in $DIRS; do
+            run=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1])).get('prev_run',''))" "$d/episode.json")
+            if [ -n "$run" ] && [ ! -d "prev/$run" ]; then
+              gh run download "$run" -n videos -D "prev/$run" || echo "前回の画像を取得できませんでした（新しく生成します）"
+            fi
+          done
 
       - name: 動画を生成
         env:
