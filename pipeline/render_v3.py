@@ -776,6 +776,8 @@ def render(ep_dir, mock):
     last_img = None
     ids = {}
     hud = None
+    t_now = 0.0
+    chapters = []
     prev_root = os.path.join(os.path.dirname(os.path.dirname(pdir)), "prev", str(ep.get("prev_run", "")))
     for i, sc in enumerate(ep["scenes"], 1):
         log(f"場面 {i}/{len(ep['scenes'])}")
@@ -813,6 +815,9 @@ def render(ep_dir, mock):
             last_img = raw
         if sc.get("id"):
             ids[sc["id"]] = src
+        ch_title = sc.get("chapter") or (sc.get("topic") or {}).get("title")
+        if ch_title:
+            chapters.append({"t": round(t_now, 2), "title": ch_title})
         for j, ln in enumerate(sc["lines"], 1):
             tag = f"s{i:02d}_{j:02d}"
             wav = os.path.join(work, f"{tag}.wav")
@@ -876,6 +881,7 @@ def render(ep_dir, mock):
                     "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-c:a", "aac", "-ar", "44100", "-ac", "2", seg])
             subprocess.run(cmd, check=True)
             segments.append(seg)
+            t_now += float(f"{dur:.2f}")
 
     lst = os.path.join(work, "concat.txt")
     with open(lst, "w") as f:
@@ -895,6 +901,9 @@ def render(ep_dir, mock):
     else:
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst,
                         "-c", "copy", out], check=True)
+    if chapters:
+        with open(os.path.join(ep_dir, "chapters.json"), "w", encoding="utf-8") as f:
+            json.dump(chapters, f, ensure_ascii=False, indent=2)
     log(f"完成: {out}（{seconds(out):.1f}秒）")
 
 
