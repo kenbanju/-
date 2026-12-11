@@ -1,0 +1,73 @@
+name: YouTube に予約投稿
+
+# 「会話劇の動画を生成」でできた動画を、YouTube に予約投稿する（公開日時までは非公開）。
+# 必要な Secrets: YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "動画を作ったときの実行番号（Actions の URL の runs/ の後ろの数字）"
+        required: true
+      episode:
+        description: "エピソードのフォルダ（例: projects/petshop/episodes/s1e01-v3）"
+        required: true
+      publish_at:
+        description: "公開日時（例: 2026-12-20T18:00:00+09:00）。空なら非公開のまま上げる"
+        required: false
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: youtube-publish
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: 準備
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends fonts-noto-cjk
+          pip install pillow
+
+      - name: 動画を取ってくる
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN_ID: ${{ github.event.inputs.run_id }}
+          EP: ${{ github.event.inputs.episode }}
+        run: |
+          gh run download "$RUN_ID" -n videos -D art
+          rel="${EP#projects/}"
+          test -f "art/$rel/video.mp4" || { echo "この実行の成果物に $EP の動画がありません"; exit 1; }
+          cp -r "art/$rel/." "$EP/"
+          ls -la "$EP"
+
+      - name: YouTube に予約投稿
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          EP: ${{ github.event.inputs.episode }}
+          PUBLISH_AT: ${{ github.event.inputs.publish_at }}
+        run: |
+          if [ -n "$PUBLISH_AT" ]; then
+            python pipeline/publish_youtube.py "$EP" --publish-at "$PUBLISH_AT"
+          else
+            python pipeline/publish_youtube.py "$EP"
+          fi
+
+      - name: 結果を保存
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: youtube
+          path: |
+            ${{ github.event.inputs.episode }}/youtube.json
+            ${{ github.event.inputs.episode }}/thumbnail.jpg
+            ${{ github.event.inputs.episode }}/youtube_description.txt
