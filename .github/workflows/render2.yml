@@ -76,6 +76,16 @@ jobs:
             python pipeline/render_v3.py "$d"
           done
 
+      - name: YouTube 用の説明文とサムネイルを作る（投稿はしない）
+        env:
+          DIRS: ${{ steps.target.outputs.dirs }}
+        run: |
+          for d in $DIRS; do
+            if [ -f "$d/publish.json" ]; then
+              python pipeline/publish_youtube.py "$d" --dry-run || echo "説明文・サムネイルの作成に失敗しました"
+            fi
+          done
+
       - name: 動画をアップロード
         if: always()
         uses: actions/upload-artifact@v4
@@ -84,3 +94,7 @@ jobs:
           path: |
             projects/*/episodes/*/video.mp4
             projects/*/episodes/*/build/*_raw.png
+            projects/*/episodes/*/build/asset_*.png
+            projects/*/episodes/*/chapters.json
+            projects/*/episodes/*/thumbnail.jpg
+            projects/*/episodes/*/youtube_description.txt
