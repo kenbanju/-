@@ -1,0 +1,51 @@
+{
+  "title": "人間の4割が6時間未満しか寝ていない。でも本人は気づいていない【人間ペットショップ 睡眠編 #1】",
+  "description": "人間専門ペットショップの店長・モフが、夜に寝ない人間「まさる」を100日かけて飼育します。\n第1話は「寝不足の正体」。寝不足は自分で気づけるのか？ 寝不足の人間はどれくらいいるのか？ 何時間寝ればいいのか？\n\n■ もくじ\n{chapters}\n\n■ 人間の取扱説明書（睡眠編）\np.1 寝不足の正体 ← 今回\np.2 眠気の貯金（次回）\np.3 カフェイン／p.4 朝の光／p.5 休日のずれ\np.6 スマホ／p.7 お酒と夜食／p.8 寝室とお風呂\np.9 誤解と病気／p.10 100日の結果\n\n■ 出典\n{sources}\n\n■ ご注意\n・一般的な健康情報の紹介です。診断や治療の代わりにはなりません。強い眠気や大きないびきが続くときは、医療機関に相談してください。\n・まさるの睡眠記録と「よくある質問」は、番組で作った架空のものです。\n・キャラクターはアニメの登場人物で、医師などの専門家ではありません。\n・絵は画像生成AI、声は音声合成で制作しています。\n・音声：{credit}\n\n#睡眠 #寝不足 #人間ペットショップ",
+  "tags": [
+    "睡眠",
+    "寝不足",
+    "睡眠不足",
+    "睡眠時間",
+    "眠れない",
+    "健康",
+    "雑学",
+    "アニメ",
+    "人間ペットショップ"
+  ],
+  "category_id": 27,
+  "contains_synthetic_media": false,
+  "first_chapter": "オープニング",
+  "thumbnail": {
+    "image": "s01_raw.png",
+    "text": "人間の4割が\n寝不足",
+    "hi": 1,
+    "sub": "でも本人は気づいてない",
+    "label": "人間ペットショップ #1"
+  },
+  "sources": [
+    {
+      "title": "厚生労働省「健康づくりのための睡眠ガイド2023」",
+      "url": "https://www.mhlw.go.jp/content/001305530.pdf"
+    },
+    {
+      "title": "令和元年 国民健康・栄養調査の睡眠時間（健康日本21（第三次）推進専門委員会 資料）",
+      "url": "https://www.mhlw.go.jp/content/10904750/001222160.pdf"
+    },
+    {
+      "title": "厚生労働省「令和7年 国民健康・栄養調査結果の概要」",
+      "url": "https://www.mhlw.go.jp/content/10900000/001774559.pdf"
+    },
+    {
+      "title": "Van Dongen ほか（2003）Sleep 26(2):117-126",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12683469/"
+    },
+    {
+      "title": "Williamson & Feyer（2000）Occup Environ Med 57:649-655",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10984335/"
+    },
+    {
+      "title": "RAND Europe（2016）Why sleep matters",
+      "url": "https://www.rand.org/pubs/research_reports/RR1791.html"
+    }
+  ]
+}
