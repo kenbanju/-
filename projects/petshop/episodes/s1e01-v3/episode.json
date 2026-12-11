@@ -60,7 +60,7 @@
         }
       ],
       "id": "night",
-      "prev": "petshop/episodes/s1e01-v2/build/s01_raw.png"
+      "prev": "petshop/episodes/s1e01-v3/build/s01_raw.png"
     },
     {
       "infographic": {
@@ -162,7 +162,7 @@
         }
       ],
       "id": "shop",
-      "prev": "petshop/episodes/s1e01-v2/build/s03_raw.png"
+      "prev": "petshop/episodes/s1e01-v3/build/s03_raw.png"
     },
     {
       "chars": [
@@ -187,7 +187,7 @@
         }
       ],
       "id": "cat",
-      "prev": "petshop/episodes/s1e01-v2/build/s04_raw.png"
+      "prev": "petshop/episodes/s1e01-v3/build/s04_raw.png"
     },
     {
       "card": {
@@ -242,7 +242,8 @@
           }
         }
       ],
-      "id": "torisetsu"
+      "id": "torisetsu",
+      "prev": "petshop/episodes/s1e01-v3/build/s06_raw.png"
     },
     {
       "manual": {
@@ -357,7 +358,8 @@
           "text": "自覚はあるんですね。",
           "se": "pon"
         }
-      ]
+      ],
+      "chapter": "人間の取扱説明書（睡眠編）"
     },
     {
       "manual": {
@@ -490,7 +492,7 @@
         }
       ],
       "id": "meter",
-      "prev": "petshop/episodes/s1e01-v2/build/s07_raw.png"
+      "prev": "petshop/episodes/s1e01-v3/build/s11_raw.png"
     },
     {
       "chars": [
@@ -516,7 +518,7 @@
         }
       ],
       "id": "heiki",
-      "prev": "petshop/episodes/s1e01-v2/build/s08_raw.png"
+      "prev": "petshop/episodes/s1e01-v3/build/s12_raw.png"
     },
     {
       "chars": [
@@ -568,7 +570,7 @@
         }
       ],
       "id": "tipsy",
-      "prev": "petshop/episodes/s1e01-v2/build/s09_raw.png"
+      "prev": "petshop/episodes/s1e01-v3/build/s13_raw.png"
     },
     {
       "topic": {
@@ -713,7 +715,7 @@
         }
       ],
       "id": "guilty",
-      "prev": "petshop/episodes/s1e01-v2/build/s12_raw.png"
+      "prev": "petshop/episodes/s1e01-v3/build/s17_raw.png"
     },
     {
       "reuse": "meter",
@@ -872,7 +874,7 @@
         }
       ],
       "id": "faq",
-      "prev": "petshop/episodes/s1e01-v2/build/s27_raw.png"
+      "prev": "petshop/episodes/s1e01-v3/build/s22_raw.png"
     },
     {
       "reuse": "faq",
@@ -937,7 +939,7 @@
         }
       ],
       "id": "net",
-      "prev": "petshop/episodes/s1e01-v2/build/s16_raw.png",
+      "prev": "petshop/episodes/s1e01-v3/build/s25_raw.png",
       "hud": {
         "page": 1,
         "memo": 4,
@@ -992,7 +994,7 @@
         }
       ],
       "id": "sheep",
-      "prev": "petshop/episodes/s1e01-v2/build/s17_raw.png"
+      "prev": "petshop/episodes/s1e01-v3/build/s26_raw.png"
     },
     {
       "reuse": "night",
@@ -1078,7 +1080,7 @@
         }
       ],
       "id": "diary",
-      "prev": "petshop/episodes/s1e01-v2/build/s20_raw.png"
+      "prev": "petshop/episodes/s1e01-v3/build/s29_raw.png"
     },
     {
       "reuse": "cat",
@@ -1146,7 +1148,7 @@
         }
       ],
       "id": "flash",
-      "prev": "petshop/episodes/s1e01-v2/build/s22_raw.png",
+      "prev": "petshop/episodes/s1e01-v3/build/s31_raw.png",
       "hud": {
         "page": 1,
         "memo": 4,
@@ -1185,7 +1187,7 @@
         }
       ],
       "id": "morning",
-      "prev": "petshop/episodes/s1e01-v2/build/s23_raw.png",
+      "prev": "petshop/episodes/s1e01-v3/build/s32_raw.png",
       "hud": {
         "page": 1,
         "memo": 4,
@@ -1258,7 +1260,7 @@
           "se": "pon"
         }
       ],
-      "prev": "petshop/episodes/s1e01-v2/build/s25_raw.png",
+      "prev": "petshop/episodes/s1e01-v3/build/s34_raw.png",
       "hud": {
         "page": 1,
         "memo": 4,
@@ -1291,7 +1293,7 @@
         }
       ],
       "id": "write",
-      "prev": "petshop/episodes/s1e01-v2/build/s26_raw.png",
+      "prev": "petshop/episodes/s1e01-v3/build/s35_raw.png",
       "hud": {
         "page": 1,
         "memo": 4,
@@ -1453,7 +1455,8 @@
           "who": "mofu",
           "text": "本日のメモです。寝不足は、本人がいちばん気づきにくい。人間の約4割は、6時間も寝ていない。大人は6時間以上が目安で、昼間の眠気で判断する。そして、まずは10日間、日誌で観察。"
         }
-      ]
+      ],
+      "chapter": "本日のメモ・次回予告"
     },
     {
       "manual": {
@@ -1630,9 +1633,9 @@
           "pause": 0.8
         }
       ],
-      "prev": "petshop/episodes/s1e01-v2/build/s33_raw.png",
+      "prev": "petshop/episodes/s1e01-v3/build/s42_raw.png",
       "hud": {}
     }
   ],
-  "prev_run": 48480425936
+  "prev_run": 48582526055
 }
