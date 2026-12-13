@@ -1,0 +1,41 @@
+name: YouTube の動画を管理
+
+# 公開予約・再生リストへの追加・削除をまとめて行う（すべて任意。空欄の項目は何もしない）
+on:
+  workflow_dispatch:
+    inputs:
+      schedule:
+        description: "公開予約（例: 動画ID=2026-12-14T20:00:00+09:00 を空白区切りで複数）"
+        required: false
+      playlist:
+        description: "再生リストの名前（完全一致）"
+        required: false
+      pl_ids:
+        description: "再生リストに入れる動画ID（この順番で。空白区切り）"
+        required: false
+      delete:
+        description: "削除する動画ID（元に戻せません。空白区切り）"
+        required: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: youtube-publish
+
+jobs:
+  manage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - name: YouTube を更新
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          SCHEDULE: ${{ github.event.inputs.schedule }}
+          PLAYLIST: ${{ github.event.inputs.playlist }}
+          PL_IDS: ${{ github.event.inputs.pl_ids }}
+          DELETE: ${{ github.event.inputs.delete }}
+        run: python pipeline/yt_manage.py
