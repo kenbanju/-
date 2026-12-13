@@ -1,0 +1,95 @@
+name: サムネと概要欄を作り直す
+
+# publish.json（タイトル・サムネ・概要欄）を変えたときに、動画は作り直さずに
+# サムネイルと概要欄だけを作り直して、Googleドライブの「完成版」に保存する。
+on:
+  push:
+    branches: [main]
+    paths: ["projects/**/publish.json"]
+  workflow_dispatch:
+    inputs:
+      episodes:
+        description: "エピソードのフォルダ（複数はスペース区切り。例: projects/petshop/episodes/s1e02）"
+        required: true
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 2
+
+      - name: 準備
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends fonts-noto-cjk
+          pip install pillow
+
+      - name: 対象のエピソードを決める
+        id: target
+        env:
+          INPUT_EPISODES: ${{ github.event.inputs.episodes }}
+        run: |
+          if [ -n "$INPUT_EPISODES" ]; then
+            dirs="$INPUT_EPISODES"
+          else
+            dirs=$(git diff --name-only HEAD^ HEAD -- 'projects/*/episodes/*/publish.json' | xargs -r -n1 dirname | sort -u | tr '\n' ' ')
+          fi
+          echo "dirs=$dirs" >> "$GITHUB_OUTPUT"
+
+      - name: いちばん新しい動画の絵とチャプターを取ってくる
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          DIRS: ${{ steps.target.outputs.dirs }}
+        run: |
+          runs=$(gh run list -w render2.yml -s success -L 30 --json databaseId -q '.[].databaseId')
+          for d in $DIRS; do
+            rel=${d#projects/}
+            found=""
+            for run in $runs; do
+              rm -rf tmp && mkdir tmp
+              gh run download "$run" -n videos -D tmp >/dev/null 2>&1 || continue
+              if [ -f "tmp/$rel/chapters.json" ]; then
+                mkdir -p "$d/build"
+                cp tmp/$rel/build/*.png "$d/build/" 2>/dev/null || true
+                cp "tmp/$rel/chapters.json" "$d/"
+                echo "$d: 実行番号 $run の動画を使います"
+                found=1
+                break
+              fi
+            done
+            [ -n "$found" ] || echo "$d: 動画が見つかりませんでした"
+          done
+
+      - name: サムネイルと概要欄を作る
+        env:
+          DIRS: ${{ steps.target.outputs.dirs }}
+        run: |
+          for d in $DIRS; do
+            [ -f "$d/chapters.json" ] || continue
+            python pipeline/publish_youtube.py "$d" --dry-run
+            rel=${d#projects/}
+            mkdir -p "out/$rel"
+            cp "$d/thumbnail.jpg" "$d/youtube_description.txt" "out/$rel/"
+          done
+
+      - name: ドライブの「完成版」に保存（同じ名前は差し替え）
+        env:
+          GDRIVE_CLIENT_ID: ${{ secrets.GDRIVE_CLIENT_ID }}
+          GDRIVE_CLIENT_SECRET: ${{ secrets.GDRIVE_CLIENT_SECRET }}
+          GDRIVE_REFRESH_TOKEN: ${{ secrets.GDRIVE_REFRESH_TOKEN }}
+          GDRIVE_FOLDER_ID: ${{ secrets.GDRIVE_FOLDER_ID }}
+        run: python pipeline/upload_drive.py out
+
+      - name: 成果物を残す
+        uses: actions/upload-artifact@v4
+        with:
+          name: package
+          path: out
