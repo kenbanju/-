@@ -5,7 +5,7 @@
  "speed": 1,
  "bgm": "yuru",
  "bgm_volume": 0.16,
- "prev_run": 49111451231,
+ "prev_run": 49127301068,
  "scenes": [
   {
    "chars": [
@@ -53,7 +53,8 @@
       "move": "none"
      }
     }
-   ]
+   ],
+   "prev": "petshop/episodes/s1e03/build/s01_raw.png"
   },
   {
    "chars": [
@@ -137,7 +138,8 @@
       "move": "none"
      }
     }
-   ]
+   ],
+   "prev": "petshop/episodes/s1e03/build/s02_raw.png"
   },
   {
    "card": {
@@ -366,7 +368,8 @@
       "move": "none"
      }
     }
-   ]
+   ],
+   "prev": "petshop/episodes/s1e03/build/s07_raw.png"
   },
   {
    "chars": [
@@ -392,8 +395,17 @@
     {
      "who": "mofu",
      "text": "本当に作った通帳を、使わないでください。"
+    },
+    {
+     "who": "kainushi",
+     "text": "……でも、名義はまさるなので。"
+    },
+    {
+     "who": "mofu",
+     "text": "名義の問題ではありません。"
     }
-   ]
+   ],
+   "prev": "petshop/episodes/s1e03/build/s08_raw.png"
   },
   {
    "topic": {
@@ -535,7 +547,8 @@
       "move": "none"
      }
     }
-   ]
+   ],
+   "prev": "petshop/episodes/s1e03/build/s11_raw.png"
   },
   {
    "topic": {
@@ -652,8 +665,24 @@
     {
      "who": "mofu",
      "text": "時間も、本数も、両方アウトの可能性があります。"
+    },
+    {
+     "who": "masaru",
+     "text": "……じゃあ、朝に3本。"
+    },
+    {
+     "who": "mofu",
+     "text": "1日の合計、と言いました。",
+     "telop": "1日の合計",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
     }
-   ]
+   ],
+   "prev": "petshop/episodes/s1e03/build/s14_raw.png"
   },
   {
    "chars": [
@@ -661,7 +690,7 @@
    ],
    "image": "ペットショップのカウンター。モフ店長が質問の書かれた紙を1枚読み上げている",
    "id": "S15",
-   "prev": "petshop/episodes/s1e01-v3/build/s22_raw.png",
+   "prev": "petshop/episodes/s1e03/build/s15_raw.png",
    "chapter": "店長への、よくある質問",
    "hud": {
     "page": 3,
@@ -835,7 +864,8 @@
       "move": "none"
      }
     }
-   ]
+   ],
+   "prev": "petshop/episodes/s1e03/build/s17_raw.png"
   },
   {
    "chars": [
@@ -896,7 +926,8 @@
       "move": "none"
      }
     }
-   ]
+   ],
+   "prev": "petshop/episodes/s1e03/build/s18_raw.png"
   },
   {
    "chars": [
@@ -965,7 +996,8 @@
       "move": "none"
      }
     }
-   ]
+   ],
+   "prev": "petshop/episodes/s1e03/build/s19_raw.png"
   },
   {
    "chars": [
@@ -1007,8 +1039,24 @@
     {
      "who": "kainushi",
      "text": "水でできてるよ。"
+    },
+    {
+     "who": "masaru",
+     "text": "……じゃあ、6割が水で、残りがカフェイン。"
+    },
+    {
+     "who": "kainushi",
+     "text": "割合の問題じゃないよ。",
+     "telop": "割合の問題じゃない",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
     }
-   ]
+   ],
+   "prev": "petshop/episodes/s1e03/build/s20_raw.png"
   },
   {
    "chars": [
@@ -1070,7 +1118,8 @@
       "move": "none"
      }
     }
-   ]
+   ],
+   "prev": "petshop/episodes/s1e03/build/s21_raw.png"
   },
   {
    "chars": [
@@ -1120,7 +1169,8 @@
       "move": "none"
      }
     }
-   ]
+   ],
+   "prev": "petshop/episodes/s1e03/build/s22_raw.png"
   },
   {
    "card": {
@@ -1268,6 +1318,10 @@
      "se": "mekuri"
     },
     {
+     "who": "kainushi",
+     "text": "まさるのスイッチが……入った……！"
+    },
+    {
      "who": "masaru",
      "text": "……残り、2つ。"
     },
@@ -1333,7 +1387,8 @@
       "move": "none"
      }
     }
-   ]
+   ],
+   "prev": "petshop/episodes/s1e03/build/s25_raw.png"
   },
   {
    "manual": {
@@ -1458,7 +1513,8 @@
       "move": "none"
      }
     }
-   ]
+   ],
+   "prev": "petshop/episodes/s1e03/build/s28_raw.png"
   }
  ]
 }
