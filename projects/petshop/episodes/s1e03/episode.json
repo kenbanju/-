@@ -1,0 +1,1464 @@
+{
+ "v": 3,
+ "format": "long",
+ "title": "第3話 カフェインは、眠気を消さない。隠すだけ",
+ "speed": 1,
+ "bgm": "yuru",
+ "bgm_volume": 0.16,
+ "prev_run": 49111451231,
+ "scenes": [
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "夜9時のリビング。まさるがテーブルに飲み物の缶を3本、ボウリングのピンのように並べて、うっとり眺めている",
+   "id": "S1",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "夜9時",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "人間。昼行性の生き物である。"
+    },
+    {
+     "who": "narrator",
+     "text": "この個体は、夜9時に、眠気の消しゴムを手に取る。"
+    },
+    {
+     "who": "masaru",
+     "text": "……1本目。いただきます。"
+    },
+    {
+     "who": "narrator",
+     "text": "そして、夜中の1時半。"
+    },
+    {
+     "who": "masaru",
+     "text": "……眠くない。不思議。"
+    },
+    {
+     "who": "narrator",
+     "text": "2話連続で、不思議ではない。",
+     "telop": "2話連続で不思議ではない",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "mofu",
+    "kainushi"
+   ],
+   "image": "人間専門ペットショップの店内。カイヌシさんが空き缶の入ったレジ袋を、カウンターにどさっと置いている。モフ店長は無表情",
+   "id": "S2",
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "店長！夕方寝はやめたのに、まだ1時半から早くならないんです！",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "……この空き缶は？",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "まさるの、昨日の分です。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "昨日の分。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "……はい。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "1か月分の証拠品かと思いました。",
+     "telop": "1か月分の証拠品",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……冷蔵庫に、在庫もある。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "在庫の報告は、求めていません。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "card": {
+    "kind": "title",
+    "title": "カフェインは、眠気を消さない。隠すだけ",
+    "sub": "第1編 眠れない人間｜Day21〜30"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 2.2,
+     "sub": "",
+     "se": "chan"
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "map",
+    "title": "人間の取扱説明書　睡眠編",
+    "chapters": [
+     {
+      "name": "序章",
+      "pages": [
+       1
+      ]
+     },
+     {
+      "name": "眠気の貯金",
+      "pages": [
+       2,
+       3
+      ],
+      "switch": false
+     },
+     {
+      "name": "体内時計",
+      "pages": [
+       4,
+       5
+      ],
+      "switch": false
+     },
+     {
+      "name": "おやすみモード",
+      "pages": [
+       6,
+       7,
+       8
+      ],
+      "switch": false
+     },
+     {
+      "name": "終章",
+      "pages": [
+       9,
+       10
+      ]
+     }
+    ],
+    "pages": {
+     "1": {
+      "title": "寝不足の正体",
+      "state": "done"
+     },
+     "2": {
+      "title": "眠気の貯金",
+      "state": "done"
+     },
+     "3": {
+      "title": "カフェイン",
+      "state": "now"
+     },
+     "4": {
+      "title": "朝の光",
+      "state": "lock"
+     },
+     "5": {
+      "title": "休日のずれ",
+      "state": "lock"
+     },
+     "6": {
+      "title": "スマホ",
+      "state": "lock"
+     },
+     "7": {
+      "title": "お酒と夜食",
+      "state": "lock"
+     },
+     "8": {
+      "title": "寝室とお風呂",
+      "state": "lock"
+     },
+     "9": {
+      "title": "誤解と病気",
+      "state": "lock"
+     },
+     "10": {
+      "title": "100日の結果",
+      "state": "lock"
+     }
+    },
+    "progress": "2/10ページ",
+    "caption": "眠気の貯金の章、2ページ目"
+   },
+   "chapter": "人間の取扱説明書 p.3 カフェイン",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "今日は、眠気の貯金の章の、2ページ目です。",
+     "se": "mekuri"
+    },
+    {
+     "who": "mofu",
+     "text": "前回、眠気のもとのひとつに、アデノシンという物質があると言いましたね。"
+    },
+    {
+     "who": "kainushi",
+     "text": "かわいい名前の。"
+    },
+    {
+     "who": "mofu",
+     "text": "そこは覚えていなくていいです。"
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.3　カフェイン",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "カフェインは眠気を消さない。\n感じにくくするだけ",
+      "open": false
+     },
+     {
+      "text": "カフェインは、数時間\nたっても体に残る",
+      "open": false
+     },
+     {
+      "text": "夕方以降は控えめに。\n1日の合計にも注意",
+      "open": false
+     }
+    ]
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "今日のメモは、3つです。",
+     "se": "chan"
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.3　カフェイン",
+    "memo": 1,
+    "of": 3,
+    "title": "カフェインは、眠気を消せる？"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [],
+   "image": "研究室風のボード。前回の眠気の貯金箱（透明な瓶）の絵に、カフェインの缶のキャラクターが布をかぶせて、中身を見えなくしている",
+   "id": "S7",
+   "hud": {
+    "page": 3,
+    "memo": 1,
+    "of": 3
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "カフェインは、このアデノシンの働きをじゃまして、眠気を感じにくくします。",
+     "telop": "眠気を「感じにくく」する",
+     "se": "pon",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "でも、たまった眠気が、消えるわけではありません。"
+    },
+    {
+     "who": "kainushi",
+     "text": "……つまり？"
+    },
+    {
+     "who": "mofu",
+     "text": "通帳の残高に、付せんを貼って、見えなくしているだけです。",
+     "telop": "残高を隠しているだけ",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……見えなければ、ないのと同じ。"
+    },
+    {
+     "who": "mofu",
+     "text": "家計が破綻する人の考え方です。",
+     "telop": "家計が破綻する考え方",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi"
+   ],
+   "image": "カイヌシさんが、自分で作った通帳を開いて、付せんだらけになっているのを見て震えている",
+   "id": "S8",
+   "hud": {
+    "page": 3,
+    "memo": 1,
+    "of": 3
+   },
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "通帳が、付せんだらけ……。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "本当に作った通帳を、使わないでください。"
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.3　カフェイン",
+    "memo": 2,
+    "of": 3,
+    "title": "カフェインは、いつまで残る？"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "infographic": {
+    "type": "bars",
+    "title": "体に残るカフェインのイメージ（半分になるまで5時間の場合）",
+    "items": [
+     [
+      "夜9時（飲んだとき）",
+      100
+     ],
+     [
+      "深夜2時（5時間後）",
+      50
+     ],
+     [
+      "朝7時（10時間後）",
+      25
+     ]
+    ],
+    "max": 100,
+    "unit": "％",
+    "hi": 1,
+    "note": "日本人の成人では半分になるまで約3〜7時間（個人差あり）　出典：厚生労働省「健康づくりのための睡眠ガイド2023」"
+   },
+   "hud": {
+    "page": 3,
+    "memo": 2,
+    "of": 3
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "国の睡眠ガイドによると、日本人の大人では、血液の中のカフェインが半分に減るまで、だいたい3時間から7時間かかるとされています。",
+     "telop": "半分に減るまで　約3〜7時間",
+     "telop_style": "num",
+     "se": "don"
+    },
+    {
+     "who": "mofu",
+     "text": "人によって差がありますが、たとえば5時間だとすると、夜9時に飲んだカフェインは、夜中の2時に、まだ半分残っています。",
+     "telop": "夜9時の1本 → 深夜2時でも半分",
+     "se": "pon"
+    },
+    {
+     "who": "kainushi",
+     "text": "まさるが眠くない時間と、ぴったり……。"
+    },
+    {
+     "who": "masaru",
+     "text": "……半分なら、もう1本飲めば、1本分に戻る。"
+    },
+    {
+     "who": "mofu",
+     "text": "足し算の使い方が、間違っています。",
+     "telop": "足し算の使い方",
+     "se": "pon"
+    }
+   ]
+  },
+  {
+   "chars": [],
+   "image": "寝室で眠る人の絵。満足そうな寝顔だが、横に浮かぶ睡眠のグラフの線は途中で途切れて短い",
+   "id": "S11",
+   "hud": {
+    "page": 3,
+    "memo": 2,
+    "of": 3
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "さらに、こんな実験があります。健康な大人12人に、寝る直前、3時間前、6時間前のどこかで、カフェイン400ミリグラムをとってもらい、カフェインの入っていない日と比べました。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "すると、寝る6時間前にとった日でも、機械で測った睡眠時間は、1時間以上短くなりました。",
+     "telop": "6時間前でも、1時間以上短く",
+     "telop_style": "num",
+     "se": "don",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "ところが、本人たちは、眠りがじゃまされていることに、あまり気づいていませんでした。"
+    },
+    {
+     "who": "kainushi",
+     "text": "また、気づかないやつ……。"
+    },
+    {
+     "who": "mofu",
+     "text": "はい。第1話でもお話しした、人間の得意技です。",
+     "telop": "人間の得意技：気づかない",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……ぼくは、コーヒー飲んでも、すぐ寝られるタイプ。"
+    },
+    {
+     "who": "mofu",
+     "text": "今のが、典型的な症状です。",
+     "telop": "典型的な症状です",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.3　カフェイン",
+    "memo": 3,
+    "of": 3,
+    "title": "どれくらいなら、大丈夫？"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "infographic": {
+    "type": "bars",
+    "title": "100mLあたりのカフェインの量",
+    "items": [
+     [
+      "玉露",
+      160
+     ],
+     [
+      "コーヒー",
+      60
+     ],
+     [
+      "紅茶",
+      30
+     ],
+     [
+      "せん茶",
+      20
+     ]
+    ],
+    "max": 160,
+    "unit": "mg",
+    "hi": 0,
+    "note": "出典：食品安全委員会ファクトシート「食品中のカフェイン」（日本食品標準成分表より）"
+   },
+   "hud": {
+    "page": 3,
+    "memo": 3,
+    "of": 3
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "飲み物ごとのカフェインの量です。100ミリリットルあたりで比べると、コーヒーは60ミリグラム、紅茶は30、せん茶は20。"
+    },
+    {
+     "who": "mofu",
+     "text": "そして、玉露は、160ミリグラムです。",
+     "telop": "玉露：160mg",
+     "telop_style": "num",
+     "se": "don"
+    },
+    {
+     "who": "kainushi",
+     "text": "お茶なのに、コーヒーより多い……！"
+    },
+    {
+     "who": "kainushi",
+     "text": "おばあちゃんの家に泊まると眠れないの、玉露のせいだったんだ……。"
+    },
+    {
+     "who": "mofu",
+     "text": "おばあちゃんの家のせいにするのは、まだ早いです。玉露は、もともと小さな湯のみで少しずつ飲むお茶です。実際にとる量は、1杯の大きさや入れ方で変わります。"
+    },
+    {
+     "who": "mofu",
+     "text": "エナジードリンクなどは製品によって差が大きく、国の資料に載っている製品では、1本あたり36ミリグラムから150ミリグラムほどでした。表示を見てください。",
+     "telop": "エナジードリンクは製品で差が大きい",
+     "se": "pon"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "mofu"
+   ],
+   "image": "カウンターでモフ店長が指を立てている。横に時計の絵があり、夕方から夜の部分に、コーヒーカップに斜線を引いたマーク",
+   "id": "S14",
+   "hud": {
+    "page": 3,
+    "memo": 3,
+    "of": 3
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "国の睡眠ガイドでは、大人は、1日のカフェインの合計が、400ミリグラムを超えないようにすることがすすめられています。そして、夕方以降は、控えめにすることも。",
+     "telop": "大人は1日400mgまで／夕方以降は控えめ",
+     "se": "pon",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "ただし、それより少なくても眠りに影響する人はいます。子どもや妊娠中の人、高齢の人は、さらに控えめに。"
+    },
+    {
+     "who": "kainushi",
+     "text": "まさる、夜9時に、3本……。"
+    },
+    {
+     "who": "mofu",
+     "text": "時間も、本数も、両方アウトの可能性があります。"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "mofu"
+   ],
+   "image": "ペットショップのカウンター。モフ店長が質問の書かれた紙を1枚読み上げている",
+   "id": "S15",
+   "prev": "petshop/episodes/s1e01-v3/build/s22_raw.png",
+   "chapter": "店長への、よくある質問",
+   "hud": {
+    "page": 3,
+    "memo": 3,
+    "of": 3
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "店長への、よくある質問。",
+     "telop": "よくある質問",
+     "se": "pon",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "『眠気覚ましの薬とエナジードリンク、一緒に飲んでも大丈夫ですか？』"
+    },
+    {
+     "who": "mofu",
+     "text": "眠気覚ましの薬にも、カフェインが入っていることがあります。エナジードリンクと重ねると、短い時間にとりすぎてしまうことがあります。",
+     "telop": "重ね飲みに注意",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "全国38の救急病院を調べた研究だけでも、5年間で101人が、カフェインのとりすぎで運ばれていました。多くは、錠剤で一度に大量にとったケースです。"
+    },
+    {
+     "who": "mofu",
+     "text": "薬の説明書を確認して、わからなければ薬剤師に相談してください。大量にとってしまったときは、症状がなくても早めに医療機関や中毒の相談窓口へ。強い動悸や意識がおかしいときは、すぐに救急車を呼んでください。"
+    }
+   ]
+  },
+  {
+   "reuse": "S15",
+   "hud": {
+    "page": 3,
+    "memo": 3,
+    "of": 3
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "『どうしても、昼間に眠いときは？』",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "イギリスの小さな研究で、眠い人に運転のシミュレーターをしてもらい、途中の休憩でカフェインをとってから、15分以内の短い仮眠をとると、カフェインだけの場合よりも、居眠りにつながるミスが少なくなった、という結果があります。",
+     "telop": "カフェイン＋短い仮眠",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "ただし、これはその場しのぎです。寝不足そのものは、なくなりません。眠いときに、無理に運転してはいけません。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "そして、使うなら昼間です。夜にやると、ただの夜ふかしの準備です。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……夜にやったら、ぼくの得意技。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "知りません。",
+     "telop": "知りません",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "mofu",
+    "kainushi"
+   ],
+   "image": "カウンターでモフ店長が指を2本立て、カイヌシさんが真剣にメモを取っている",
+   "id": "S17",
+   "hud": {
+    "page": 3,
+    "memo": 3,
+    "of": 3
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "では、この10日間の飼育です。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "ひとつ。カフェインは、寝たい時間から逆算して、夕方までに。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "ふたつ。夜は、カフェインの入っていない飲み物に置きかえる。急にゼロにすると、頭が痛くなる人もいるので、本数は少しずつ減らします。",
+     "telop": "カフェインは夕方まで／少しずつ減らす",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……逆算は、得意。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "第1話で、間違えていました。",
+     "telop": "逆算の使い方",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi",
+    "masaru"
+   ],
+   "image": "夜8時のリビング。まさるが冷蔵庫の前で缶を持ったまま固まり、カイヌシさんが腕を組んでいる。冷蔵庫に、缶の絵に大きなバツ印をつけた貼り紙",
+   "id": "S18",
+   "chapter": "Day21〜30　飼育記録",
+   "hud": {
+    "page": 3,
+    "memo": 3,
+    "of": 3,
+    "day": 21
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day21　夜8時",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day21。夜8時。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……これは、昼の分の、繰り越し。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "繰り越しは、ありません。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……銀行が、また引き出しを止めた。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "夜、まさるが湯のみで、得意げにお茶をすすっている。小さくて高級そうな急須と、小さな湯のみ",
+   "id": "S19",
+   "hud": {
+    "page": 3,
+    "memo": 3,
+    "of": 3,
+    "day": 22
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day22　夜9時",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day22。夜9時。観察対象、エナジードリンクから、お茶に乗りかえる。"
+    },
+    {
+     "who": "masaru",
+     "text": "……お茶なら、健康。"
+    },
+    {
+     "who": "kainushi",
+     "text": "まさる、それ、玉露。"
+    },
+    {
+     "who": "masaru",
+     "text": "……ちっ。"
+    },
+    {
+     "who": "narrator",
+     "text": "よりによって、今日の表でいちばん強いお茶。",
+     "telop": "よりによって玉露",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……じゃあ、麦茶。"
+    },
+    {
+     "who": "kainushi",
+     "text": "麦茶は、カフェインが入ってないよ。国の睡眠ガイドにも、置きかえの例で出てくる。"
+    },
+    {
+     "who": "masaru",
+     "text": "……やっと、お茶の正解にたどり着いた。",
+     "telop": "お茶の正解",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "昼間のリビング。まさるがこめかみを押さえて、ソファでぐったりしている",
+   "id": "S20",
+   "hud": {
+    "page": 3,
+    "memo": 3,
+    "of": 3,
+    "day": 24
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day24",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day24。本数を半分に減らして3日目。"
+    },
+    {
+     "who": "masaru",
+     "text": "……頭が、ちょっと重い。"
+    },
+    {
+     "who": "kainushi",
+     "text": "店長が言ってたやつだ。少しずつにしようね。"
+    },
+    {
+     "who": "masaru",
+     "text": "……ぼくの体、カフェインでできてた。"
+    },
+    {
+     "who": "kainushi",
+     "text": "水でできてるよ。"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi",
+    "masaru"
+   ],
+   "image": "午後1時半のリビング。まさるがマグカップを飲み干してから、ソファで横になる。カイヌシさんがキッチンタイマーを15分にセットしている",
+   "id": "S21",
+   "hud": {
+    "page": 3,
+    "memo": 3,
+    "of": 3,
+    "day": 26
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day26　午後1時半",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day26。午後1時半。昼間の、正しい使い方の練習。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "飲んで、15分寝て、起きる。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "15分後。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……すっきり。こわい。",
+     "telop": "すっきり。こわい。",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "夜11時半の寝室。部屋は暗め。まさるが布団の中で大きなあくびをしている。枕元に、カフェインの入っていない麦茶のボトル",
+   "id": "S22",
+   "hud": {
+    "page": 3,
+    "memo": 3,
+    "of": 3,
+    "day": 28
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day28　午後11時半",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day28。午後11時半。"
+    },
+    {
+     "who": "masaru",
+     "text": "……ふぁあ。"
+    },
+    {
+     "who": "kainushi",
+     "text": "まさる、日付が変わる前に、あくびした！"
+    },
+    {
+     "who": "masaru",
+     "text": "……ネコの動画、明日にする。"
+    },
+    {
+     "who": "narrator",
+     "text": "この個体が、ネコを明日に回したのは、観察開始以来、初めてである。",
+     "telop": "ネコを明日に回した",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "card": {
+    "kind": "point",
+    "title": "まさるの10日間（Day21〜30）\n夜のカフェイン　1日3本 → 0本\n就寝時刻　1:30 → 0:30",
+    "sub": "※物語上の記録です"
+   },
+   "hud": {
+    "page": 3,
+    "memo": 3,
+    "of": 3,
+    "day": 30
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day30",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day30。観察結果。"
+    },
+    {
+     "who": "mofu",
+     "text": "この10日間で、寝る時間が、1時半から0時半になりましたね。",
+     "telop": "就寝　1:30 → 0:30",
+     "telop_style": "num",
+     "se": "don"
+    },
+    {
+     "who": "mofu",
+     "text": "最初の2時半から、2時間です。"
+    },
+    {
+     "who": "kainushi",
+     "text": "店長……！"
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "map",
+    "title": "人間の取扱説明書　睡眠編",
+    "chapters": [
+     {
+      "name": "序章",
+      "pages": [
+       1
+      ]
+     },
+     {
+      "name": "眠気の貯金",
+      "pages": [
+       2,
+       3
+      ],
+      "switch": true
+     },
+     {
+      "name": "体内時計",
+      "pages": [
+       4,
+       5
+      ],
+      "switch": false
+     },
+     {
+      "name": "おやすみモード",
+      "pages": [
+       6,
+       7,
+       8
+      ],
+      "switch": false
+     },
+     {
+      "name": "終章",
+      "pages": [
+       9,
+       10
+      ]
+     }
+    ],
+    "pages": {
+     "1": {
+      "title": "寝不足の正体",
+      "state": "done"
+     },
+     "2": {
+      "title": "眠気の貯金",
+      "state": "done"
+     },
+     "3": {
+      "title": "カフェイン",
+      "state": "done"
+     },
+     "4": {
+      "title": "朝の光",
+      "state": "next"
+     },
+     "5": {
+      "title": "休日のずれ",
+      "state": "lock"
+     },
+     "6": {
+      "title": "スマホ",
+      "state": "lock"
+     },
+     "7": {
+      "title": "お酒と夜食",
+      "state": "lock"
+     },
+     "8": {
+      "title": "寝室とお風呂",
+      "state": "lock"
+     },
+     "9": {
+      "title": "誤解と病気",
+      "state": "lock"
+     },
+     "10": {
+      "title": "100日の結果",
+      "state": "lock"
+     }
+    },
+    "progress": "3/10ページ",
+    "caption": "まさるのスイッチ：1つ目が点灯"
+   },
+   "hud": {
+    "page": 3,
+    "memo": 3,
+    "of": 3,
+    "day": 30
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "眠気の貯金の章、完成です。1つ目のスイッチが、入りました。",
+     "telop": "スイッチ1　点灯",
+     "telop_style": "num",
+     "se": "mekuri"
+    },
+    {
+     "who": "masaru",
+     "text": "……残り、2つ。"
+    },
+    {
+     "who": "mofu",
+     "text": "はい。体内時計と、おやすみモード。"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "夜のリビング。まさるがお菓子の袋の裏の成分表示を、虫めがねで真剣に読んでいる。床にはお菓子の袋が山積み",
+   "id": "S25",
+   "hud": {
+    "page": 3,
+    "memo": 3,
+    "of": 3,
+    "day": 30
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Day30、夜。観察対象、成分表示を読むようになる。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……このお菓子、カフェイン、ゼロ。"
+    },
+    {
+     "who": "kainushi",
+     "text": "まさる、成長したね！"
+    },
+    {
+     "who": "masaru",
+     "text": "……こっちも、ゼロ。これも、ゼロ。"
+    },
+    {
+     "who": "masaru",
+     "text": "……つまり、10袋いける。",
+     "telop": "10袋いける",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "1つの問題が片づくと、人間は、次の問題を自分で作ります。",
+     "telop": "次の問題を自分で作る",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.3　カフェイン",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "カフェインは眠気を消さない。\n感じにくくするだけ",
+      "open": true
+     },
+     {
+      "text": "カフェインは、数時間\nたっても体に残る",
+      "open": true
+     },
+     {
+      "text": "夕方以降は控えめに。\n1日の合計にも注意",
+      "open": true
+     }
+    ]
+   },
+   "chapter": "本日のメモ・次回予告",
+   "hud": {
+    "page": 3,
+    "memo": 3,
+    "of": 3,
+    "day": 30
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "本日のメモです。カフェインは、眠気を消すのではなく、感じにくくするだけ。カフェインは、数時間たっても体に残る。夕方以降は控えめに、1日の合計にも気をつける。"
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.3　カフェイン",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "カフェインは眠気を消さない。\n感じにくくするだけ",
+      "open": true
+     },
+     {
+      "text": "カフェインは、数時間\nたっても体に残る",
+      "open": true
+     },
+     {
+      "text": "夕方以降は控えめに。\n1日の合計にも注意",
+      "open": true
+     }
+    ],
+    "stamp": "完成"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.3,
+     "sub": "",
+     "se": "stamp"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi",
+    "masaru"
+   ],
+   "image": "朝7時の暗い寝室。カーテンが閉め切られ、まさるが布団にくるまっている。カイヌシさんがカーテンの前で困った顔をしている",
+   "id": "S27",
+   "hud": {},
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "次回。人間は、なぜ朝に起きられないのか。",
+     "telop": "次回",
+     "telop_style": "label",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "まさる、朝だよ。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……まだ、夜。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "カーテン閉めてるからでしょ。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "では、体内時計の章に入りましょう。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  }
+ ]
+}
