@@ -76,7 +76,7 @@ def main(root):
     folder = os.environ["GDRIVE_FOLDER_ID"]
     tok = None
     for dirpath, _, files in os.walk(root):
-        if "video.mp4" not in files:
+        if "video.mp4" not in files and "thumbnail.jpg" not in files:
             continue
         rel = os.path.relpath(dirpath, root)              # 例: petshop/episodes/s1e02
         if not rel.startswith("projects" + os.sep):
@@ -93,7 +93,8 @@ def main(root):
             continue
         base = f"{series}_第{n:02d}話"
         tok = tok or token()
-        upload(tok, folder, os.path.join(dirpath, "video.mp4"), f"{base}.mp4", "video/mp4")
+        if "video.mp4" in files:
+            upload(tok, folder, os.path.join(dirpath, "video.mp4"), f"{base}.mp4", "video/mp4")
         th = os.path.join(dirpath, "thumbnail.jpg")
         if os.path.exists(th):
             upload(tok, folder, th, f"{base}_サムネ.jpg", "image/jpeg")
