@@ -1,0 +1,38 @@
+name: 動画をGoogleドライブに保存
+
+on:
+  workflow_run:
+    workflows: ["会話劇の動画を生成"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "保存したい「会話劇の動画を生成」の実行番号（URLの runs/ のあとの数字）"
+        required: true
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  save:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: 動画を取ってくる
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN_ID: ${{ github.event.inputs.run_id || github.event.workflow_run.id }}
+        run: gh run download "$RUN_ID" -n videos -D out
+
+      - name: ドライブの「完成版」に保存（同じ名前は差し替え）
+        env:
+          GDRIVE_CLIENT_ID: ${{ secrets.GDRIVE_CLIENT_ID }}
+          GDRIVE_CLIENT_SECRET: ${{ secrets.GDRIVE_CLIENT_SECRET }}
+          GDRIVE_REFRESH_TOKEN: ${{ secrets.GDRIVE_REFRESH_TOKEN }}
+          GDRIVE_FOLDER_ID: ${{ secrets.GDRIVE_FOLDER_ID }}
+        run: python pipeline/upload_drive.py out
