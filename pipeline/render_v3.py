@@ -767,6 +767,12 @@ def render(ep_dir, mock):
     assets = {}
     for aname, a in ep.get("assets", {}).items():
         out = os.path.join(work, f"asset_{aname}.png")
+        if ep.get("prev_run") and not os.path.exists(out):
+            pa = os.path.join(os.path.dirname(os.path.dirname(pdir)), "prev", str(ep["prev_run"]),
+                              os.path.relpath(ep_dir, os.path.dirname(pdir)), "build", f"asset_{aname}.png")
+            if os.path.exists(pa):
+                log(f"前回の素材を使い回し: {aname}")
+                Image.open(pa).save(out)
         log(f"素材 {aname}")
         gen(a["image"], a.get("chars", []), out, plain_bg=True)
         assets[aname] = out
