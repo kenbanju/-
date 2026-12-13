@@ -66,15 +66,14 @@ def main():
             raise SystemExit(f"再生リストが見つかりません: {title}（ある再生リスト: {[p['snippet']['title'] for p in pls]}）")
         items = call("GET", "playlistItems", tok, {"part": "snippet", "playlistId": pl["id"], "maxResults": 50})["items"]
         have = {i["snippet"]["resourceId"]["videoId"]: i for i in items}
-        for pos, vid in enumerate(ids):
-            body = {"snippet": {"playlistId": pl["id"], "position": pos,
-                                "resourceId": {"kind": "youtube#video", "videoId": vid}}}
+        # 並び順は再生リストの設定（例：公開日の古い順）に任せる
+        for vid in ids:
             if vid in have:
-                body["id"] = have[vid]["id"]
-                call("PUT", "playlistItems", tok, {"part": "snippet"}, body)
-            else:
-                call("POST", "playlistItems", tok, {"part": "snippet"}, body)
-            lines.append(f"- 再生リスト「{title}」の {pos + 1} 番目: {vid}")
+                lines.append(f"- 再生リスト「{title}」に入っています: {vid}")
+                continue
+            body = {"snippet": {"playlistId": pl["id"], "resourceId": {"kind": "youtube#video", "videoId": vid}}}
+            call("POST", "playlistItems", tok, {"part": "snippet"}, body)
+            lines.append(f"- 再生リスト「{title}」に追加: {vid}")
     for vid in os.environ.get("DELETE", "").split():
         call("DELETE", "videos", tok, {"id": vid})
         lines.append(f"- 削除: {vid}")
