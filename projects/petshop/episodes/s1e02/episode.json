@@ -1,0 +1,1773 @@
+{
+ "v": 3,
+ "format": "long",
+ "title": "第2話 夕方の昼寝が、夜の眠気を食べている",
+ "speed": 1,
+ "bgm": "yuru",
+ "bgm_volume": 0.16,
+ "prev_run": 49111451231,
+ "scenes": [
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "夕方5時のリビング。押し入れの戸が少し開き、中で毛布にくるまったまさるが気持ちよさそうに寝ている。外は夕焼け",
+   "id": "S1",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "夕方5時",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "人間。昼行性の生き物である。"
+    },
+    {
+     "who": "narrator",
+     "text": "ただし、この個体は、夕方に寝る。",
+     "telop": "夕方に寝る",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……すや……。"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "深夜2時の部屋。まさるが布団の上であぐらをかき、目をギンギンにして天井を見ている。時計は2時",
+   "id": "S2",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "同日　深夜2時",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "masaru",
+     "text": "……全然、眠くない。"
+    },
+    {
+     "who": "masaru",
+     "text": "……不思議。"
+    },
+    {
+     "who": "narrator",
+     "text": "不思議ではない。",
+     "telop": "不思議ではない",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "mofu",
+    "kainushi"
+   ],
+   "image": "人間専門ペットショップの店内。カイヌシさんがカウンターに身を乗り出している。手にはぶ厚くなった睡眠日誌。モフ店長は無表情",
+   "id": "S3",
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "店長！日誌、10日間ちゃんと書きました！",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "えらいです。鍋敷きにしていなければ。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "……日誌は、してません。",
+     "telop": "日誌は",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "取扱説明書は、まだ鍋敷きなんですね。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "それより店長、まさるが夕方にばっかり寝るんです。押し入れで。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "押し入れで。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "本人は『眠気の貯金箱』だって言ってます。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "……言い得て妙なのが、腹立たしいですね。",
+     "telop": "言い得て妙",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "card": {
+    "kind": "title",
+    "title": "夕方の昼寝が、夜の眠気を食べている",
+    "sub": "第1編 眠れない人間｜Day11〜20"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 2.2,
+     "sub": "",
+     "se": "chan"
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "map",
+    "title": "人間の取扱説明書　睡眠編",
+    "chapters": [
+     {
+      "name": "序章",
+      "pages": [
+       1
+      ]
+     },
+     {
+      "name": "眠気の貯金",
+      "pages": [
+       2,
+       3
+      ],
+      "switch": false
+     },
+     {
+      "name": "体内時計",
+      "pages": [
+       4,
+       5
+      ],
+      "switch": false
+     },
+     {
+      "name": "おやすみモード",
+      "pages": [
+       6,
+       7,
+       8
+      ],
+      "switch": false
+     },
+     {
+      "name": "終章",
+      "pages": [
+       9,
+       10
+      ]
+     }
+    ],
+    "pages": {
+     "1": {
+      "title": "寝不足の正体",
+      "state": "done"
+     },
+     "2": {
+      "title": "眠気の貯金",
+      "state": "now"
+     },
+     "3": {
+      "title": "カフェイン",
+      "state": "lock"
+     },
+     "4": {
+      "title": "朝の光",
+      "state": "lock"
+     },
+     "5": {
+      "title": "休日のずれ",
+      "state": "lock"
+     },
+     "6": {
+      "title": "スマホ",
+      "state": "lock"
+     },
+     "7": {
+      "title": "お酒と夜食",
+      "state": "lock"
+     },
+     "8": {
+      "title": "寝室とお風呂",
+      "state": "lock"
+     },
+     "9": {
+      "title": "誤解と病気",
+      "state": "lock"
+     },
+     "10": {
+      "title": "100日の結果",
+      "state": "lock"
+     }
+    },
+    "progress": "1/10ページ",
+    "caption": "今日は1つ目のスイッチ：眠気の貯金"
+   },
+   "chapter": "人間の取扱説明書 p.2 眠気の貯金",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "前回、人間が夜に眠るには、3つのスイッチがいると言いました。",
+     "se": "mekuri"
+    },
+    {
+     "who": "mofu",
+     "text": "今日は、1つ目のスイッチ。眠気の貯金です。"
+    },
+    {
+     "who": "masaru",
+     "text": "……貯金なら、得意。夕方に、ちゃんと引き出してる。"
+    },
+    {
+     "who": "mofu",
+     "text": "引き出したら、残高は減ります。",
+     "telop": "残高は減ります",
+     "se": "pon"
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.2　眠気の貯金",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "眠気は、起きている間に\nたまる「貯金」",
+      "open": false
+     },
+     {
+      "text": "夕方の長い昼寝は、\n夜の貯金を使い込む",
+      "open": false
+     },
+     {
+      "text": "昼寝するなら、\n午後の早い時間に、短く",
+      "open": false
+     }
+    ]
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "今日のメモは、3つです。",
+     "se": "chan"
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.2　眠気の貯金",
+    "memo": 1,
+    "of": 3,
+    "title": "眠気は、どこからくる？"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "mofu"
+   ],
+   "image": "研究室風のボードの前でモフ店長が指し棒を持っている。ボードには、朝から夜にかけて水位が上がっていく大きな貯金箱（透明な瓶）の絵",
+   "id": "S8",
+   "hud": {
+    "page": 2,
+    "memo": 1,
+    "of": 3
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "人間は、起きている時間が長くなるほど、眠気がたまっていきます。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "朝から昼、夕方とたまっていって、夜にたっぷりになる。眠ると、その分が減っていきます。この仕組みを、ここでは『眠気の貯金』と呼びましょう。",
+     "telop": "起きている間に、眠気がたまる",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "夜に使うために、昼間ためるんですね。"
+    },
+    {
+     "who": "mofu",
+     "text": "はい。人間の眠気は、夜までためておくほど、ぐっすり眠れる、珍しい貯金です。"
+    },
+    {
+     "who": "mofu",
+     "text": "この眠気のもとのひとつと考えられているのが、アデノシンという物質です。起きている間に脳の中で増えて、眠ると減っていくと考えられています。",
+     "telop": "眠気のもと：アデノシン",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "アデノシン……。かわいい名前。"
+    },
+    {
+     "who": "mofu",
+     "text": "かわいいかどうかは、今回は関係ありません。"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "mofu",
+    "kainushi"
+   ],
+   "image": "カイヌシさんが、豚の形の貯金箱と銀行の通帳を、得意げにカウンターに並べている。モフ店長が冷めた目で見ている",
+   "id": "S9",
+   "hud": {
+    "page": 2,
+    "memo": 1,
+    "of": 3
+   },
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "じゃあ、まさる用に通帳を作ってきます！",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "たとえ話です。",
+     "telop": "たとえ話です",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "……もう、作っちゃいました。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "名義は。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "まさるです。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……残高、いくら？",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "毎日、夕方5時に、ほぼ全額引き出しています。",
+     "telop": "毎日夕方に全額引き出し",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "毎日ですか？",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "毎日です。非常に計画性のない個体です。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……宵越しの眠気は、持たない。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "江戸っ子みたいに言わないでください。",
+     "telop": "江戸っ子みたいに",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.2　眠気の貯金",
+    "memo": 2,
+    "of": 3,
+    "title": "夕方の昼寝は、なぜダメ？"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [],
+   "image": "図解風のイラスト：1日の眠気の貯金のイメージ図。数字や目盛りは入れない。朝から右肩上がりにたまり、夕方5時の昼寝で大きく下がり、そこからまたゆっくりたまるので、深夜2時でも少ししかない",
+   "id": "S11",
+   "note": "※わかりやすくしたイメージ図です",
+   "hud": {
+    "page": 2,
+    "memo": 2,
+    "of": 3
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "まさるくんの1日を、貯金で見てみましょう。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "朝から少しずつためて、夕方5時。ここで2時間寝ると、せっかくためた眠気を、ほとんど使ってしまいます。",
+     "telop": "夕方の昼寝で、使い込み",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "そこから、またためなおし。夜中の2時になっても、まだ少ししかたまっていない。だから眠くないんです。"
+    },
+    {
+     "who": "kainushi",
+     "text": "夜に眠れないのは、夕方に寝てるから……。"
+    },
+    {
+     "who": "masaru",
+     "text": "……夜に眠れないから、夕方に寝てる。"
+    },
+    {
+     "who": "mofu",
+     "text": "どちらが先かは、ニワトリと卵です。ただ、止めやすいのは、夕方の方です。",
+     "telop": "止めやすいのは夕方",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "まさるがソファで、ぬいぐるみを抱えて言い訳をしている。目は半分閉じている",
+   "id": "S12",
+   "hud": {
+    "page": 2,
+    "memo": 2,
+    "of": 3
+   },
+   "lines": [
+    {
+     "who": "masaru",
+     "text": "……夕方のは、昼寝じゃない。目を閉じて、考えごとをしてるだけ。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "何を考えていたんですか？"
+    },
+    {
+     "who": "masaru",
+     "text": "……夢の内容。"
+    },
+    {
+     "who": "mofu",
+     "text": "それを、寝ていると言います。",
+     "telop": "それを寝ていると言います",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi"
+   ],
+   "image": "カイヌシさんが青ざめて、自分の手帳を見つめている",
+   "id": "S13",
+   "hud": {
+    "page": 2,
+    "memo": 2,
+    "of": 3
+   },
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "じゃあ、昼寝は、もう禁止ですか……？",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "いいえ。昼寝そのものが悪いわけではありません。問題は、時間帯と長さです。"
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.2　眠気の貯金",
+    "memo": 3,
+    "of": 3,
+    "title": "上手な昼寝のしかたは？"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [],
+   "image": "飛行機のコックピット。2人のパイロットのうち1人が、席で腕を組んで短く仮眠している。もう1人は操縦している。窓の外は雲",
+   "id": "S15",
+   "hud": {
+    "page": 2,
+    "memo": 3,
+    "of": 3
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "アメリカの航空宇宙局、NASAが、長距離を飛ぶパイロットで調べたことがあります。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "操縦を交代で休めるように、40分の休み時間を用意すると、パイロットは平均で26分ほど眠りました。",
+     "telop": "平均26分の仮眠",
+     "telop_style": "num",
+     "se": "don",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "休んだグループは、休まなかったグループに比べて、反応の速さなどのテストの成績がよく、着陸の前まで、眠気のサインも少なかったそうです。"
+    },
+    {
+     "who": "kainushi",
+     "text": "空の上でも、昼寝……。"
+    },
+    {
+     "who": "masaru",
+     "text": "……ぼくの昼寝も、宇宙レベル。"
+    },
+    {
+     "who": "mofu",
+     "text": "まさるくんは2時間。NASAは26分です。",
+     "telop": "NASA：26分　まさる：2時間",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……ぼくの方が、4倍以上、宇宙。"
+    },
+    {
+     "who": "mofu",
+     "text": "宇宙は、長さで競うものではありません。"
+    }
+   ]
+  },
+  {
+   "chars": [],
+   "image": "ホワイトボードに時計の絵。午後1時〜3時のあたりに丸、夕方5時以降にバツ",
+   "id": "S16",
+   "hud": {
+    "page": 2,
+    "memo": 3,
+    "of": 3
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "国の以前の睡眠指針では、働く世代には、午後の早い時間に、30分以内の短い昼寝が、眠気による作業効率の改善にすすめられていました。",
+     "telop": "午後の早い時間に、30分以内",
+     "telop_style": "num",
+     "se": "don",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "長く寝すぎると、深い眠りに入って、起きたあと、かえってぼんやりしやすくなります。そして、夕方以降に寝ると、夜の眠気が足りなくなります。"
+    },
+    {
+     "who": "kainushi",
+     "text": "早く、短く。"
+    },
+    {
+     "who": "mofu",
+     "text": "はい。昼寝は、つまみ食い。夕方の2時間は、夕飯前のフルコースです。",
+     "telop": "昼寝はつまみ食い",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……フルコース、最高。"
+    },
+    {
+     "who": "mofu",
+     "text": "夜に、おなかがすかなくなります。眠気も同じです。"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi",
+    "masaru"
+   ],
+   "image": "昼間の公園。カイヌシさんが、まぶしそうな顔のまさるを散歩させている。まさるはリードをつけられ、ふらふら",
+   "id": "S17",
+   "hud": {
+    "page": 2,
+    "memo": 3,
+    "of": 3
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "それから、昼間に体を動かすことも、夜の眠りにつながるとされています。昼間の活動が、睡眠の量や質に影響するからです。",
+     "telop": "昼に動くと、夜に眠れる",
+     "se": "pon",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "散歩、行けますね！",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……人間を散歩させる飼い主、はじめて見た。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "ここは、人間専門のペットショップです。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "mofu"
+   ],
+   "image": "ペットショップのカウンター。モフ店長が質問の書かれた紙を1枚読み上げている",
+   "id": "S18",
+   "prev": "petshop/episodes/s1e01-v3/build/s22_raw.png",
+   "chapter": "店長への、よくある質問",
+   "hud": {
+    "page": 2,
+    "memo": 3,
+    "of": 3
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "店長への、よくある質問。",
+     "telop": "よくある質問",
+     "se": "pon",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "『短く昼寝しようとしても、そのまま何時間も寝てしまいます』"
+    },
+    {
+     "who": "mofu",
+     "text": "自分の意思だけで起きようとしないことです。国の睡眠ガイドでも、長い昼寝を避ける工夫として、目覚ましをかける、家族に起こしてもらう、という方法が紹介されています。",
+     "telop": "目覚まし＋起こしてもらう",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "目覚ましは、手の届かないところに置くのがおすすめです。"
+    },
+    {
+     "who": "masaru",
+     "text": "……手の届かないところだと、止めるために、起きなきゃいけない。"
+    },
+    {
+     "who": "mofu",
+     "text": "それが目的です。"
+    }
+   ]
+  },
+  {
+   "reuse": "S18",
+   "hud": {
+    "page": 2,
+    "memo": 3,
+    "of": 3
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "『子どもの人間には、昼寝は必要ですか？』",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "小さい子どもは昼寝をしますが、国の睡眠ガイドでは、4歳から5歳ごろ以降は昼寝の必要性が下がり、昼寝で、かえって夜の寝つきが悪くなることもあるとされています。年齢によって違うので、子どもの様子を見てあげてください。",
+     "telop": "子どもの昼寝は、年齢で変わる",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "mofu",
+    "kainushi"
+   ],
+   "image": "カウンターでモフ店長が指を2本立て、カイヌシさんが真剣にメモを取っている",
+   "id": "S20",
+   "hud": {
+    "page": 2,
+    "memo": 3,
+    "of": 3
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "では、この10日間の飼育です。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "ひとつ。夕方以降の昼寝は、なし。眠くなったら、外を歩くか、立って何かをする。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "ふたつ。どうしても眠いときは、午後の早い時間に、目覚ましをかけて、30分以内。",
+     "telop": "夕方寝なし／昼寝は早く短く",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "ただし、眠気をがまんしたまま、車の運転などはしないでください。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "やってみます！",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……異議申し立て。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "理由は？",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……眠い。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "申し立ての内容が、今回の問題そのものですね。",
+     "telop": "問題そのもの",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi",
+    "masaru"
+   ],
+   "image": "夕方5時のリビング。まさるがソファに倒れ込もうとして、カイヌシさんがソファのクッションを全部取り上げている",
+   "id": "S21",
+   "chapter": "Day11〜20　飼育記録",
+   "hud": {
+    "page": 2,
+    "memo": 3,
+    "of": 3,
+    "day": 11
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day11　夕方5時",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day11。夕方5時。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……ちょっとだけ、寝かせて。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "だめ。眠気は、夜まで貯金します。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……銀行が、引き出しを止めた。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi"
+   ],
+   "image": "夕方、カイヌシさんが押し入れの戸にガムテープでバツ印を貼っている",
+   "id": "S22",
+   "hud": {
+    "page": 2,
+    "memo": 3,
+    "of": 3,
+    "day": 12
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day12",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day12。貯金箱、閉鎖。"
+    },
+    {
+     "who": "kainushi",
+     "text": "押し入れは、封鎖しました。"
+    },
+    {
+     "who": "masaru",
+     "text": "……ひどい。"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "夕方、洗濯かごの中に、まさるが丸まって寝ている。洗濯物が上にかかっている",
+   "id": "S23",
+   "hud": {
+    "page": 2,
+    "memo": 3,
+    "of": 3,
+    "day": 13
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day13　夕方5時半",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day13。夕方5時半。まさる、行方不明。"
+    },
+    {
+     "who": "kainushi",
+     "text": "まさる？どこ？"
+    },
+    {
+     "who": "narrator",
+     "text": "発見場所、洗濯かご。",
+     "telop": "発見場所：洗濯かご",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……ここは、支店。"
+    },
+    {
+     "who": "kainushi",
+     "text": "支店を作らないで。"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi",
+    "masaru"
+   ],
+   "image": "午後1時半のリビング。まさるがソファで横になり、カイヌシさんがキッチンタイマーを持って横に座っている。タイマーは20分",
+   "id": "S24",
+   "hud": {
+    "page": 2,
+    "memo": 3,
+    "of": 3,
+    "day": 15
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day15　午後1時半",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day15。午後1時半。正しい昼寝の練習。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "20分たったら、起こすね。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "20分後。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "まさる、起きて。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……延長で。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "カラオケじゃないよ。",
+     "telop": "延長で",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "延長、2回。合計1時間。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "翌日の午後1時半。部屋のすみの棚の上で目覚まし時計が鳴っている。まさるがソファからしぶしぶ起き上がり、棚まで歩いている",
+   "id": "S24b",
+   "hud": {
+    "page": 2,
+    "memo": 3,
+    "of": 3,
+    "day": 16
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day16　午後1時半",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day16。目覚ましを、手の届かないところへ。"
+    },
+    {
+     "who": "masaru",
+     "text": "……止めに行ったら、目が覚めた。くやしい。"
+    },
+    {
+     "who": "kainushi",
+     "text": "20分で起きられたね！"
+    },
+    {
+     "who": "masaru",
+     "text": "……ちょうどいい。不思議。",
+     "telop": "ちょうどいい",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi",
+    "masaru"
+   ],
+   "image": "夕方の住宅街。カイヌシさんとまさるが並んで歩いている。まさるがあくびをしている",
+   "id": "S25",
+   "hud": {
+    "page": 2,
+    "memo": 3,
+    "of": 3,
+    "day": 17
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day17　夕方6時",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day17。夕方6時。眠気が来たので、散歩に切り替え。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……ふぁあ。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "まさるが、夕方にあくびして、寝なかった！",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "飼い主、感動のあまり、動画を撮る。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……撮らないで。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "夜12時半の寝室。まさるが布団の中で目をこすっている。手元のスマホの画面は暗い",
+   "id": "S26",
+   "hud": {
+    "page": 2,
+    "memo": 3,
+    "of": 3,
+    "day": 18
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day18　午前0時半",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day18。午前0時半。観察対象、初めて『眠い』と申告。"
+    },
+    {
+     "who": "masaru",
+     "text": "……眠い。"
+    },
+    {
+     "who": "kainushi",
+     "text": "まさるが、眠いって言った……！"
+    },
+    {
+     "who": "masaru",
+     "text": "……でも、ネコの動画が、まだ。"
+    },
+    {
+     "who": "narrator",
+     "text": "眠気、ネコに敗北。",
+     "telop": "眠気、ネコに敗北",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "card": {
+    "kind": "point",
+    "title": "まさるの10日間（Day11〜20）\n就寝時刻　2:30 → 1:30\n夕方の昼寝　毎日約2時間 → 0回",
+    "sub": "※物語上の記録です（洗濯かごの1回をのぞく）"
+   },
+   "hud": {
+    "page": 2,
+    "memo": 3,
+    "of": 3,
+    "day": 20
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day20",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day20。観察結果。"
+    },
+    {
+     "who": "mofu",
+     "text": "この10日間で、寝る時間が、2時半から1時半になりましたね。",
+     "telop": "就寝　2:30 → 1:30",
+     "telop_style": "num",
+     "se": "don"
+    },
+    {
+     "who": "kainushi",
+     "text": "1時間も早くなりました！"
+    },
+    {
+     "who": "mofu",
+     "text": "すばらしいです。洗濯かごの1回は、記録から消さないでくださいね。"
+    },
+    {
+     "who": "kainushi",
+     "text": "……消してません。"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "mofu",
+    "kainushi"
+   ],
+   "image": "カウンターでモフ店長がじっとカイヌシさんを見ている。カイヌシさんは目の下にクマを作り、あくびをかみ殺している",
+   "id": "S28",
+   "hud": {
+    "page": 2,
+    "memo": 3,
+    "of": 3,
+    "day": 20
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "ところで、カイヌシさん。この10日間、まさるくんの夕方の見張りをしていましたよね。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "はい！毎日、夕方5時から。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "その間、カイヌシさんは、いつ寝ていましたか。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "……まさるが寝たあと、夜中の2時から……夕方に、ちょっとだけ……。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "飼い主が、夕方に寝ていますね。",
+     "telop": "飼い主が夕方に寝ている",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……支店長。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.2　眠気の貯金",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "眠気は、起きている間に\nたまる「貯金」",
+      "open": true
+     },
+     {
+      "text": "夕方の長い昼寝は、\n夜の貯金を使い込む",
+      "open": true
+     },
+     {
+      "text": "昼寝するなら、\n午後の早い時間に、短く",
+      "open": true
+     }
+    ]
+   },
+   "chapter": "本日のメモ・次回予告",
+   "hud": {
+    "page": 2,
+    "memo": 3,
+    "of": 3,
+    "day": 20
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "本日のメモです。眠気は、起きている間にたまる貯金。夕方の長い昼寝は、夜の貯金を使い込む。昼寝をするなら、午後の早い時間に、短く。"
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.2　眠気の貯金",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "眠気は、起きている間に\nたまる「貯金」",
+      "open": true
+     },
+     {
+      "text": "夕方の長い昼寝は、\n夜の貯金を使い込む",
+      "open": true
+     },
+     {
+      "text": "昼寝するなら、\n午後の早い時間に、短く",
+      "open": true
+     }
+    ],
+    "stamp": "完成"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.3,
+     "sub": "",
+     "se": "stamp"
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "map",
+    "title": "人間の取扱説明書　睡眠編",
+    "chapters": [
+     {
+      "name": "序章",
+      "pages": [
+       1
+      ]
+     },
+     {
+      "name": "眠気の貯金",
+      "pages": [
+       2,
+       3
+      ],
+      "switch": false
+     },
+     {
+      "name": "体内時計",
+      "pages": [
+       4,
+       5
+      ],
+      "switch": false
+     },
+     {
+      "name": "おやすみモード",
+      "pages": [
+       6,
+       7,
+       8
+      ],
+      "switch": false
+     },
+     {
+      "name": "終章",
+      "pages": [
+       9,
+       10
+      ]
+     }
+    ],
+    "pages": {
+     "1": {
+      "title": "寝不足の正体",
+      "state": "done"
+     },
+     "2": {
+      "title": "眠気の貯金",
+      "state": "done"
+     },
+     "3": {
+      "title": "カフェイン",
+      "state": "next"
+     },
+     "4": {
+      "title": "朝の光",
+      "state": "lock"
+     },
+     "5": {
+      "title": "休日のずれ",
+      "state": "lock"
+     },
+     "6": {
+      "title": "スマホ",
+      "state": "lock"
+     },
+     "7": {
+      "title": "お酒と夜食",
+      "state": "lock"
+     },
+     "8": {
+      "title": "寝室とお風呂",
+      "state": "lock"
+     },
+     "9": {
+      "title": "誤解と病気",
+      "state": "lock"
+     },
+     "10": {
+      "title": "100日の結果",
+      "state": "lock"
+     }
+    },
+    "progress": "2/10ページ",
+    "caption": "あと1ページで、1つ目のスイッチ"
+   },
+   "hud": {
+    "page": 2,
+    "memo": 3,
+    "of": 3,
+    "day": 20
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "2ページ目、完成です。残りは8ページ。",
+     "se": "mekuri"
+    },
+    {
+     "who": "kainushi",
+     "text": "1時半まで来たんだから、あとは楽勝ですね！"
+    },
+    {
+     "who": "mofu",
+     "text": "いいえ。まさるくんは、まだ、貯金を隠す道具を持っています。",
+     "telop": "貯金を隠す道具",
+     "se": "pon"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi",
+    "masaru"
+   ],
+   "image": "夜9時のリビング。まさるがエナジードリンクの缶を両手に持ち、得意げに掲げている。カイヌシさんが青ざめている",
+   "id": "S31",
+   "hud": {},
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "次回。人間は、なぜ眠気を消したがるのか。",
+     "telop": "次回",
+     "telop_style": "label",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……これは、眠気の消しゴム。",
+     "shot": {
+      "zoom": 1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "消えていません。隠れているだけです。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  }
+ ]
+}
