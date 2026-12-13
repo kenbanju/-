@@ -1,0 +1,55 @@
+name: 整理（1回だけ使う）
+
+on:
+  workflow_dispatch:
+    inputs:
+      keep_run:
+        description: "残す動画の実行番号"
+        required: true
+        default: "49111451231"
+
+permissions:
+  contents: write
+  actions: write
+  issues: write
+  pull-requests: write
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      KEEP: ${{ github.event.inputs.keep_run }}
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: 使っていないファイルを消す
+        run: |
+          git rm -r --ignore-unmatch \
+            .github/ISSUE_TEMPLATE assets channel.json episodes \
+            pipeline/render.py pipeline/render_v2.py \
+            projects/foodplan projects/shinigami \
+            projects/petshop/episodes/s01-sleep-trailer projects/petshop/episodes/s01e01-sleep \
+            projects/petshop/episodes/s1e01 projects/petshop/episodes/s1e01-v2
+          sed -i "s/\"prev_run\": [0-9]*/\"prev_run\": $KEEP/" projects/petshop/episodes/s1e01-v3/episode.json
+          grep '"prev_run"' projects/petshop/episodes/s1e01-v3/episode.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "[skip ci] 使っていない試作ファイルを削除し、絵の使い回し元を最新の動画にする"
+          git push
+
+      - name: 開いたままの Issue と PR を閉じる
+        run: |
+          for n in $(gh issue list --state open --limit 200 --json number -q '.[].number'); do gh issue close "$n" --reason "not planned"; done
+          for n in $(gh pr list --state open --limit 200 --json number -q '.[].number'); do gh pr close "$n" --delete-branch || gh pr close "$n"; done
+
+      - name: 古い実行履歴と動画を消す
+        run: |
+          for id in $(gh run list --limit 500 --json databaseId -q '.[].databaseId'); do
+            if [ "$id" != "$KEEP" ] && [ "$id" != "${{ github.run_id }}" ]; then
+              gh run delete "$id" || echo "消せませんでした: $id"
+            fi
+          done
+          gh run list --limit 20
