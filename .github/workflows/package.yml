@@ -88,6 +88,24 @@ jobs:
           GDRIVE_FOLDER_ID: ${{ secrets.GDRIVE_FOLDER_ID }}
         run: python pipeline/upload_drive.py out
 
+      - name: 公開済みの動画にも反映（publish.json に youtube_id がある回だけ）
+        env:
+          DIRS: ${{ steps.target.outputs.dirs }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          set -e
+          ready=""
+          for d in $DIRS; do
+            [ -f "$d/youtube_description.txt" ] && ready="$ready $d"
+          done
+          python pipeline/yt_update.py $ready
+          for d in $ready; do
+            rel=${d#projects/}
+            cp "$d"/youtube_before_*.json "out/$rel/" 2>/dev/null || true
+          done
+
       - name: 成果物を残す
         uses: actions/upload-artifact@v4
         with:
