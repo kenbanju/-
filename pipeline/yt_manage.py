@@ -5,6 +5,7 @@
   PLAYLIST   再生リストの名前（完全一致）
   PL_IDS     "動画ID 動画ID ..."  … この順で再生リストに入れる（入っていなければ追加）
   DELETE     "動画ID ..."  … 動画を削除（元に戻せない）
+  PL_RENAME  "今の名前 => 新しい名前"  … 再生リストの名前を変える
 必要な Secrets: YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN
 """
 import json
@@ -74,6 +75,20 @@ def main():
             body = {"snippet": {"playlistId": pl["id"], "resourceId": {"kind": "youtube#video", "videoId": vid}}}
             call("POST", "playlistItems", tok, {"part": "snippet"}, body)
             lines.append(f"- 再生リスト「{title}」に追加: {vid}")
+    ren = os.environ.get("PL_RENAME", "").strip()
+    if ren:
+        if "=>" not in ren:
+            raise SystemExit("PL_RENAME は「今の名前 => 新しい名前」の形で指定してください")
+        a, b = [x.strip() for x in ren.split("=>", 1)]
+        pls = call("GET", "playlists", tok, {"part": "snippet,status", "mine": "true", "maxResults": 50})["items"]
+        pl = next((p for p in pls if p["snippet"]["title"] == a), None)
+        if not pl:
+            raise SystemExit(f"再生リストが見つかりません: {a}（ある再生リスト: {[p['snippet']['title'] for p in pls]}）")
+        sn = {"title": b, "description": pl["snippet"].get("description", "")}
+        if pl["snippet"].get("defaultLanguage"):
+            sn["defaultLanguage"] = pl["snippet"]["defaultLanguage"]
+        call("PUT", "playlists", tok, {"part": "snippet"}, {"id": pl["id"], "snippet": sn})
+        lines.append(f"- 再生リストの名前を変更: {a} → {b}（https://www.youtube.com/playlist?list={pl['id']}）")
     for vid in os.environ.get("DELETE", "").split():
         call("DELETE", "videos", tok, {"id": vid})
         lines.append(f"- 削除: {vid}")
