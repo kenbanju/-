@@ -1,0 +1,111 @@
+{
+ "v": 3,
+ "format": "short",
+ "title": "寝不足なのに 本人は平気？",
+ "headline": "寝不足なのに\n本人は平気？",
+ "speed": 1.05,
+ "bgm": "yuru",
+ "bgm_volume": 0.14,
+ "prev_run": 49126791973,
+ "endcard": {
+  "title": "本編：毎日6時間睡眠で足りてる？",
+  "sub": "続きは本編で"
+ },
+ "scenes": [
+  {
+   "id": "A",
+   "image": "昼間のリビング。目の下に濃いクマがあるまさるが、ソファで得意げに親指を立てている",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e01-v3/build/s12_raw.png",
+   "lines": [
+    {
+     "who": "masaru",
+     "text": "……ぼくは、平気。"
+    },
+    {
+     "who": "mofu",
+     "text": "寝不足の人間ほど、そう言います。",
+     "telop": "典型的な症状です"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "image": "研究室風のボードの前でモフ店長が指し棒を持っている",
+   "chars": [
+    "mofu"
+   ],
+   "prev": "petshop/episodes/s1e01-v3/build/s11_raw.png",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "アメリカの実験で、大人の人間を、毎晩6時間しか寝床にいられない生活にして、2週間。"
+    },
+    {
+     "who": "mofu",
+     "text": "注意力のテストの成績は下がり続けて、1晩徹夜したのと同じくらいまで落ちました。",
+     "telop": "6時間×2週間\n＝徹夜1晩並み",
+     "telop_style": "num"
+    },
+    {
+     "who": "mofu",
+     "text": "ところが、本人の眠気の感じ方は、それほど強くなりませんでした。",
+     "telop": "本人は、気づきにくい"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "image": "真っ暗な部屋。スマホの光に照らされるまさる",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e01-v3/build/s01_raw.png",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "つまり、寝不足は、自分では気づきにくい。"
+    },
+    {
+     "who": "masaru",
+     "text": "……あと1本だけ。"
+    },
+    {
+     "who": "narrator",
+     "text": "本日、5回目。"
+    }
+   ]
+  },
+  {
+   "reuse": "A",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "必要な睡眠時間には個人差があります。昼間の眠気が強いなら、まず睡眠時間を見直してください。"
+    },
+    {
+     "who": "masaru",
+     "text": "……ぼくは、平気。"
+    },
+    {
+     "who": "mofu",
+     "text": "今のが、症状です。",
+     "telop": "今のが、症状です"
+    }
+   ]
+  },
+  {
+   "endcard": true,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 2.2,
+     "sub": ""
+    }
+   ]
+  }
+ ]
+}
