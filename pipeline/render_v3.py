@@ -206,6 +206,27 @@ def fit(src, size):
     return base
 
 
+def vertical_frame(src, out_png, size, font, headline=""):
+    """ショート用：横長の絵を縦長の画面に置く（上に見出し、まんなかに絵、下に字幕の場所）。"""
+    W, H = size
+    im = Image.open(src).convert("RGB")
+    bg = fit(src, size).filter(ImageFilter.GaussianBlur(28))
+    bg = Image.blend(bg, Image.new("RGB", size, (20, 16, 30)), 0.55)
+    ih = int(im.height * W / im.width)
+    y0 = int(H * 0.31)
+    bg.paste(im.resize((W, ih), Image.LANCZOS), (0, y0))
+    if headline:
+        d = ImageDraw.Draw(bg)
+        hf = _ft(font, 84)
+        lines = [l for p in headline.split("\n") for l in wrap_ja(p, 11)]
+        y = y0 - 40 - int(hf.size * 1.2) * len(lines)
+        for ln in lines:
+            tw = d.textlength(ln, font=hf)
+            d.text(((W - tw) / 2, y), ln, font=hf, fill=(255, 255, 255), stroke_width=10, stroke_fill=(30, 20, 40))
+            y += int(hf.size * 1.2)
+    bg.save(out_png)
+
+
 def compose_card(bg_png, kind, title, sub, series, out_png, size, font, credit):
     """カード画面。kind: end（続きは本編で）/ title（タイトル）/ point（健康のポイント）"""
     W, H = size
@@ -819,6 +840,12 @@ def render(ep_dir, mock):
             gen(sc["image"], sc.get("chars", []), raw)
             src = raw
             last_img = raw
+            if H > W:
+                with Image.open(raw) as _im:
+                    landscape = _im.width > _im.height
+                if landscape:
+                    src = os.path.join(work, f"s{i:02d}_v.png")
+                    vertical_frame(raw, src, size, font, ep.get("headline", ""))
         if sc.get("id"):
             ids[sc["id"]] = src
         ch_title = sc.get("chapter") or (sc.get("topic") or {}).get("title")
@@ -868,7 +895,7 @@ def render(ep_dir, mock):
                 else:
                     zexpr = "1"
                 vf_in = ["-i", shotp, "-loop", "1", "-i", ovp]
-                filt = (f"[0:v]scale=3840:2160,zoompan=z='{zexpr}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
+                filt = (f"[0:v]scale={W * 2}:{H * 2},zoompan=z='{zexpr}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
                         f":d={frames}:s={W}x{H}:fps=30[bg];[bg][1:v]overlay=0:0:shortest=1,format=yuv420p[v]")
             audio_in = ["-i", wav]
             se = ln.get("se") if fx_on else None

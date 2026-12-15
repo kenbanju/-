@@ -87,11 +87,14 @@ def main(root):
             continue
         pub = json.load(open(pub_path, encoding="utf-8"))
         series = (world_title(rel) or "動画").rstrip("。")
-        n = episode_no(pub, os.path.basename(dirpath))
-        if n is None:
-            print(f"話数がわからないので保存しません: {rel}")
-            continue
-        base = f"{series}_第{n:02d}話"
+        if pub.get("short_no"):
+            base = f"{series}_ショート{int(pub['short_no']):02d}"
+        else:
+            n = episode_no(pub, os.path.basename(dirpath))
+            if n is None:
+                print(f"話数がわからないので保存しません: {rel}")
+                continue
+            base = f"{series}_第{n:02d}話"
         tok = tok or token()
         if "video.mp4" in files:
             upload(tok, folder, os.path.join(dirpath, "video.mp4"), f"{base}.mp4", "video/mp4")
