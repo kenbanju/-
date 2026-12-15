@@ -1,0 +1,125 @@
+{
+ "v": 3,
+ "format": "short",
+ "title": "夜9時のカフェイン 深夜2時に半分？",
+ "headline": "夜9時のカフェイン\n深夜2時に半分？",
+ "speed": 1.05,
+ "bgm": "yuru",
+ "bgm_volume": 0.14,
+ "prev_run": 49129261550,
+ "endcard": {
+  "title": "本編：コーヒーは何時まで？",
+  "sub": "続きは本編で"
+ },
+ "scenes": [
+  {
+   "id": "A",
+   "image": "夜9時のリビング。まさるが缶を3本並べて眺めている",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e03/build/s01_raw.png",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "夜9時に飲んだカフェイン。深夜2時に、まだ半分残っているかもしれません。",
+     "telop": "深夜2時でも半分？"
+    },
+    {
+     "who": "masaru",
+     "text": "……1本目。いただきます。"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "image": "研究室風のボード",
+   "chars": [
+    "mofu"
+   ],
+   "prev": "petshop/episodes/s1e03/build/s07_raw.png",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "国の睡眠ガイドによると、日本人の大人では、血液の中のカフェインが半分に減るまで、およそ3時間から7時間。人によって差があります。",
+     "telop": "半分に減るまで\n約3〜7時間",
+     "telop_style": "num"
+    },
+    {
+     "who": "mofu",
+     "text": "たとえば5時間なら、夜9時の1本は、深夜2時でもまだ半分。"
+    },
+    {
+     "who": "masaru",
+     "text": "……半分なら、もう1本飲めば、1本分に戻る。"
+    },
+    {
+     "who": "mofu",
+     "text": "足し算の使い方が、間違っています。",
+     "telop": "足し算の使い方"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "image": "夜、まさるが湯のみでお茶をすすっている",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e03/build/s19_raw.png",
+   "lines": [
+    {
+     "who": "masaru",
+     "text": "……じゃあ、お茶にする。お茶なら、健康。"
+    },
+    {
+     "who": "kainushi",
+     "text": "まさる、それ、玉露。"
+    },
+    {
+     "who": "mofu",
+     "text": "玉露は、100ミリリットルあたりのカフェインが、コーヒーより多いお茶です。",
+     "telop": "玉露160mg／コーヒー60mg"
+    },
+    {
+     "who": "masaru",
+     "text": "……ちっ。"
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "image": "夜11時半の寝室でまさるがあくびをしている",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e03/build/s22_raw.png",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "国の睡眠ガイドでは、夕方以降のカフェインは、控えめにすることがすすめられています。",
+     "telop": "夕方以降は控えめに"
+    },
+    {
+     "who": "masaru",
+     "text": "……じゃあ、麦茶。"
+    },
+    {
+     "who": "mofu",
+     "text": "正解です。"
+    }
+   ]
+  },
+  {
+   "endcard": true,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 2.2,
+     "sub": ""
+    }
+   ]
+  }
+ ]
+}
