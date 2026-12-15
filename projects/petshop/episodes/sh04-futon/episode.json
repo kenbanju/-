@@ -1,0 +1,112 @@
+{
+ "v": 3,
+ "format": "short",
+ "title": "朝の光は浴びたい でも布団は離さない",
+ "headline": "朝の光は浴びたい\nでも布団は離さない",
+ "speed": 1.05,
+ "bgm": "yuru",
+ "bgm_volume": 0.14,
+ "prev_run": 49572893075,
+ "endcard": {
+  "title": "本編：夜の眠りは朝から",
+  "sub": "続きは本編で"
+ },
+ "scenes": [
+  {
+   "id": "A",
+   "image": "朝8時のベランダ。まさるが布団にくるまったままベランダで日なたぼっこ",
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "prev": "petshop/episodes/s1e04/build/s18_raw.png",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "朝8時。人間が、布団ごとベランダに出ている。",
+     "telop": "布団ごと日光浴"
+    },
+    {
+     "who": "masaru",
+     "text": "……光は浴びる。布団は離さない。"
+    },
+    {
+     "who": "kainushi",
+     "text": "干してある布団みたい……。"
+    },
+    {
+     "who": "narrator",
+     "text": "ある意味、両方とも干されている。",
+     "telop": "両方とも干されている"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "image": "目から入った朝日の光が頭の中の時計を合わせるイメージ",
+   "chars": [],
+   "prev": "petshop/episodes/s1e04/build/s08_raw.png",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "朝の光は、体内時計を合わせる大事な合図です。"
+    },
+    {
+     "who": "mofu",
+     "text": "国の睡眠ガイドでは、起きたあとに朝日の強い光を浴びると、体内時計がリセットされて、眠りと目覚めのリズムが整う、とされています。",
+     "telop": "朝の光で\n体内時計をリセット",
+     "telop_style": "num"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "image": "布団の中で懐中電灯をつけるまさる",
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "prev": "petshop/episodes/s1e04/build/s11_raw.png",
+   "lines": [
+    {
+     "who": "masaru",
+     "text": "……布団の中で、光を浴びてる。"
+    },
+    {
+     "who": "kainushi",
+     "text": "それ、懐中電灯。"
+    },
+    {
+     "who": "mofu",
+     "text": "外の光は、くもりの日でも、たいてい部屋の明かりよりずっと明るいです。起きたら、まずカーテンを開けましょう。",
+     "telop": "起きたらカーテンを開ける"
+    }
+   ]
+  },
+  {
+   "reuse": "A",
+   "lines": [
+    {
+     "who": "masaru",
+     "text": "……明日は、敷き布団も持ってくる。"
+    },
+    {
+     "who": "mofu",
+     "text": "布団から、離れてください。",
+     "telop": "布団から離れて"
+    }
+   ]
+  },
+  {
+   "endcard": true,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 2.2,
+     "sub": ""
+    }
+   ]
+  }
+ ]
+}
