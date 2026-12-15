@@ -1,0 +1,111 @@
+{
+ "v": 3,
+ "format": "short",
+ "title": "月曜だけ 重力が強い人へ",
+ "headline": "月曜だけ\n重力が強い人へ",
+ "speed": 1.05,
+ "bgm": "yuru",
+ "bgm_volume": 0.14,
+ "prev_run": 49573101776,
+ "endcard": {
+  "title": "本編：月曜の朝がつらい人へ",
+  "sub": "続きは本編で"
+ },
+ "scenes": [
+  {
+   "id": "A",
+   "image": "月曜の朝、ゾンビのように歩くまさる",
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "prev": "petshop/episodes/s1e05/build/s01_raw.png",
+   "lines": [
+    {
+     "who": "masaru",
+     "text": "……月曜は、重力が強い。"
+    },
+    {
+     "who": "narrator",
+     "text": "重力は、毎日同じである。",
+     "telop": "重力は毎日同じ"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "image": "土曜の昼2時、アイマスクで大の字で寝るまさる",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e05/build/s06_raw.png",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "原因は、2日前。土曜日、昼2時。",
+     "telop": "土曜　昼2時"
+    },
+    {
+     "who": "masaru",
+     "text": "……ハワイは、まだ朝。"
+    },
+    {
+     "who": "narrator",
+     "text": "ハワイは今、前の日の夜7時である。",
+     "telop": "ハワイは前日の夜7時"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "image": "地球儀の上で日本とハワイを行き来するまさるのイメージ",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e05/build/s05_raw.png",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "休日に起きる時間が大きくずれると、月曜に、時差ボケのような状態になることがあります。社会的時差ボケと呼ばれます。",
+     "telop": "休日の大きなずれ\n→時差ボケ状態に？",
+     "telop_style": "num"
+    },
+    {
+     "who": "mofu",
+     "text": "まずは平日に必要な睡眠をとって、休日も、起きる時間を大きくずらさないこと。睡眠をけずってまで早起きする必要はありません。",
+     "telop": "睡眠時間をとって、起きる時間を整える"
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "image": "月曜の朝7時半、自分でカーテンを開けてのびをするまさる",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e05/build/s18_raw.png",
+   "lines": [
+    {
+     "who": "masaru",
+     "text": "……今日の月曜は、ちょっと軽い。"
+    },
+    {
+     "who": "narrator",
+     "text": "重力は、最初から同じである。",
+     "telop": "重力は最初から同じ"
+    }
+   ]
+  },
+  {
+   "endcard": true,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 2.2,
+     "sub": ""
+    }
+   ]
+  }
+ ]
+}
