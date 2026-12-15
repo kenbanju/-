@@ -1,0 +1,1526 @@
+{
+ "v": 3,
+ "format": "long",
+ "title": "第4話 夜に眠くなりたいなら、朝の光",
+ "speed": 1,
+ "bgm": "yuru",
+ "bgm_volume": 0.16,
+ "prev_run": 49129261550,
+ "scenes": [
+  {
+   "chars": [
+    "kainushi",
+    "masaru"
+   ],
+   "image": "朝7時の暗い寝室。カーテンが閉め切られ、まさるが布団にくるまっている。カイヌシさんがカーテンの前で困った顔をしている",
+   "id": "S1",
+   "prev": "petshop/episodes/s1e03/build/s28_raw.png",
+   "chapter": "今日の結論",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "夜にちゃんと眠くなりたいなら、まず、朝の光です。",
+     "telop": "夜の眠気は、朝の光から",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "ここは、人間を観察するお店。",
+     "telop": "人間を観察するお店（フィクション）",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "まさる、朝だよ。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……まだ、夜。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "カーテンを閉めれば、いつでも夜。",
+     "telop": "カーテンを閉めれば、いつでも夜",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.4　朝の光",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "体内時計は平均すると\n24時間より少しだけ長い",
+      "open": false
+     },
+     {
+      "text": "朝の光が、\n時計を合わせるスイッチ",
+      "open": false
+     },
+     {
+      "text": "夜の明るい光は、\n眠りの準備をじゃまする",
+      "open": false
+     }
+    ]
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "今日から、体内時計の章。わかることは、3つです。",
+     "se": "chan"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "mofu",
+    "kainushi"
+   ],
+   "image": "人間専門ペットショップの店内。カイヌシさんが睡眠日誌を広げて相談し、モフ店長が日誌をのぞきこんでいる",
+   "id": "S4",
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "店長、布団に入るのは0時半になったんです。でも、寝つくのは1時すぎで、朝はぜんぜん起きられなくて。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "何時に起きていますか？",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "毎朝、起こしても、10時です。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "朝は、どんなふうに過ごしていますか？",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "まさるが、カーテンをお昼まで閉めておく派で。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……光は、まぶしい。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "朝ですからね。体内時計にも、朝だと知らせてあげてください。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……ぼくは、まだ知らせてない。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "でしょうね。",
+     "telop": "でしょうね",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.4　朝の光",
+    "memo": 1,
+    "of": 3,
+    "title": "体内時計は、ぴったり24時間？"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [],
+   "image": "研究室風のボード。大きな腕時計の絵が2つ並んでいる。片方は地球の24時間の時計、もう片方は体内時計で、体内時計の針だけが、ほんの少し遅れている",
+   "id": "S6",
+   "hud": {
+    "page": 4,
+    "memo": 1,
+    "of": 3
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "人間の体には、だいたい1日のリズムを刻む、体内時計があります。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "アメリカの研究で、健康な若い人と高齢の人を、照明を細かく管理した部屋で、およそ1か月かけて調べました。"
+    },
+    {
+     "who": "mofu",
+     "text": "すると、体内時計の1周は、平均で、24時間とおよそ11分でした。人によって、長い人も短い人もいます。",
+     "telop": "研究での平均：約24時間11分",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "地球の1日より、ほんの少しだけ長いんです。"
+    },
+    {
+     "who": "masaru",
+     "text": "……11分なら、誤差。"
+    },
+    {
+     "who": "mofu",
+     "text": "仮に、毎日11分ずつ遅れたら、1か月で5時間半です。",
+     "telop": "仮に11分×30日＝5時間半",
+     "telop_style": "num",
+     "se": "don",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "朝起きたら、お昼になっちゃう！"
+    },
+    {
+     "who": "mofu",
+     "text": "実際には、そうならないように、毎日、時計を合わせる合図があるんです。"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "まさるがソファで、自分の腕時計を見ながら得意げな顔をしている",
+   "id": "S7",
+   "hud": {
+    "page": 4,
+    "memo": 1,
+    "of": 3
+   },
+   "lines": [
+    {
+     "who": "masaru",
+     "text": "……つまり、ぼくの夜ふかしは、体のせい。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "体内時計も関係します。では、朝カーテンを閉めているのは？"
+    },
+    {
+     "who": "masaru",
+     "text": "……カーテン。"
+    },
+    {
+     "who": "mofu",
+     "text": "カーテンは、自分では閉まりません。",
+     "telop": "カーテンは自分では閉まらない",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "閉めてるのは、まさるだよ。"
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.4　朝の光",
+    "memo": 2,
+    "of": 3,
+    "title": "朝の光は、何をしている？"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [],
+   "image": "図解風のイラスト：目から入った朝日の光が、頭の中の大きな時計の針をカチッと合わせているイメージのイラスト",
+   "id": "S9",
+   "note": "※わかりやすくしたイメージ図です",
+   "hud": {
+    "page": 4,
+    "memo": 2,
+    "of": 3
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "体内時計を、地球の24時間に合わせる、いちばん強い合図が、光です。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "国の睡眠ガイドでは、起きたあとに朝日の強い光を浴びると、体内時計がリセットされて、眠りと目覚めのリズムが整い、頭も目覚める、とされています。",
+     "telop": "朝の光で、体内時計をリセット",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "そして、昼間にできるだけ光を浴びると、夜に寝つきやすくなります。"
+    },
+    {
+     "who": "kainushi",
+     "text": "朝の光が、夜の眠気につながってるんですね。"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "mofu",
+    "kainushi"
+   ],
+   "image": "人間専門ペットショップの店内。モフ店長がサングラスをかけて、窓から入る朝日をいやそうに手でさえぎっている。カイヌシさんがあぜんとしている",
+   "id": "S10",
+   "hud": {
+    "page": 4,
+    "memo": 2,
+    "of": 3
+   },
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "……店長、なぜサングラスを？",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "この説明書の、対象外なので。",
+     "telop": "店長は対象外",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "ずるい……。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "説明書は、人間用です。",
+     "telop": "説明書は、人間用",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi",
+    "masaru"
+   ],
+   "image": "朝8時の寝室。カイヌシさんが勢いよくカーテンを開け、まぶしい朝日が差しこむ。まさるが布団の中でダンゴムシのように丸まっている",
+   "id": "S11",
+   "hud": {
+    "page": 4,
+    "memo": 2,
+    "of": 3,
+    "day": 31
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day31　朝8時",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day31。朝8時。作戦開始。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "おはよう！光だよ！",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……溶ける。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "溶けない。",
+     "telop": "溶けない",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "布団から、顔だけでも出して。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……顔は、明日出す。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi",
+    "masaru"
+   ],
+   "image": "朝の寝室。まさるが布団をかぶり、布団の中で懐中電灯をつけている。カイヌシさんが布団をめくってあきれている",
+   "id": "S12",
+   "hud": {
+    "page": 4,
+    "memo": 2,
+    "of": 3,
+    "day": 32
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day32",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day32。観察対象、光を浴びる方法を、自分で工夫する。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……布団の中で、光を浴びてる。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "それ、懐中電灯。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……光は、光。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [],
+   "image": "研究室風のボード。小さな懐中電灯の光と、大きな窓から入る明るい朝の光を並べて比べた絵。窓のほうがずっと大きく明るい",
+   "id": "S13",
+   "hud": {
+    "page": 4,
+    "memo": 2,
+    "of": 3,
+    "day": 32
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "国のガイドによると、こうした効果は、昼間に1000ルクス以上の明るい光を浴びることで得られる、とされています。",
+     "telop": "目安：1000ルクス以上",
+     "telop_style": "num",
+     "se": "don",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "外の光は、くもりの日でも、たいてい部屋の明かりより、ずっと明るいです。起きたらカーテンを開けて、昼間もできる範囲で、窓ぎわや外の光を浴びましょう。太陽を直接見る必要はありません。"
+    },
+    {
+     "who": "masaru",
+     "text": "……懐中電灯は？"
+    },
+    {
+     "who": "mofu",
+     "text": "布団の中で、それ以上がんばらないでください。",
+     "telop": "それ以上がんばらないで",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi",
+    "masaru"
+   ],
+   "image": "雨の朝8時のリビング。窓の外は雨で少し薄暗い。まさるが窓ぎわにいすを運び、窓ガラスにおでこをくっつけている。カイヌシさんが笑っている",
+   "id": "S13b",
+   "hud": {
+    "page": 4,
+    "memo": 2,
+    "of": 3,
+    "day": 33
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day33　雨",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day33。雨。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……今日は、光が、お休み。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "雨の日でも、外は部屋より明るいって、店長が言ってたよ。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……じゃあ、窓ぎわ。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "観察対象、窓ガラスに、おでこから近づく。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "近づき方が、ちがう。",
+     "telop": "近づき方がちがう",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.4　朝の光",
+    "memo": 3,
+    "of": 3,
+    "title": "夜の光は、どうなる？"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "夜11時のリビング。天井の照明がこうこうと明るく、テレビの光の前で、まさるが目をぱっちり開けている",
+   "id": "S15",
+   "hud": {
+    "page": 4,
+    "memo": 3,
+    "of": 3,
+    "day": 33
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "では、夜の光です。国のガイドによると、ふだん眠る2時間くらい前から、眠りに関わるホルモン、メラトニンが出はじめます。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "この時間に、明るい照明やスマホの光を浴びると、メラトニンがおさえられて、寝つきが遅くなることがあります。",
+     "telop": "寝る前の明るい光 → 寝つきが遅く",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "特に、青っぽい光は、体内時計への影響が強いとされています。夜は、部屋の明かりを少し落として、青白い強い光を控えめに。"
+    },
+    {
+     "who": "kainushi",
+     "text": "うちのリビング、夜もコンビニくらい明るいです。"
+    },
+    {
+     "who": "mofu",
+     "text": "コンビニで寝る人間は、あまりいません。"
+    },
+    {
+     "who": "masaru",
+     "text": "……スマホの話は、次の次で。"
+    },
+    {
+     "who": "mofu",
+     "text": "はい。それは、別のページです。",
+     "telop": "スマホは別のページで",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "mofu"
+   ],
+   "image": "ペットショップのカウンター。モフ店長が質問の書かれた紙を1枚読み上げている",
+   "id": "S16",
+   "prev": "petshop/episodes/s1e03/build/s15_raw.png",
+   "chapter": "店長への、よくある質問",
+   "hud": {
+    "page": 4,
+    "memo": 3,
+    "of": 3,
+    "day": 33
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "店長への、よくある質問。",
+     "telop": "よくある質問（想定）",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "『冬の朝は、外がまだ暗いんですが？』"
+    },
+    {
+     "who": "mofu",
+     "text": "部屋の明かりをつける、窓ぎわで朝ごはんを食べる、通勤や通学で外を歩く。できる範囲で、明るいところで過ごしましょう。"
+    },
+    {
+     "who": "mofu",
+     "text": "それから、国のガイドでは、朝ごはんも、体内時計を整えるのに役立つとされています。",
+     "telop": "朝ごはんも、時計合わせに",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "『どうしても朝起きられず、生活に困っています。』"
+    },
+    {
+     "who": "mofu",
+     "text": "体内時計のずれが大きく、自分の力だけでは戻しにくい病気もあります。朝起きられない、昼間の強い眠気が続く、という場合は、がまんせずに医療機関に相談してください。",
+     "telop": "困っているなら、医療機関へ",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "mofu",
+    "kainushi"
+   ],
+   "image": "カウンターでモフ店長が指を2本立て、カイヌシさんが真剣にメモを取っている",
+   "id": "S17",
+   "prev": "petshop/episodes/s1e03/build/s17_raw.png",
+   "chapter": "この10日間の飼育",
+   "hud": {
+    "page": 4,
+    "memo": 3,
+    "of": 3,
+    "day": 33
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "では、この10日間の飼育です。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "ひとつ。起きたら、まずカーテンを開けて、光を浴びる。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "ふたつ。朝ごはんは、明るい窓ぎわで。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "みっつ。夜は、部屋の明かりを少し落とす。",
+     "telop": "朝は光／朝ごはん／夜は明かりを落とす",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……3つは、多い。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "ひとつめだけでも、どうぞ。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi",
+    "masaru"
+   ],
+   "image": "朝8時のベランダ。まさるが布団にくるまったままベランダに出て、日なたぼっこをしている。横でカイヌシさんが洗濯物を干している",
+   "id": "S18",
+   "hud": {
+    "page": 4,
+    "memo": 3,
+    "of": 3,
+    "day": 34
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day34　朝8時",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day34。観察対象、布団ごと移動するという、新しい技を覚える。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……光は浴びる。布団は離さない。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "干してある布団みたい……。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "ある意味、両方とも干されている。",
+     "telop": "両方とも干されている",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "朝8時半、窓ぎわのテーブル。まさるが目を半分閉じたまま、トーストをかじっている。窓から朝日が差しこんでいる",
+   "id": "S19",
+   "hud": {
+    "page": 4,
+    "memo": 3,
+    "of": 3,
+    "day": 36
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day36",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day36。窓ぎわで、朝ごはん。"
+    },
+    {
+     "who": "masaru",
+     "text": "……パンが、まぶしい。"
+    },
+    {
+     "who": "kainushi",
+     "text": "パンは光ってないよ。"
+    },
+    {
+     "who": "masaru",
+     "text": "……でも、ちょっと、目が覚めた。",
+     "telop": "ちょっと目が覚めた",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi",
+    "masaru"
+   ],
+   "image": "朝9時半の寝室。カーテンが閉まったままで薄暗く、まさるが布団の中で寝ている。テーブルの上に、カイヌシさんの書き置きの紙が1枚",
+   "id": "S19b",
+   "hud": {
+    "page": 4,
+    "memo": 3,
+    "of": 3,
+    "day": 37
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day37　朝9時半",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day37。カイヌシさん、朝から出張。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "カーテン、閉まったまま。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……カーテン当番が休みの日は、ぼくも休み。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "観察対象、カーテンは、人に開けてもらうものだと思っている。",
+     "telop": "カーテンは人に開けてもらうもの？",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi",
+    "masaru"
+   ],
+   "image": "夜11時のリビング。部屋の明かりは暖かい色の小さなスタンドだけ。まさるがクッションを抱えてあくびをし、カイヌシさんがリモコンで照明を落としている",
+   "id": "S20",
+   "hud": {
+    "page": 4,
+    "memo": 3,
+    "of": 3,
+    "day": 38
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day38　夜11時",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day38。夜11時。リビングの明かりを、ひとつ落とす。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……ふぁあ。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "まさる、11時台に、あくび！",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……今日、朝から、ずっとまぶしかったから。",
+     "telop": "朝からまぶしかったから",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "本人なりの、分析である。",
+     "telop": "本人なりの分析",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "朝7時半の寝室。まさるが自分で起き上がり、ぼさぼさの頭のまま、カーテンに手をかけて開けている。朝日が差しこむ",
+   "id": "S21",
+   "hud": {
+    "page": 4,
+    "memo": 3,
+    "of": 3,
+    "day": 39
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day39　朝7時半",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day39。朝7時半。"
+    },
+    {
+     "who": "masaru",
+     "text": "……開けとく。"
+    },
+    {
+     "who": "kainushi",
+     "text": "自分で？！"
+    },
+    {
+     "who": "masaru",
+     "text": "……開けないと、カイヌシさんが、うるさい。"
+    },
+    {
+     "who": "kainushi",
+     "text": "理由は、それでいい。",
+     "telop": "理由は、それでいい",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "card": {
+    "kind": "point",
+    "title": "まさるの10日間（Day31〜40）\n起床　10:00 → 7:30\n寝つく時刻　1:00すぎ → 23:30",
+    "sub": "※物語上の記録です"
+   },
+   "chapter": "観察結果",
+   "hud": {
+    "page": 4,
+    "memo": 3,
+    "of": 3,
+    "day": 40
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day40",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day40。観察結果。"
+    },
+    {
+     "who": "mofu",
+     "text": "この10日間で、起きる時間は、10時から7時半に。寝つく時間も、1時すぎから11時半になりましたね。睡眠時間は、だいたい8時間です。",
+     "telop": "起床 10:00 → 7:30",
+     "se": "pon"
+    },
+    {
+     "who": "kainushi",
+     "text": "早起きしたら、夜も早めに眠くなってきたみたいです！"
+    },
+    {
+     "who": "mofu",
+     "text": "朝が、夜をつくる。まさるくんの場合は、そう見えますね。",
+     "telop": "朝が、夜をつくる？",
+     "se": "pon"
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "map",
+    "title": "人間の取扱説明書　睡眠編",
+    "chapters": [
+     {
+      "name": "序章",
+      "pages": [
+       1
+      ]
+     },
+     {
+      "name": "眠気の貯金",
+      "pages": [
+       2,
+       3
+      ],
+      "switch": true
+     },
+     {
+      "name": "体内時計",
+      "pages": [
+       4,
+       5
+      ],
+      "switch": false
+     },
+     {
+      "name": "おやすみモード",
+      "pages": [
+       6,
+       7,
+       8
+      ],
+      "switch": false
+     },
+     {
+      "name": "終章",
+      "pages": [
+       9,
+       10
+      ]
+     }
+    ],
+    "pages": {
+     "1": {
+      "title": "寝不足の正体",
+      "state": "done"
+     },
+     "2": {
+      "title": "眠気の貯金",
+      "state": "done"
+     },
+     "3": {
+      "title": "カフェイン",
+      "state": "done"
+     },
+     "4": {
+      "title": "朝の光",
+      "state": "done"
+     },
+     "5": {
+      "title": "休日のずれ",
+      "state": "next"
+     },
+     "6": {
+      "title": "スマホ",
+      "state": "lock"
+     },
+     "7": {
+      "title": "お酒と夜食",
+      "state": "lock"
+     },
+     "8": {
+      "title": "寝室とお風呂",
+      "state": "lock"
+     },
+     "9": {
+      "title": "誤解と病気",
+      "state": "lock"
+     },
+     "10": {
+      "title": "100日の結果",
+      "state": "lock"
+     }
+    },
+    "progress": "4/10ページ",
+    "caption": "あと1ページで、2つ目のスイッチ"
+   },
+   "hud": {
+    "page": 4,
+    "memo": 3,
+    "of": 3,
+    "day": 40
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "体内時計の章、1ページ目、完成です。2つ目のスイッチまで、あと1ページ。",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.4　朝の光",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "体内時計は平均すると\n24時間より少しだけ長い",
+      "open": true
+     },
+     {
+      "text": "朝の光が、\n時計を合わせるスイッチ",
+      "open": true
+     },
+     {
+      "text": "夜の明るい光は、\n眠りの準備をじゃまする",
+      "open": true
+     }
+    ]
+   },
+   "chapter": "本日のメモ・次回予告",
+   "hud": {
+    "page": 4,
+    "memo": 3,
+    "of": 3,
+    "day": 40
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "本日のメモです。人間の体内時計は、平均すると、24時間より少しだけ長い。朝の光が、時計を合わせるスイッチ。夜の明るい光は、眠りの準備をじゃまする。"
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.4　朝の光",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "体内時計は平均すると\n24時間より少しだけ長い",
+      "open": true
+     },
+     {
+      "text": "朝の光が、\n時計を合わせるスイッチ",
+      "open": true
+     },
+     {
+      "text": "夜の明るい光は、\n眠りの準備をじゃまする",
+      "open": true
+     }
+    ],
+    "stamp": "完成"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.3,
+     "sub": "",
+     "se": "stamp"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "mofu",
+    "kainushi"
+   ],
+   "image": "朝の人間専門ペットショップの店内。カーテンを開けたカイヌシさんの横で、モフ店長がサングラスをかけたまま、カウンターでうとうとしている",
+   "id": "S24",
+   "hud": {
+    "page": 4,
+    "memo": 3,
+    "of": 3,
+    "day": 40
+   },
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "店長も、朝の光、浴びてみたら？",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "浴びています。サングラスごしに。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "それ、意味あります？",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "……あと14時間ほど、様子を見ます。",
+     "telop": "あと14時間、様子を見ます",
+     "telop_style": "num",
+     "se": "don",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi",
+    "masaru"
+   ],
+   "image": "土曜日の昼1時の寝室。カーテンが閉め切られ、まさるが大の字で眠っている。カイヌシさんが頭をかかえている",
+   "id": "S26",
+   "hud": {},
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "次回。人間は、なぜ休日に時差ボケになるのか。",
+     "telop": "次回",
+     "telop_style": "label",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "まさる、もう1時だよ！",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……休日は、ハワイ時間。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "では、海外旅行の話をしましょう。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  }
+ ]
+}
