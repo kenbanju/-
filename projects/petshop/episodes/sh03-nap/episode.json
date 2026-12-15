@@ -1,0 +1,109 @@
+{
+ "v": 3,
+ "format": "short",
+ "title": "夕方に昼寝する人間 洗濯かごで発見",
+ "headline": "夕方に昼寝する人間\n洗濯かごで発見",
+ "speed": 1.05,
+ "bgm": "yuru",
+ "bgm_volume": 0.14,
+ "prev_run": 49127129973,
+ "endcard": {
+  "title": "本編：昼寝は午後早めに30分以内",
+  "sub": "続きは本編で"
+ },
+ "scenes": [
+  {
+   "id": "A",
+   "image": "夕方、洗濯かごの中でまさるが丸まって寝ている",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e02/build/s23_raw.png",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "夕方5時半。人間が、洗濯かごで寝ている。",
+     "telop": "発見場所：洗濯かご"
+    },
+    {
+     "who": "kainushi",
+     "text": "まさる？なんで、そこで寝てるの！？"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "image": "夕方、カイヌシさんが押し入れの戸にガムテープでバツ印を貼っている",
+   "chars": [
+    "kainushi"
+   ],
+   "prev": "petshop/episodes/s1e02/build/s22_raw.png",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "前の日、いつもの昼寝場所、押し入れは、封鎖された。"
+    },
+    {
+     "who": "kainushi",
+     "text": "夕方の昼寝は、禁止です！"
+    }
+   ]
+  },
+  {
+   "reuse": "A",
+   "lines": [
+    {
+     "who": "masaru",
+     "text": "……押し入れは、本店。ここは、支店。"
+    },
+    {
+     "who": "kainushi",
+     "text": "支店を作らないで。",
+     "telop": "支店を作らないで"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "image": "ホワイトボードに時計の絵。午後1時〜3時に丸、夕方5時以降にバツ",
+   "chars": [],
+   "prev": "petshop/episodes/s1e02/build/s16_raw.png",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "夕方以降に長く寝ると、夜の眠気が足りなくなりやすいんです。"
+    },
+    {
+     "who": "mofu",
+     "text": "昼寝をするなら、午後の早い時間に、30分以内が目安です。",
+     "telop": "午後早めに\n30分以内",
+     "telop_style": "num"
+    }
+   ]
+  },
+  {
+   "reuse": "A",
+   "lines": [
+    {
+     "who": "masaru",
+     "text": "……じゃあ明日は、午後1時に、支店で。"
+    },
+    {
+     "who": "mofu",
+     "text": "支店から、離れてください。"
+    }
+   ]
+  },
+  {
+   "endcard": true,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 2.2,
+     "sub": ""
+    }
+   ]
+  }
+ ]
+}
