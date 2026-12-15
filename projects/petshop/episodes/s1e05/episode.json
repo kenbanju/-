@@ -1,0 +1,1361 @@
+{
+ "v": 3,
+ "format": "long",
+ "title": "第5話 休日の朝寝坊は、体の時差ボケ",
+ "speed": 1,
+ "bgm": "yuru",
+ "bgm_volume": 0.16,
+ "prev_run": 49129261550,
+ "scenes": [
+  {
+   "chars": [
+    "kainushi",
+    "masaru"
+   ],
+   "image": "月曜の朝8時のリビング。まさるが目の下にクマを作り、ゾンビのようにふらふら歩いている。カイヌシさんが心配そうに見ている",
+   "id": "S1",
+   "chapter": "今日の結論",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "休日に起きる時間が大きくずれると、月曜に、時差ボケのような状態になることがあります。",
+     "telop": "休日の朝寝坊で、時差ボケ状態に？",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "ここは、人間を観察するお店。",
+     "telop": "人間を観察するお店（フィクション）",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……月曜は、重力が強い。",
+     "telop": "ある月曜日",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "重力は、毎日同じである。",
+     "telop": "重力は、毎日同じ",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.5　休日のずれ",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "休日の大きなずれに\n注意",
+      "open": false
+     },
+     {
+      "text": "寝だめは、\n睡眠不足のサインかも",
+      "open": false
+     },
+     {
+      "text": "睡眠時間をとって、\n起きる時間を整える",
+      "open": false
+     }
+    ]
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "体内時計の章、2ページ目。わかることは、3つです。",
+     "se": "chan"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "mofu",
+    "kainushi"
+   ],
+   "image": "人間専門ペットショップの店内。カイヌシさんが、平日と休日で色分けした睡眠日誌をモフ店長に見せている。モフ店長は無表情",
+   "id": "S4",
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "店長、平日は11時半に寝て、7時半に起きられるようになったんです。でも、休日になると……。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "何時に起きていますか？",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "お昼の2時です。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "……起きる時間が、6時間半ずれていますね。",
+     "telop": "起きる時間のずれ　6時間半",
+     "telop_style": "num",
+     "se": "don",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "ずれ？",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "休日に、カーテンを開けるのは、どなたですか？",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "……私も、休日はお昼まで寝てるので。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "では、おふたりで、毎週、海外に行っていますね。",
+     "telop": "おふたりで、毎週海外へ",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.5　休日のずれ",
+    "memo": 1,
+    "of": 3,
+    "title": "休日の朝寝坊で、体に何が起きる？"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "研究室風のボード。地球儀の上で、まさるが日本とハワイのあいだを、毎週行ったり来たりしているイメージのイラスト。まさるの手にはスタンプだらけのパスポート",
+   "id": "S6",
+   "note": "※わかりやすくしたイメージ図です",
+   "hud": {
+    "page": 5,
+    "memo": 1,
+    "of": 3
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "国の睡眠ガイドによると、休日に起きる時間が大きく遅れると、体内時計が混乱して、海外旅行のような時差ボケが生じることがあります。",
+     "telop": "休日の大きなずれ → 時差ボケのような状態に",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "こうしたずれは、社会的時差ボケと呼ばれます。研究では、平日と休日の『睡眠のまんなかの時刻』をくらべることが多いんです。",
+     "telop": "社会的時差ボケ",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "まさるくんの場合、平日は11時半から7時半で、まんなかは3時半。休日は3時から2時で、まんなかは8時半。5時間ずれています。",
+     "telop": "睡眠のまんなか　3:30 → 8:30",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "休日だけ、朝の光を浴びる時間も遅れるので、月曜に、いつものリズムに戻りにくくなることもあります。"
+    },
+    {
+     "who": "narrator",
+     "text": "観察対象、飛行機に乗らずに、時差ボケになる。",
+     "telop": "航空券代：0円",
+     "telop_style": "num",
+     "se": "don",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……タダで、海外旅行。"
+    },
+    {
+     "who": "mofu",
+     "text": "おみやげは、月曜のだるさだけです。",
+     "telop": "おみやげ：月曜のだるさ",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "土曜の昼2時の寝室。窓の外は明るい真昼なのに、カーテンを閉めた部屋で、まさるがアイマスクをして大の字で寝ている。枕元にパスポート",
+   "id": "S7",
+   "hud": {
+    "page": 5,
+    "memo": 1,
+    "of": 3,
+    "day": 41
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day41　土曜　昼2時",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day41。土曜日、昼2時。観察対象、まだハワイに滞在中。"
+    },
+    {
+     "who": "kainushi",
+     "text": "まさる、起きて！"
+    },
+    {
+     "who": "masaru",
+     "text": "……ハワイは、まだ朝。"
+    },
+    {
+     "who": "narrator",
+     "text": "ハワイは今、前の日の、夜7時である。",
+     "telop": "ハワイは前日の夜7時",
+     "telop_style": "num",
+     "se": "don",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……じゃあ、もうひと晩。"
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.5　休日のずれ",
+    "memo": 2,
+    "of": 3,
+    "title": "休日に、寝だめしてもいい？"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [],
+   "image": "図解風のイラスト：平日の5つの小さなコップがどれも少しずつ足りず、休日の大きなコップにあわてて水を足しているイメージのイラスト",
+   "id": "S9",
+   "note": "※わかりやすくしたイメージ図です",
+   "hud": {
+    "page": 5,
+    "memo": 2,
+    "of": 3,
+    "day": 41
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "平日に足りない分を、休日に取り戻そうとする。いわゆる、寝だめです。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "国のガイドでは、休日に長く寝ないといけない場合は、平日の睡眠が足りていない可能性を考えて、生活を見直すことがすすめられています。",
+     "telop": "平日の睡眠不足のサインかも",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "じゃあ、寝だめは、しないほうがいいんですか？"
+    },
+    {
+     "who": "mofu",
+     "text": "休日に少し長く眠ることまで、悪いわけではありません。ただ、休日だけで、平日の睡眠不足を補いきれるとは限らないんです。"
+    },
+    {
+     "who": "mofu",
+     "text": "まずは平日から、自分に必要な睡眠時間をとること。それが土台です。",
+     "telop": "大事なのは、平日の睡眠",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "mofu",
+    "masaru"
+   ],
+   "image": "まさるが、大きな貯金箱に、まくらを無理やり押しこもうとしている。モフ店長が冷めた目で見ている",
+   "id": "S10",
+   "hud": {
+    "page": 5,
+    "memo": 2,
+    "of": 3,
+    "day": 41
+   },
+   "lines": [
+    {
+     "who": "masaru",
+     "text": "……来週の分も、寝ておく。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "睡眠は、そう都合よく前払いできません。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……分割払いは？",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "毎日、ちゃんと払ってください。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "観察対象、睡眠の支払いを滞納中。",
+     "telop": "睡眠の支払い：滞納中",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.5　休日のずれ",
+    "memo": 3,
+    "of": 3,
+    "title": "じゃあ、休日はどうする？"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "mofu",
+    "kainushi"
+   ],
+   "image": "カウンターでモフ店長が指を3本立て、カイヌシさんが真剣にメモを取っている",
+   "id": "S12",
+   "prev": "petshop/episodes/s1e03/build/s17_raw.png",
+   "chapter": "この10日間の飼育",
+   "hud": {
+    "page": 5,
+    "memo": 3,
+    "of": 3,
+    "day": 41
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "では、この10日間の飼育です。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "ひとつ。まず、平日に必要な睡眠時間をとる。睡眠をけずってまで、早起きする必要はありません。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "ふたつ。そのうえで、休日も、起きる時間は大きくずらさない。起きたら、まず光。前回のページです。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "みっつ。それでも眠いなら、午後の早い時間に、短い昼寝。第2話のページです。昼寝は、あくまで補助ですよ。",
+     "telop": "平日の睡眠／休日も同じころ起きる／眠ければ午後早めに短く",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……ページが、つながってきた。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "説明書ですから。",
+     "telop": "説明書ですから",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "日曜の朝9時半の寝室。目覚まし時計が鳴り、まさるが布団から手だけを出して、目覚まし時計のボタンを押している",
+   "id": "S13",
+   "hud": {
+    "page": 5,
+    "memo": 3,
+    "of": 3,
+    "day": 42
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day42　日曜　朝9時半",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day42。日曜日。目覚ましを、9時半にかけてみる。"
+    },
+    {
+     "who": "narrator",
+     "text": "9時半、スヌーズ。"
+    },
+    {
+     "who": "narrator",
+     "text": "9時40分、スヌーズ。"
+    },
+    {
+     "who": "narrator",
+     "text": "11時、スヌーズ。"
+    },
+    {
+     "who": "narrator",
+     "text": "観察対象、ボタンを押す速さだけは、平日より速い。",
+     "telop": "ボタンを押す速さだけ速い",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi",
+    "masaru"
+   ],
+   "image": "人間専門ペットショップの店内。カイヌシさんが、ぐったりしたまさるを連れてカウンターに来ている",
+   "id": "S14",
+   "hud": {
+    "page": 5,
+    "memo": 3,
+    "of": 3,
+    "day": 43
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day43　月曜",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "kainushi",
+     "text": "店長、日曜も、結局11時で……。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "いきなり平日と同じにするのは、難しいですね。前の夜に少し早く寝て、休日の起きる時間を、少しずつ前に。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……少しずつなら、ハワイから、グアムくらい。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "グアムは、日本より1時間、先です。",
+     "telop": "グアムは日本より1時間先",
+     "telop_style": "num",
+     "se": "don",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……じゃあ、早起きしすぎ。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "そこは、心配しなくていい。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi",
+    "masaru"
+   ],
+   "image": "金曜の夜11時半のリビング。まさるがポップコーンを抱えてソファで映画を見る準備をしている。カイヌシさんがリモコンを持ち、壁の時計を指さしている",
+   "id": "S14b",
+   "hud": {
+    "page": 5,
+    "memo": 3,
+    "of": 3,
+    "day": 47
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day47　金曜　夜11時半",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day47。金曜日、夜11時半。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……金曜は、夜ふかしの日。法律で決まってる。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "決まってないよ。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……じゃあ、ぼくの中で、決まってる。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "映画は、明日の午前中に見よう。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……午前中の映画、見たことない。",
+     "telop": "午前中の映画、未体験",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "mofu"
+   ],
+   "image": "ペットショップのカウンター。モフ店長が質問の書かれた紙を1枚読み上げている",
+   "id": "S15",
+   "prev": "petshop/episodes/s1e03/build/s15_raw.png",
+   "chapter": "店長への、よくある質問",
+   "hud": {
+    "page": 5,
+    "memo": 3,
+    "of": 3,
+    "day": 47
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "店長への、よくある質問。",
+     "telop": "よくある質問（想定）",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "『平日はどうしても睡眠が足りません。休日に寝ないと、体がもちません。』"
+    },
+    {
+     "who": "mofu",
+     "text": "そのつらさは、体からのサインです。休日に少し長めに寝ること自体は、悪いことではありません。大事なのは、平日の睡眠時間をふやすことです。"
+    },
+    {
+     "who": "mofu",
+     "text": "十分に寝ているはずなのに、昼間の強い眠気が続く場合は、別の原因があるかもしれません。医療機関に相談してください。",
+     "telop": "強い眠気が続くなら、医療機関へ",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "『休日の前の夜ふかしは？』"
+    },
+    {
+     "who": "mofu",
+     "text": "休日の前に夜ふかしして、翌朝も遅く起きると、平日とのリズムの差が大きくなりやすいんです。休日の前の夜も、寝る時間は、いつもに近づけましょう。"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi",
+    "masaru"
+   ],
+   "image": "土曜の朝8時半のベランダ。パジャマ姿のまさるが、日なたで大きくのびをしている。カイヌシさんもねぼけ顔で横に立っている",
+   "id": "S16",
+   "hud": {
+    "page": 5,
+    "memo": 3,
+    "of": 3,
+    "day": 48
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day48　土曜　朝8時半",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day48。土曜日、朝8時半。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "まさるが、休日の、午前中にいる！",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……日本に、帰ってきた。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "おかえりなさい。",
+     "telop": "おかえりなさい",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "私も、帰ってきた。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "このあと、ふたりは、人生で初めて、午前中に映画を見た。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……午前中の映画、明るい。",
+     "telop": "午前中の映画、明るい",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi",
+    "masaru"
+   ],
+   "image": "日曜の午後1時半のリビング。まさるがソファで横になり、カイヌシさんがキッチンタイマーを20分にセットしている",
+   "id": "S17",
+   "hud": {
+    "page": 5,
+    "memo": 3,
+    "of": 3,
+    "day": 49
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day49　日曜　午後1時半",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day49。日曜日。眠いときは、午後の早い時間に、短く。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……20分だけ、ハワイに行ってくる。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "日帰りより短いね。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "20分後。観察対象、無事に帰国。",
+     "telop": "無事に帰国",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "月曜の朝7時半の寝室。まさるが自分でカーテンを開けて、のびをしている",
+   "id": "S18",
+   "hud": {
+    "page": 5,
+    "memo": 3,
+    "of": 3,
+    "day": 50
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day50　月曜　朝7時半",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day50。月曜日、朝7時半。"
+    },
+    {
+     "who": "masaru",
+     "text": "……今日の月曜は、ちょっと軽い。"
+    },
+    {
+     "who": "narrator",
+     "text": "重力は、最初から同じである。",
+     "telop": "重力は、最初から同じ",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "card": {
+    "kind": "point",
+    "title": "まさるの10日間（Day41〜50）\n休日　3:00〜14:00 → 0:00〜8:30\n平日との起床差　6時間半 → 1時間\n平日の睡眠　約8時間のまま",
+    "sub": "※物語上の記録です"
+   },
+   "chapter": "観察結果",
+   "hud": {
+    "page": 5,
+    "memo": 3,
+    "of": 3,
+    "day": 50
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "観察結果。"
+    },
+    {
+     "who": "mofu",
+     "text": "この10日間で、休日は、3時から昼の2時だったのが、0時から朝8時半に。平日との起きる時間の差は、6時間半から1時間になりました。",
+     "telop": "起きる時間の差　6.5時間 → 1時間",
+     "se": "pon"
+    },
+    {
+     "who": "mofu",
+     "text": "平日の睡眠は、約8時間のまま。けずっていません。",
+     "telop": "平日の睡眠　約8時間のまま",
+     "telop_style": "num",
+     "se": "don"
+    },
+    {
+     "who": "kainushi",
+     "text": "月曜、前より起きやすそうです！"
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "map",
+    "title": "人間の取扱説明書　睡眠編",
+    "chapters": [
+     {
+      "name": "序章",
+      "pages": [
+       1
+      ]
+     },
+     {
+      "name": "眠気の貯金",
+      "pages": [
+       2,
+       3
+      ],
+      "switch": true
+     },
+     {
+      "name": "体内時計",
+      "pages": [
+       4,
+       5
+      ],
+      "switch": true
+     },
+     {
+      "name": "おやすみモード",
+      "pages": [
+       6,
+       7,
+       8
+      ],
+      "switch": false
+     },
+     {
+      "name": "終章",
+      "pages": [
+       9,
+       10
+      ]
+     }
+    ],
+    "pages": {
+     "1": {
+      "title": "寝不足の正体",
+      "state": "done"
+     },
+     "2": {
+      "title": "眠気の貯金",
+      "state": "done"
+     },
+     "3": {
+      "title": "カフェイン",
+      "state": "done"
+     },
+     "4": {
+      "title": "朝の光",
+      "state": "done"
+     },
+     "5": {
+      "title": "休日のずれ",
+      "state": "done"
+     },
+     "6": {
+      "title": "スマホ",
+      "state": "next"
+     },
+     "7": {
+      "title": "お酒と夜食",
+      "state": "lock"
+     },
+     "8": {
+      "title": "寝室とお風呂",
+      "state": "lock"
+     },
+     "9": {
+      "title": "誤解と病気",
+      "state": "lock"
+     },
+     "10": {
+      "title": "100日の結果",
+      "state": "lock"
+     }
+    },
+    "progress": "5/10ページ",
+    "caption": "まさるのスイッチ：2つ目が点灯"
+   },
+   "hud": {
+    "page": 5,
+    "memo": 3,
+    "of": 3,
+    "day": 50
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "体内時計の章、完成です。2つ目のスイッチが、入りました。",
+     "telop": "学習の進捗：体内時計の章 完成",
+     "se": "mekuri"
+    },
+    {
+     "who": "kainushi",
+     "text": "スイッチ、あと1つ……！"
+    },
+    {
+     "who": "masaru",
+     "text": "……おやすみモード。"
+    },
+    {
+     "who": "mofu",
+     "text": "はい。次の章は、寝る前の過ごし方です。"
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.5　休日のずれ",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "休日の大きなずれに\n注意",
+      "open": true
+     },
+     {
+      "text": "寝だめは、\n睡眠不足のサインかも",
+      "open": true
+     },
+     {
+      "text": "睡眠時間をとって、\n起きる時間を整える",
+      "open": true
+     }
+    ]
+   },
+   "chapter": "本日のメモ・次回予告",
+   "hud": {
+    "page": 5,
+    "memo": 3,
+    "of": 3,
+    "day": 50
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "本日のメモです。休日に起きる時間が大きくずれると、時差ボケのような状態になることがある。休日に長く寝たいのは、平日の睡眠不足のサインかも。まず睡眠時間をとって、休日も起きる時間を大きくずらさない。"
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.5　休日のずれ",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "休日の大きなずれに\n注意",
+      "open": true
+     },
+     {
+      "text": "寝だめは、\n睡眠不足のサインかも",
+      "open": true
+     },
+     {
+      "text": "睡眠時間をとって、\n起きる時間を整える",
+      "open": true
+     }
+    ],
+    "stamp": "完成"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.3,
+     "sub": "",
+     "se": "stamp"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "mofu",
+    "masaru"
+   ],
+   "image": "人間専門ペットショップの店内。まさるが、日当たりのいいベランダの写真の絵はがきをモフ店長に差し出している。モフ店長はサングラスをかけている",
+   "id": "S21",
+   "hud": {
+    "page": 5,
+    "memo": 3,
+    "of": 3,
+    "day": 50
+   },
+   "lines": [
+    {
+     "who": "masaru",
+     "text": "……店長に、おみやげ。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "どちらへ？",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……ベランダ。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "近場ですね。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……日当たり、最高。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "私は、写真だけで結構です。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "店長、渡航を拒否。",
+     "telop": "店長、渡航を拒否",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "夜0時の寝室。電気は消えているが、布団の中からスマホの光がもれて、まさるの顔を照らしている",
+   "id": "S23",
+   "hud": {},
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "その数日後。",
+     "telop": "その数日後……",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "次回。寝る前のスマホは、なぜやめられないのか。",
+     "telop": "次回",
+     "telop_style": "label",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……あと1本だけ。"
+    },
+    {
+     "who": "narrator",
+     "text": "1時間後。"
+    },
+    {
+     "who": "masaru",
+     "text": "……あと1本だけ。"
+    }
+   ]
+  }
+ ]
+}
