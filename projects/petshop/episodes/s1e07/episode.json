@@ -1,0 +1,1109 @@
+{
+ "v": 3,
+ "format": "long",
+ "title": "第7話 夜中の3時に目が覚める。犯人は、寝る前の「あの1本」？",
+ "speed": 1,
+ "bgm": "yuru",
+ "bgm_volume": 0.16,
+ "prev_run": 49573101776,
+ "scenes": [
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "夜中の3時の寝室。真っ暗な中、まさるが布団の上で目をぱっちり開けて、天井を見ている。まくらもとに空き缶が1本と、カップ麺の容器",
+   "id": "S1",
+   "note": "※20歳未満の飲酒は法律で禁止されています",
+   "chapter": "今日の結論",
+   "hud": {
+    "page": 7,
+    "memo": 0,
+    "of": 3,
+    "day": 61
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "寝る前のお酒は、眠りの後半を浅くします。夜中に目が覚める理由になることがあります。",
+     "telop": "寝る前のお酒 → 眠りの後半が浅くなる",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "ここは、人間を観察するお店。",
+     "telop": "人間を観察するお店（フィクション）",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Day61、午前3時。観察対象、本日も起床。",
+     "telop": "午前3時　本日も起床",
+     "telop_style": "num",
+     "se": "don",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……また、3時。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.7　お酒と夜食",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "寝る前のお酒は、\n眠りの後半を浅くする",
+      "open": false
+     },
+     {
+      "text": "寝酒は、\n量がふえやすい",
+      "open": false
+     },
+     {
+      "text": "寝る直前の食事は、\n体内時計を遅らせる",
+      "open": false
+     }
+    ]
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "おやすみモードの章、2ページ目。わかることは、3つです。",
+     "se": "chan"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi",
+    "mofu"
+   ],
+   "image": "人間専門ペットショップの店内。カイヌシさんが、探偵風の帽子をかぶり、虫めがねを持って、カウンターに事件の資料と写真を広げている。モフ店長は白い手袋をはめている",
+   "id": "S2",
+   "hud": {
+    "page": 7,
+    "memo": 0,
+    "of": 3,
+    "day": 61
+   },
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "店長、事件です。まさるが、毎晩3時に目を覚ますんです。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "寝る前に、何をしていますか？",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "スマホをやめてから、代わりに「眠るための1本」を始めて。それと、夜食に、カップ麺。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……どっちも、ぼくの、味方。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "では、鑑識を始めます。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "容疑者、2名。",
+     "telop": "容疑者　2名",
+     "telop_style": "num",
+     "se": "don",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.7　お酒と夜食",
+    "memo": 1,
+    "of": 3,
+    "title": "容疑者その1：寝る前のお酒"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [],
+   "image": "図解風のイラスト：ひと晩の眠りを1本の道にたとえた絵。前半はなだらかな下り坂、後半はでこぼこ道で、人が何度もつまずいている。道のとちゅうに缶ビールの形の看板",
+   "id": "S3",
+   "note": "※わかりやすくしたイメージ図です",
+   "hud": {
+    "page": 7,
+    "memo": 1,
+    "of": 3,
+    "day": 61
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "国の睡眠ガイドによると、お酒を飲むと、寝つきが早くなることがあり、眠りの前半には深い眠りもふえます。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "ところが、眠りの後半は、質がはっきり悪くなります。飲む量がふえるほど、夜中に目が覚める回数もふえる、と報告されています。",
+     "telop": "後半の眠りの質が悪くなる",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "3時は、後半……！",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……でも、寝つきは、良くなる。味方。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "前半だけ味方で、後半は、敵です。",
+     "telop": "前半だけ味方、後半は敵",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "image": "ペットショップの店内。まさるが、ネクタイをしめて弁護士のように立ち、缶ビールを大事そうに抱えている。カイヌシさんが探偵の格好のまま腕を組んでいる",
+   "id": "S4",
+   "hud": {
+    "page": 7,
+    "memo": 1,
+    "of": 3,
+    "day": 61
+   },
+   "lines": [
+    {
+     "who": "masaru",
+     "text": "……この子は、毎晩、ぼくを寝かしつけてくれた。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "そして毎晩、3時に起こしてる。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……それは、別の子の、しわざかも。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "弁護人、早くも、容疑者を2人に増やそうとしている。",
+     "telop": "弁護人、容疑者を増やそうとする",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.7　お酒と夜食",
+    "memo": 2,
+    "of": 3,
+    "title": "寝酒は、なぜやめにくい？"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [],
+   "image": "研究室風のボード。缶が1本、2本、3本と、階段のように積み上がっていく絵。いちばん上で、小さな人がふらふらしている",
+   "id": "S5",
+   "note": "※わかりやすくしたイメージ図です",
+   "hud": {
+    "page": 7,
+    "memo": 2,
+    "of": 3,
+    "day": 61
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "寝酒を続けると、体が慣れて、同じ量では寝つけなくなっていきます。それで、量がふえやすいんです。",
+     "telop": "慣れて、量がふえやすい",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "国のガイドでは、寝酒は、かえって眠りを悪くするとして、すすめていません。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "それから、お酒は、眠っているあいだに呼吸が止まる病気、睡眠時無呼吸を悪くすることもあります。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "毎晩の寝酒がやめられない、やめると眠れない、体調が悪くなる。そんな人は、自分の判断で急にやめずに、医療機関に相談してください。",
+     "telop": "自己判断で急にやめず、医療機関へ",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……ぼくは、まだ、1本。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "今のうちに、です。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.7　お酒と夜食",
+    "memo": 3,
+    "of": 3,
+    "title": "容疑者その2：寝る直前の夜食"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [],
+   "image": "図解風のイラスト：夜11時に食べたラーメンが、頭の中の時計の針を後ろへぐいっと引っぱっているイメージ。ラーメンのどんぶりから塩の結晶がこぼれている",
+   "id": "S6",
+   "note": "※わかりやすくしたイメージ図です",
+   "hud": {
+    "page": 7,
+    "memo": 3,
+    "of": 3,
+    "day": 61
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "容疑者その2。国のガイドによると、寝る前の夜食や間食は、朝ごはんを抜いたときと同じように、体内時計を遅らせる方向にずらします。",
+     "telop": "寝る前の夜食 → 体内時計が遅れる",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "それから、塩分をとりすぎると、余った分は眠っているあいだに外へ出されるので、夜中にトイレに起きる回数がふえることがあります。",
+     "telop": "塩分のとりすぎ → 夜中のトイレ",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "カップ麺、塩分たっぷり……。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……スープは、飲んでない。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "容器が、からっぽです。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi"
+   ],
+   "image": "ペットショップの店内。カイヌシさんが、虫めがねを掲げて、ドラマの探偵のように決めポーズをとっている。背景に稲妻のエフェクト",
+   "id": "S7",
+   "hud": {
+    "page": 7,
+    "memo": 3,
+    "of": 3,
+    "day": 61
+   },
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "わかりました！犯人は、2人とも！",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "はい。共犯です。",
+     "telop": "共犯",
+     "telop_style": "num",
+     "se": "don",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……弁護、失敗。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "容疑者、2名とも、有罪。",
+     "telop": "容疑者　2名",
+     "telop_style": "num",
+     "se": "don",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi",
+    "mofu"
+   ],
+   "image": "カウンターでモフ店長が指を3本立て、カイヌシさんが真剣にメモを取っている",
+   "id": "S8",
+   "prev": "petshop/episodes/s1e05/build/s11_raw.png",
+   "chapter": "この10日間の飼育",
+   "hud": {
+    "page": 7,
+    "memo": 3,
+    "of": 3,
+    "day": 61
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "では、この10日間の飼育です。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "ひとつ。眠るためのお酒は、やめる。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "ふたつ。夕ごはんは、できるだけ早めに。帰りが遅い日は、ごはんなどの主食を夕方に先に食べて、帰ってからは、おかずを軽く。国のガイドにも出てくる、分けて食べる方法です。",
+     "telop": "主食は夕方に／帰ってからはおかずを軽く",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "みっつ。塩分の多い夜食は、控えめに。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……2人とも、いなくなる。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "まさるくんの眠りが、戻ってきます。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "夕方6時の会社の休憩室。まさるが、おにぎりを1つ、時計を見ながら真剣な顔で食べている",
+   "id": "S9",
+   "hud": {
+    "page": 7,
+    "memo": 3,
+    "of": 3,
+    "day": 63
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day63　夕方6時",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day63。夕方6時。観察対象、主食を先に。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……おにぎりは、先払い。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "第5話の「前払い」を、ここで回収。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "夜中の3時の寝室。まさるがまた目を覚ましている。窓の外では、ゴミ収集車ではなく、近所のネコが2匹、塀の上で大きな声で鳴いている",
+   "id": "S10",
+   "hud": {
+    "page": 7,
+    "memo": 3,
+    "of": 3,
+    "day": 66
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day66　午前3時",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day66。午前3時。観察対象、起床。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "なんで！？お酒もカップ麺も、やめたのに！",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "窓の外。ネコ、2匹、合唱中。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……3人目の、容疑者。",
+     "telop": "3人目の容疑者",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "……それは、ふつうに、うるさい。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "この日だけは、別件である。",
+     "telop": "この日は別件",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "夜中の3時の寝室。まさるが布団の中でぐっすり眠っている。窓の外は静か。まくらもとに空き缶はない",
+   "id": "S11",
+   "hud": {
+    "page": 7,
+    "memo": 3,
+    "of": 3,
+    "day": 69
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day69　午前3時",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day69。午前3時。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "観察対象、まだ、後半。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "……観察者も、寝ます。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "card": {
+    "kind": "point",
+    "title": "：まさるの10日間（Day61〜70）\n寝酒　毎晩1本 → 0本\n夜中に目が覚める　ひと晩2回 → ほぼ0回（ネコの夜を除く）\n寝つく時刻　23:30のまま",
+    "sub": "※物語上の記録です"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Day70。事件、解決。観察結果。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "この10日間で、寝酒は、毎晩1本からゼロに。夜中に目が覚める回数は、ひと晩2回から、ネコの日を除いて、ほぼゼロになりました。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "朝の顔が、すっきりしてます！",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "後半まで、眠れた顔ですね。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ],
+   "hud": {
+    "page": 7,
+    "memo": 3,
+    "of": 3,
+    "day": 70
+   },
+   "chapter": "観察結果"
+  },
+  {
+   "manual": {
+    "mode": "map",
+    "title": "人間の取扱説明書　睡眠編",
+    "chapters": [
+     {
+      "name": "序章",
+      "pages": [
+       1
+      ]
+     },
+     {
+      "name": "眠気の貯金",
+      "pages": [
+       2,
+       3
+      ],
+      "switch": true
+     },
+     {
+      "name": "体内時計",
+      "pages": [
+       4,
+       5
+      ],
+      "switch": true
+     },
+     {
+      "name": "おやすみモード",
+      "pages": [
+       6,
+       7,
+       8
+      ],
+      "switch": false
+     },
+     {
+      "name": "終章",
+      "pages": [
+       9,
+       10
+      ]
+     }
+    ],
+    "pages": {
+     "1": {
+      "title": "寝不足の正体",
+      "state": "done"
+     },
+     "2": {
+      "title": "眠気の貯金",
+      "state": "done"
+     },
+     "3": {
+      "title": "カフェイン",
+      "state": "done"
+     },
+     "4": {
+      "title": "朝の光",
+      "state": "done"
+     },
+     "5": {
+      "title": "休日のずれ",
+      "state": "done"
+     },
+     "6": {
+      "title": "スマホ",
+      "state": "done"
+     },
+     "7": {
+      "title": "お酒と夜食",
+      "state": "done"
+     },
+     "8": {
+      "title": "寝室とお風呂",
+      "state": "next"
+     },
+     "9": {
+      "title": "誤解と病気",
+      "state": "lock"
+     },
+     "10": {
+      "title": "100日の結果",
+      "state": "lock"
+     }
+    },
+    "progress": "7/10ページ",
+    "caption": "まさるのスイッチ：2つ目まで点灯"
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "おやすみモードの章、2ページ目、完成です。3つ目のスイッチまで、あと1ページ。"
+    }
+   ],
+   "hud": {
+    "page": 7,
+    "memo": 3,
+    "of": 3,
+    "day": 70
+   }
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.7　お酒と夜食",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "寝る前のお酒は、\n眠りの後半を浅くする",
+      "open": true
+     },
+     {
+      "text": "寝酒は、\n量がふえやすい",
+      "open": true
+     },
+     {
+      "text": "寝る直前の食事は、\n体内時計を遅らせる",
+      "open": true
+     }
+    ]
+   },
+   "chapter": "本日のメモ・次回予告",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "本日のメモ。寝る前の1本は、夜の後半に、ツケが回ってきます。"
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.7　お酒と夜食",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "寝る前のお酒は、\n眠りの後半を浅くする",
+      "open": true
+     },
+     {
+      "text": "寝酒は、\n量がふえやすい",
+      "open": true
+     },
+     {
+      "text": "寝る直前の食事は、\n体内時計を遅らせる",
+      "open": true
+     }
+    ],
+    "stamp": "完成"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.3,
+     "sub": "",
+     "se": "stamp"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi",
+    "mofu"
+   ],
+   "image": "閉店後のペットショップ。カイヌシさんがまだ探偵の帽子をかぶったまま、虫めがねでモフ店長の机の引き出しをのぞいている。引き出しの中に、おやつの箱",
+   "id": "S12",
+   "hud": {
+    "page": 7,
+    "memo": 3,
+    "of": 3,
+    "day": 70
+   },
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "……店長、この箱は？",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "……証拠品です。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "何の？",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "閉店後に、私が、おなかをすかせていた証拠です。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "探偵、ここで、捜査を打ち切る。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "冬の夜の寝室。暖房が切れて、まさるが毛布を3枚重ねて震えている。その横で、湯気がもうもうと立つ浴室のドアが開いている",
+   "id": "S13",
+   "hud": {
+    "page": 7,
+    "memo": 3,
+    "of": 3,
+    "day": 70
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "次回。寒い夜の寝室と、お風呂のタイミング。",
+     "telop": "次回",
+     "telop_style": "label",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……寒いから、お風呂に、ずっと入ってる。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "……そのお風呂、何時ですか。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  }
+ ]
+}
