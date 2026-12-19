@@ -1,0 +1,108 @@
+{
+ "v": 3,
+ "format": "short",
+ "title": "眠れない夜のがまんは逆効果？",
+ "headline": "眠れない夜の\nがまんは逆効果？",
+ "speed": 1.05,
+ "bgm": "yuru",
+ "bgm_volume": 0.14,
+ "prev_run": 50503221261,
+ "endcard": {
+  "title": "本編：眠れない夜はどうする？",
+  "sub": "続きは本編で"
+ },
+ "scenes": [
+  {
+   "id": "A",
+   "image": "布団で眉間にしわを寄せるまさる",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e09/build/s05_raw.png",
+   "lines": [
+    {
+     "who": "masaru",
+     "text": "……眠れ。眠れ。眠れ……。",
+     "telop": "眠れ、眠れ…"
+    },
+    {
+     "who": "narrator",
+     "text": "1時間後。目は閉じている。頭は、全開。",
+     "telop": "頭は全開"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "image": "クイズ番組で〇の札を上げるまさる",
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "prev": "petshop/episodes/s1e09/build/s04_raw.png",
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "眠れない夜は、布団で目を閉じて、じっとがまんすれば休まる。〇か×か！"
+    },
+    {
+     "who": "masaru",
+     "text": "……〇。"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "image": "布団を出てソファで過ごし眠くなったら戻る図",
+   "chars": [],
+   "prev": "petshop/episodes/s1e09/build/s06_raw.png",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "答えは、×。眠くないのに無理に眠ろうとすると、かえって目がさえてしまうことがあります。",
+     "telop": "×",
+     "telop_style": "num"
+    },
+    {
+     "who": "mofu",
+     "text": "方法のひとつは、一度布団を出て、静かで少し暗めの場所で過ごし、眠くなってから戻ること。",
+     "telop": "一度布団を出て、眠くなってから戻る"
+    }
+   ],
+   "note": "※わかりやすくしたイメージ図です"
+  },
+  {
+   "id": "D",
+   "image": "スタンドの明かりで写真集を見るまさる",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e09/build/s07_raw.png",
+   "lines": [
+    {
+     "who": "masaru",
+     "text": "……静かで、暗めで、紙のネコ。"
+    },
+    {
+     "who": "narrator",
+     "text": "20分後。"
+    },
+    {
+     "who": "masaru",
+     "text": "……眠くなった。戻る。"
+    }
+   ]
+  },
+  {
+   "endcard": true,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 2.2,
+     "sub": ""
+    }
+   ]
+  }
+ ]
+}
