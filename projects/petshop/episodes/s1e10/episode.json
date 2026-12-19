@@ -5,7 +5,7 @@
  "speed": 1,
  "bgm": "yuru",
  "bgm_volume": 0.16,
- "prev_run": 49573101776,
+ "prev_run": 50503388102,
  "scenes": [
   {
    "chars": [
@@ -65,7 +65,8 @@
       "move": "none"
      }
     }
-   ]
+   ],
+   "prev": "petshop/episodes/s1e10/build/s01_raw.png"
   },
   {
    "manual": {
@@ -147,7 +148,8 @@
       "move": "none"
      }
     }
-   ]
+   ],
+   "prev": "petshop/episodes/s1e10/build/s03_raw.png"
   },
   {
    "chars": [
@@ -189,7 +191,8 @@
       "move": "none"
      }
     }
-   ]
+   ],
+   "prev": "petshop/episodes/s1e10/build/s04_raw.png"
   },
   {
    "topic": {
@@ -280,7 +283,8 @@
       "move": "none"
      }
     }
-   ]
+   ],
+   "prev": "petshop/episodes/s1e10/build/s06_raw.png"
   },
   {
    "chars": [
@@ -342,7 +346,8 @@
       "move": "none"
      }
     }
-   ]
+   ],
+   "prev": "petshop/episodes/s1e10/build/s07_raw.png"
   },
   {
    "topic": {
@@ -368,7 +373,7 @@
    ],
    "image": "土曜の午後1時半のリビング。まさるがソファで横になり、キッチンタイマーを20分にセットしている。カイヌシさんが横で毛布をかけている",
    "id": "S6",
-   "prev": "petshop/episodes/s1e05/build/s17_raw.png",
+   "prev": "petshop/episodes/s1e10/build/s09_raw.png",
    "hud": {
     "page": 10,
     "memo": 2,
@@ -501,7 +506,8 @@
       "move": "none"
      }
     }
-   ]
+   ],
+   "prev": "petshop/episodes/s1e10/build/s10_raw.png"
   },
   {
    "topic": {
@@ -607,7 +613,8 @@
       "move": "none"
      }
     }
-   ]
+   ],
+   "prev": "petshop/episodes/s1e10/build/s12_raw.png"
   },
   {
    "card": {
@@ -674,7 +681,8 @@
       "move": "none"
      }
     }
-   ]
+   ],
+   "prev": "petshop/episodes/s1e10/build/s14_raw.png"
   },
   {
    "chars": [
@@ -696,7 +704,8 @@
      "pause": 1.5,
      "sub": ""
     }
-   ]
+   ],
+   "prev": "petshop/episodes/s1e10/build/s15_raw.png"
   },
   {
    "manual": {
@@ -926,14 +935,14 @@
       "move": "none"
      }
     }
-   ]
+   ],
+   "prev": "petshop/episodes/s1e10/build/s19_raw.png"
   },
   {
    "chars": [
-    "masaru",
     "mofu"
    ],
-   "image": "翌朝のペットショップ。カウンターで、まさるからもらった目覚まし時計がジリジリ鳴っている。モフ店長は、サングラスをかけたまま、まったく起きる気配がない",
+   "image": "翌朝のペットショップ。カウンターの上で、リボンのついたベルの目覚まし時計が鳴っている。その横で、モフ店長がサングラスをかけたまま、カウンターにつっぷして、気持ちよさそうにすやすや眠っている",
    "id": "S11",
    "hud": {
     "page": 10,
