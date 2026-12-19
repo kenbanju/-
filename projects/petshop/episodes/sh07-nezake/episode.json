@@ -1,0 +1,105 @@
+{
+ "v": 3,
+ "format": "short",
+ "title": "寝酒で夜中の3時に目が覚める",
+ "headline": "寝つけても\n眠りの質は別",
+ "speed": 1.05,
+ "bgm": "yuru",
+ "bgm_volume": 0.14,
+ "prev_run": 50503129312,
+ "endcard": {
+  "title": "本編：寝酒で夜中に目が覚める？",
+  "sub": "続きは本編で"
+ },
+ "scenes": [
+  {
+   "id": "A",
+   "image": "夜中3時に目を開けているまさる",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e07/build/s01_raw.png",
+   "lines": [
+    {
+     "who": "masaru",
+     "text": "……また、夜中の3時。",
+     "telop": "また、夜中の3時"
+    },
+    {
+     "who": "narrator",
+     "text": "寝る前の1本を、始めてから。"
+    }
+   ],
+   "note": "※20歳未満の飲酒は法律で禁止されています"
+  },
+  {
+   "id": "B",
+   "image": "ひと晩の眠りを道にたとえた図",
+   "chars": [],
+   "prev": "petshop/episodes/s1e07/build/s05_raw.png",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "お酒を飲むと、寝つきが早くなることがあります。でも、眠りの後半は、質がはっきり悪くなります。",
+     "telop": "後半の眠りの質が悪くなる",
+     "telop_style": "num"
+    },
+    {
+     "who": "mofu",
+     "text": "飲む量がふえるほど、夜中に目が覚める回数もふえる、と報告されています。"
+    }
+   ],
+   "note": "※わかりやすくしたイメージ図です"
+  },
+  {
+   "id": "C",
+   "image": "弁護士風に缶を抱えるまさる",
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "prev": "petshop/episodes/s1e07/build/s06_raw.png",
+   "lines": [
+    {
+     "who": "masaru",
+     "text": "……でも、寝つきは、良くなる。味方。"
+    },
+    {
+     "who": "mofu",
+     "text": "前半だけ味方で、後半は、敵です。",
+     "telop": "前半だけ味方、後半は敵"
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "image": "夜中3時にぐっすり眠るまさる",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e07/build/s15_raw.png",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "寝酒をやめて、10日目。午前3時。",
+     "telop": "寝酒をやめて10日目"
+    },
+    {
+     "who": "narrator",
+     "text": "観察対象、まだ、後半。"
+    }
+   ]
+  },
+  {
+   "endcard": true,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 2.2,
+     "sub": ""
+    }
+   ]
+  }
+ ]
+}
