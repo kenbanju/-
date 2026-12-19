@@ -1,0 +1,1085 @@
+{
+ "v": 3,
+ "format": "long",
+ "title": "第10話 夜ふかしした次の日の、立て直し方（睡眠編・最終回）",
+ "speed": 1,
+ "bgm": "yuru",
+ "bgm_volume": 0.16,
+ "prev_run": 49573101776,
+ "scenes": [
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "土曜の朝9時の寝室。まさるがスーツのまま布団の上に倒れている。カーテンは閉まったまま。まくらもとに、忘年会のおしぼりとスマホ",
+   "id": "S1",
+   "note": "※20歳未満の飲酒は法律で禁止されています",
+   "chapter": "今日の結論",
+   "hud": {
+    "page": 10,
+    "memo": 0,
+    "of": 3,
+    "day": 92
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "夜ふかしした次の日は、昼まで寝て取り返すより、いつもに近い時間に起きて、光を浴びるほうが、立て直しやすくなります。",
+     "telop": "夜ふかしの翌日：昼まで寝るより、いつもに近い時間に起きて光",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "ここは、人間を観察するお店。",
+     "telop": "人間を観察するお店（フィクション）",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Day92。100日目まで、あと8日。観察対象、帰宅は、夜中の2時。",
+     "telop": "100日目まで　あと8日",
+     "telop_style": "num",
+     "se": "don",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……ぼくは、元に、戻った。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.10　100日の結果",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "昼まで寝て、\n取り返そうとしない",
+      "open": false
+     },
+     {
+      "text": "起きたら、\nまず光",
+      "open": false
+     },
+     {
+      "text": "眠い日は、\n午後の早い時間に短く",
+      "open": false
+     }
+    ]
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "睡眠編、最後のページです。わかることは、3つ。",
+     "se": "chan"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "金曜の夜の繁華街。まさるが、忘年会の会場の前で立ち止まっている。看板に「飲み放題」「朝まで」の文字。まさるのポケットから、取扱説明書の手帳がのぞいている",
+   "id": "S2",
+   "hud": {
+    "page": 10,
+    "memo": 0,
+    "of": 3,
+    "day": 92
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "時間をもどして、前の晩。Day91、金曜日。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……1次会だけ。お酒は、少しだけ。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "その決意は、1次会までは、守られた。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "2次会のカラオケで、観察対象、取扱説明書を、マイクスタンドに立てかける。",
+     "telop": "説明書、マイクスタンドに",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi"
+   ],
+   "image": "土曜の朝9時の寝室の入口。カイヌシさんが、100日分の睡眠日誌の束を抱えたまま、ぼうぜんと立っている",
+   "id": "S3",
+   "hud": {
+    "page": 10,
+    "memo": 0,
+    "of": 3,
+    "day": 92
+   },
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "まさる……100日目の、手前で……。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……もう、だめ。今日は、夕方まで、寝る。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "……店長に、電話する！",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.10　100日の結果",
+    "memo": 1,
+    "of": 3,
+    "title": "夜ふかしした次の日、昼まで寝ていい？"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [],
+   "image": "研究室風のボード。これまでの取扱説明書のページがカードのように並んでいて、そのうち「休日のずれ」「朝の光」「眠気の貯金」の3枚が光っている",
+   "id": "S4",
+   "note": "※わかりやすくしたイメージ図です",
+   "hud": {
+    "page": 10,
+    "memo": 1,
+    "of": 3,
+    "day": 92
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "夕方まで寝ると、体内時計が大きくずれて、今夜も眠れなくなりやすい。第5話の、時差ボケです。",
+     "telop": "夕方まで寝る → 今夜も眠れない",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "ただし、睡眠をけずってまで、いつもどおり早起きする必要はありません。今日は、いつもより少し遅い時間でいいので、お昼までには起きて、カーテンを開けてください。第4話です。",
+     "telop": "睡眠をけずってまで早起きしなくていい",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "それでも眠いなら、午後の早い時間に、短く昼寝。夕方の長い昼寝は、夜の眠気を使ってしまいます。第2話です。",
+     "telop": "眠いなら、午後の早い時間に短く",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "そして、今夜は、いつもの時間に布団へ。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "今日1日で、ページを、3枚使うんですね。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "はい。くずれた日のために、書いてきたようなものです。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "土曜の朝9時半の寝室。まさるが、スーツのまま、ふらふら立ち上がり、自分でカーテンを開けている。朝日がまぶしく差しこむ",
+   "id": "S5",
+   "hud": {
+    "page": 10,
+    "memo": 1,
+    "of": 3,
+    "day": 92
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "その30分後。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……くずれたら、まず、カーテン。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "自分で、開けた……！",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……第4話。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "観察対象、ページ番号で、動く。",
+     "telop": "ページ番号で動く",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.10　100日の結果",
+    "memo": 2,
+    "of": 3,
+    "title": "午後の眠気は？"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "image": "土曜の午後1時半のリビング。まさるがソファで横になり、キッチンタイマーを20分にセットしている。カイヌシさんが横で毛布をかけている",
+   "id": "S6",
+   "prev": "petshop/episodes/s1e05/build/s17_raw.png",
+   "hud": {
+    "page": 10,
+    "memo": 2,
+    "of": 3,
+    "day": 92
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day92　午後1時半",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day92。午後1時半。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……20分だけ。目覚ましは、手の届かないところ。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "第2話で学んだ、自分を信用しない技術。",
+     "telop": "目覚ましは手の届かないところ",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "20分後。観察対象、自力で起床。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "夕方に寝てない……！",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……夕方の昼寝は、夜の眠気を、食べる。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "土曜の夜11時の寝室。部屋は暗く、廊下ではスマホが充電されている。まさるが布団に入り、すぐに目を閉じている",
+   "id": "S7",
+   "hud": {
+    "page": 10,
+    "memo": 2,
+    "of": 3,
+    "day": 92
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day92　夜11時15分",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day92。夜11時15分。スマホは、廊下。お風呂は、2時間前。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "観察対象、いつもの時間に、布団へ。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "寝つくまで、5分。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "……さすがに、眠かった。",
+     "telop": "さすがに眠かった",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.10　100日の結果",
+    "memo": 3,
+    "of": 3,
+    "title": "100日の、観察結果"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "ゲームのステータス画面のようなボード。左に「Day1〜10のまさる」、右に「Day91〜100のまさる」のイラスト。右のまさるは、少しだけ顔色がよく、姿勢もいい",
+   "id": "S8",
+   "chapter": "100日の観察結果",
+   "hud": {
+    "page": 10,
+    "memo": 3,
+    "of": 3,
+    "day": 100
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day100　観察結果、発表",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day100。観察結果、発表。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "観察を始めた最初の10日間。まさるくんは、平日は夜中の2時半から3時に布団に入り、睡眠は平均で4時間40分ほど。休日は、午後4時に起きていました。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "最後の10日間。平日は11時15分に布団に入って、11時半ごろに寝つき、朝7時半に起きています。睡眠は、だいたい8時間。休日も、8時半には起きています。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "くずれた夜は、1回。そして、次の日に、立て直しました。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "まさる……！",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……ぼく、変わった？",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "くずれない人間には、なっていません。くずれても、戻れる人間になりました。",
+     "telop": "くずれても、戻れる人間に",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "card": {
+    "kind": "point",
+    "title": "：まさるの100日（Day1〜10 → Day91〜100）\n平日に布団に入る　2:30〜3:00 → 23:15\n平日の睡眠　平均4時間40分 → 約8時間\n休日の起床　16:00 → 8:30\nくずれた夜　1回（次の日に立て直し）",
+    "sub": "※物語上の記録です。人によって必要な睡眠や結果はちがいます"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 3.5,
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi",
+    "mofu"
+   ],
+   "image": "人間専門ペットショップの店内。カイヌシさんがハンカチで涙をふきながら、100日分の睡眠日誌の束を胸に抱えている。モフ店長が静かにティッシュの箱を差し出している",
+   "id": "S9",
+   "hud": {
+    "page": 10,
+    "memo": 3,
+    "of": 3,
+    "day": 100
+   },
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "100日、毎日、日誌を書いて、よかった……。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "いちばん続けたのは、カイヌシさんかもしれません。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "私のスマホも、まだ廊下で寝てます。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "飼い主の観察結果も、良好です。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru",
+    "kainushi",
+    "mofu"
+   ],
+   "image": "分厚い「人間の取扱説明書　睡眠編」の本が完成し、表紙に3つのスイッチのマークがすべて点灯している。まわりで、まさる、カイヌシさん、モフ店長が拍手している",
+   "chapter": "睡眠編のまとめ",
+   "hud": {
+    "page": 10,
+    "memo": 3,
+    "of": 3
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.5,
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "map",
+    "title": "人間の取扱説明書　睡眠編",
+    "chapters": [
+     {
+      "name": "序章",
+      "pages": [
+       1
+      ]
+     },
+     {
+      "name": "眠気の貯金",
+      "pages": [
+       2,
+       3
+      ],
+      "switch": true
+     },
+     {
+      "name": "体内時計",
+      "pages": [
+       4,
+       5
+      ],
+      "switch": true
+     },
+     {
+      "name": "おやすみモード",
+      "pages": [
+       6,
+       7,
+       8
+      ],
+      "switch": true
+     },
+     {
+      "name": "終章",
+      "pages": [
+       9,
+       10
+      ]
+     }
+    ],
+    "pages": {
+     "1": {
+      "title": "寝不足の正体",
+      "state": "done"
+     },
+     "2": {
+      "title": "眠気の貯金",
+      "state": "done"
+     },
+     "3": {
+      "title": "カフェイン",
+      "state": "done"
+     },
+     "4": {
+      "title": "朝の光",
+      "state": "done"
+     },
+     "5": {
+      "title": "休日のずれ",
+      "state": "done"
+     },
+     "6": {
+      "title": "スマホ",
+      "state": "done"
+     },
+     "7": {
+      "title": "お酒と夜食",
+      "state": "done"
+     },
+     "8": {
+      "title": "寝室とお風呂",
+      "state": "done"
+     },
+     "9": {
+      "title": "誤解と病気",
+      "state": "done"
+     },
+     "10": {
+      "title": "100日の結果",
+      "state": "done"
+     }
+    },
+    "progress": "10/10ページ",
+    "caption": "まさるのスイッチ：3つすべて点灯"
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "睡眠編、完成です。眠気の貯金。体内時計。おやすみモード。3つのスイッチが、すべて入りました。"
+    },
+    {
+     "who": "mofu",
+     "text": "全部を、一度にやる必要はありません。どれか1ページから、どうぞ。眠れない日や、昼間の強い眠気が続くときは、がまんせず、医療機関へ。"
+    }
+   ],
+   "hud": {
+    "page": 10,
+    "memo": 3,
+    "of": 3,
+    "day": 100
+   }
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.10　100日の結果",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "昼まで寝て、\n取り返そうとしない",
+      "open": true
+     },
+     {
+      "text": "起きたら、\nまず光",
+      "open": true
+     },
+     {
+      "text": "眠い日は、\n午後の早い時間に短く",
+      "open": true
+     }
+    ]
+   },
+   "chapter": "本日のメモ・次回予告",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "本日のメモ。くずれた次の日は、取り返すより、立て直す。"
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.10　100日の結果",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "昼まで寝て、\n取り返そうとしない",
+      "open": true
+     },
+     {
+      "text": "起きたら、\nまず光",
+      "open": true
+     },
+     {
+      "text": "眠い日は、\n午後の早い時間に短く",
+      "open": true
+     }
+    ],
+    "stamp": "完成"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.3,
+     "sub": "",
+     "se": "stamp"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru",
+    "mofu"
+   ],
+   "image": "人間専門ペットショップの店内。まさるが、小さなベルの目覚まし時計を、リボンをつけてモフ店長に差し出している",
+   "id": "S10",
+   "hud": {
+    "page": 10,
+    "memo": 3,
+    "of": 3,
+    "day": 100
+   },
+   "lines": [
+    {
+     "who": "masaru",
+     "text": "……店長に、お礼。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "……目覚まし時計。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……店長も、14時間は、長い。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "……ありがたく、飾っておきます。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "鳴らす気は、ない。",
+     "telop": "鳴らす気はない",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru",
+    "mofu"
+   ],
+   "image": "翌朝のペットショップ。カウンターで、まさるからもらった目覚まし時計がジリジリ鳴っている。モフ店長は、サングラスをかけたまま、まったく起きる気配がない",
+   "id": "S11",
+   "hud": {
+    "page": 10,
+    "memo": 3,
+    "of": 3,
+    "day": 101
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day101　朝7時半",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day101。朝7時半。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "店長の目覚まし時計、初出勤。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "……店長、起きず。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "店長、鳴ってます。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "……あと、13時間……。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "1時間、短縮。",
+     "telop": "1時間、短縮",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "image": "夜10時のリビング。睡眠編の本を本棚にしまったまさるが、パーティーサイズのポテトチップスの袋を抱えてソファに座っている。カイヌシさんが体重計を持って立っている",
+   "id": "S12",
+   "hud": {
+    "page": 10,
+    "memo": 3,
+    "of": 3,
+    "day": 101
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "人間の取扱説明書、睡眠編、完。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "次の取扱説明書は……体重編。",
+     "telop": "次の取扱説明書：体重編",
+     "telop_style": "label",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……眠りは、整った。次は、おなか。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "その袋、パーティー用だよ。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……ひとりで、パーティー。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "……新しい説明書を、書き始めます。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  }
+ ]
+}
