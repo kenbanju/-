@@ -1,0 +1,113 @@
+{
+ "v": 3,
+ "format": "short",
+ "title": "スマホを寝室から出したら",
+ "headline": "スマホを寝室から\n出したら…",
+ "speed": 1.05,
+ "bgm": "yuru",
+ "bgm_volume": 0.14,
+ "prev_run": 50503092213,
+ "endcard": {
+  "title": "本編：寝る前のスマホがやめられない人へ",
+  "sub": "続きは本編で"
+ },
+ "scenes": [
+  {
+   "id": "A",
+   "image": "廊下のスマホを寝室からじっと見つめるまさる",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e06/build/s12_raw.png",
+   "lines": [
+    {
+     "who": "masaru",
+     "text": "……スマホを、寝室から、出した。",
+     "telop": "スマホを寝室の外へ"
+    },
+    {
+     "who": "masaru",
+     "text": "……あの子、ひとりで、さみしくないかな。"
+    },
+    {
+     "who": "kainushi",
+     "text": "スマホは、さみしくないよ。"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "image": "夜0時の廊下で毛布にくるまるまさる",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e06/build/s13_raw.png",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "夜0時。観察対象の姿が、寝室にない。",
+     "telop": "夜0時"
+    },
+    {
+     "who": "masaru",
+     "text": "……ぼくが、廊下で寝ればいい。"
+    },
+    {
+     "who": "narrator",
+     "text": "スマホを寝室から出したら、人間も寝室から出た。",
+     "telop": "人間も寝室から出た",
+     "telop_style": "num"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "image": "店で相談するカイヌシさんとまさる",
+   "chars": [
+    "kainushi",
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e06/build/s14_raw.png",
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "店長、まさるが、スマホについていっちゃうんです。"
+    },
+    {
+     "who": "mofu",
+     "text": "先に、スマホを「おやすみ」させてください。少し時間をあけてから、まさるくんを寝室へ。"
+    },
+    {
+     "who": "mofu",
+     "text": "寝る前のスマホは、光だけでなく、「あと1本」で、眠る時間を削ります。気合いより、置き場所です。",
+     "telop": "気合いより、置き場所",
+     "telop_style": "num"
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "image": "充電スタンドに並ぶ2台のスマホ",
+   "chars": [],
+   "prev": "petshop/episodes/s1e06/build/s16_raw.png",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "スマホも、人間も、それぞれの寝床へ。",
+     "telop": "それぞれの寝床へ"
+    }
+   ]
+  },
+  {
+   "endcard": true,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 2.2,
+     "sub": ""
+    }
+   ]
+  }
+ ]
+}
