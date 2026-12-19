@@ -1,0 +1,105 @@
+{
+ "v": 3,
+ "format": "short",
+ "title": "夜ふかしの翌日、昼まで寝る？",
+ "headline": "夜ふかしの翌日\n昼まで寝る？",
+ "speed": 1.05,
+ "bgm": "yuru",
+ "bgm_volume": 0.14,
+ "prev_run": 50509060368,
+ "endcard": {
+  "title": "本編：夜ふかしした翌日はどう過ごす？",
+  "sub": "続きは本編で"
+ },
+ "scenes": [
+  {
+   "id": "A",
+   "image": "スーツのまま布団に倒れるまさる",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e10/build/s01_raw.png",
+   "lines": [
+    {
+     "who": "masaru",
+     "text": "……ぼくは、元に、戻った。",
+     "telop": "元に戻った？"
+    },
+    {
+     "who": "narrator",
+     "text": "忘年会の翌朝。帰宅は、夜中の2時。",
+     "telop": "忘年会の翌朝"
+    }
+   ],
+   "note": "※20歳未満の飲酒は法律で禁止されています"
+  },
+  {
+   "id": "B",
+   "image": "ぼうぜんとするカイヌシさん",
+   "chars": [
+    "kainushi"
+   ],
+   "prev": "petshop/episodes/s1e10/build/s04_raw.png",
+   "lines": [
+    {
+     "who": "masaru",
+     "text": "……もう、だめ。今日は、夕方まで、寝る。"
+    },
+    {
+     "who": "kainushi",
+     "text": "……店長に、電話する！"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "image": "取扱説明書のページが並ぶボード",
+   "chars": [],
+   "prev": "petshop/episodes/s1e10/build/s06_raw.png",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "夕方まで寝ると、体内時計がずれて、今夜も眠れなくなりやすいんです。",
+     "telop": "夕方まで寝る → 今夜も眠れない",
+     "telop_style": "num"
+    },
+    {
+     "who": "mofu",
+     "text": "睡眠をけずってまで早起きしなくていいので、お昼までには起きて、カーテンを開けてください。眠いなら、午後の早い時間に、短く昼寝。",
+     "telop": "お昼までに起きて、光"
+    }
+   ],
+   "note": "※わかりやすくしたイメージ図です"
+  },
+  {
+   "id": "D",
+   "image": "スーツのまま自分でカーテンを開けるまさる",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e10/build/s07_raw.png",
+   "lines": [
+    {
+     "who": "masaru",
+     "text": "……くずれたら、まず、カーテン。",
+     "telop": "くずれたら、まず光"
+    },
+    {
+     "who": "narrator",
+     "text": "観察対象、取扱説明書で、立て直す。"
+    }
+   ]
+  },
+  {
+   "endcard": true,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 2.2,
+     "sub": ""
+    }
+   ]
+  }
+ ]
+}
