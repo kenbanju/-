@@ -1,0 +1,1389 @@
+{
+ "v": 3,
+ "format": "long",
+ "title": "第6話 寝る前のスマホ、やめられないのは「光」だけじゃない",
+ "speed": 1,
+ "bgm": "yuru",
+ "bgm_volume": 0.16,
+ "prev_run": 49573101776,
+ "scenes": [
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "夜0時の寝室。電気は消えているのに、布団の中からスマホの青白い光がもれて、まさるの顔だけが照らされている",
+   "id": "S1",
+   "chapter": "今日の結論",
+   "hud": {
+    "page": 6,
+    "memo": 0,
+    "of": 3
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "寝る前のスマホは、光で眠りの準備をおくらせて、「あと1本」で、眠る時間そのものを削ります。",
+     "telop": "寝る前のスマホ → 眠る時間が削られる",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "ここは、人間を観察するお店。",
+     "telop": "人間を観察するお店（フィクション）",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……あと1本だけ。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "本日、7回目の「あと1本」である。",
+     "telop": "本日7回目の「あと1本」",
+     "telop_style": "num",
+     "se": "don",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.6　スマホ",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "夜のスマホの光は、\n眠りの準備をおくらせる",
+      "open": false
+     },
+     {
+      "text": "「あと1本」が、\n眠る時間を削る",
+      "open": false
+     },
+     {
+      "text": "スマホの置き場所を、\n寝室の外へ",
+      "open": false
+     }
+    ]
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "今日から、おやすみモードの章。わかることは、3つです。",
+     "se": "chan"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi"
+   ],
+   "image": "人間専門ペットショップの店内。カイヌシさんが睡眠日誌を広げて相談している。日誌の「寝つく時間」の欄が、ここ数日だけ遅くなっていて、赤ペンで丸がついている",
+   "id": "S2",
+   "hud": {
+    "page": 6,
+    "memo": 0,
+    "of": 3
+   },
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "店長、11時半に寝つけるようになったのに、最近また、0時半すぎなんです。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "布団に入ってから、何をしていますか？",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "……まさるが、スマホで、ネコの動画を。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……ネコは、毎日、新しい。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "ネコも、夜は寝ています。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.6　スマホ",
+    "memo": 1,
+    "of": 3,
+    "title": "夜のスマホ、体に何が起きる？"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [],
+   "image": "研究室風のボード。左に紙の本を読む人、右にタブレットを読む人。タブレット側だけ、頭の中の時計の針が後ろへずれているイメージ",
+   "id": "S3",
+   "note": "※わかりやすくしたイメージ図です",
+   "hud": {
+    "page": 6,
+    "memo": 1,
+    "of": 3
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "第4話で、夜の明るい光は、眠りに関わるホルモン、メラトニンをおさえる、という話をしました。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "アメリカの小さな研究で、健康な若い大人12人に、寝る前の4時間、タブレットで本を読む日と、紙の本を読む日を、それぞれ5日ずつ続けてもらいました。",
+     "telop": "健康な大人12人・寝る前4時間・5日間",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "タブレットの日は、紙の本の日とくらべて、寝つくまでに平均で10分ほど長くかかり、メラトニンも少なく、体内時計も遅れる方向にずれました。翌朝は、目覚めも悪かったんです。",
+     "telop": "寝つきまで　約10分長く",
+     "telop_style": "num",
+     "se": "don",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "たった10分？",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "寝る前の4時間、毎日です。それに、この実験は「読書」でした。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……ぼくは、ネコ。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "ネコのほうが、止まりにくいですね。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "夜11時半の寝室。まさるがスマホの画面の明るさを最低にして、画面に顔をくっつけるほど近づけて見ている",
+   "id": "S4",
+   "hud": {
+    "page": 6,
+    "memo": 1,
+    "of": 3,
+    "day": 51
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day51　観察対象、対策を思いつく",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day51。観察対象、対策を思いつく。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……画面を、いちばん暗くした。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "顔が、画面にくっついてるよ。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……暗いから、近づかないと、見えない。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "光は減った。距離も減った。",
+     "telop": "光は減った。距離も減った",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.6　スマホ",
+    "memo": 2,
+    "of": 3,
+    "title": "『あと1本』で、何が削られる？"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [],
+   "image": "図解風のイラスト：本には「おしまい」のページがあるが、スマホの画面は下へ下へと、どこまでも続いていくイメージ。最後の部分は暗闇に消えている",
+   "id": "S5",
+   "note": "※わかりやすくしたイメージ図です",
+   "hud": {
+    "page": 6,
+    "memo": 2,
+    "of": 3,
+    "day": 51
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "問題は、光だけではありません。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "別の小さな研究では、健康な大人9人に、寝る時間を自分で決めてもらいました。起きる時間は、朝6時に固定です。",
+     "telop": "健康な大人9人・起きる時間は固定",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "タブレットを好きなだけ使えた夜は、紙の本の夜より、寝る時刻が平均で30分ほど遅くなりました。",
+     "telop": "寝る時刻　平均約30分おそく",
+     "telop_style": "num",
+     "se": "don",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "起きる時間が決まっている人間は、寝る時間が遅れた分だけ、眠れる時間が短くなりかねません。",
+     "telop": "その分、眠れる時間が短くなりかねない",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "本には、最後のページがあります。でも、動画やSNSには、区切りがありません。やめどきを、自分で決めるしかないんです。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "「あと1本」の「1本」が、毎回増えていくんですね。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "はい。ですから、気合いより、置き場所です。",
+     "telop": "気合いより、置き場所",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi"
+   ],
+   "image": "人間専門ペットショップの店内。カイヌシさんが話を聞きながら、手元でスマホの「寝る前スマホをやめる方法」の記事を夢中でスクロールしている",
+   "id": "S6",
+   "hud": {
+    "page": 6,
+    "memo": 2,
+    "of": 3,
+    "day": 51
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "……カイヌシさん。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "はい！今、スマホのやめ方を調べてます！",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "スマホで。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "……スマホで。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "スマホは、宇宙人にも、効く。",
+     "telop": "スマホは、宇宙人にも効く",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.6　スマホ",
+    "memo": 3,
+    "of": 3,
+    "title": "じゃあ、どうする？"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi",
+    "mofu"
+   ],
+   "image": "カウンターでモフ店長が指を3本立て、カイヌシさんが真剣にメモを取っている",
+   "id": "S7",
+   "prev": "petshop/episodes/s1e05/build/s11_raw.png",
+   "chapter": "この10日間の飼育",
+   "hud": {
+    "page": 6,
+    "memo": 3,
+    "of": 3,
+    "day": 51
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "では、この10日間の飼育です。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "ひとつ。スマホの充電は、寝室の外で。国のガイドでも、寝室にスマホやタブレットを持ちこまず、できるだけ暗くして寝ることがすすめられています。",
+     "telop": "充電は、寝室の外で",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "ふたつ。寝る前のしばらく、できれば1時間くらいは、画面の外で過ごす。紙の本、ストレッチ、明日の準備。仕事の連絡がどうしても必要な人は、見る時間を決めてください。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "みっつ。目覚まし代わりにスマホを使っている人間は、目覚まし時計を用意する。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……ネコの動画は？",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "昼間に、どうぞ。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "夜11時のリビング。廊下のコンセントでスマホが充電されている。寝室のドアのすき間から、まさるが廊下のスマホをじっと見つめている",
+   "id": "S8",
+   "hud": {
+    "page": 6,
+    "memo": 3,
+    "of": 3,
+    "day": 52
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day52　スマホ、廊下で充電",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day52。スマホ、廊下で充電。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……あの子、ひとりで、さみしくないかな。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "スマホは、さみしくないよ。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "観察対象、スマホに、感情移入する。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "夜0時の廊下。まさるが、廊下のコンセントの前で毛布にくるまって座りこみ、充電中のスマホを見ている",
+   "id": "S9",
+   "hud": {
+    "page": 6,
+    "memo": 3,
+    "of": 3,
+    "day": 53
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day53　0時",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day53。0時。観察対象の姿が、寝室にない。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "まさる！？",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……ぼくが、廊下で寝ればいい。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "スマホを寝室から出したら、人間も寝室から出た。",
+     "telop": "人間も寝室から出た",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "image": "人間専門ペットショップの店内。カイヌシさんが、ぐったりした顔でカウンターに来ている。まさるは後ろで毛布をかぶっている",
+   "id": "S10",
+   "hud": {
+    "page": 6,
+    "memo": 3,
+    "of": 3,
+    "day": 53
+   },
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "店長、まさるが、スマホについていっちゃうんです。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "では、順番を変えましょう。先に、スマホを「おやすみ」させる。少し時間をあけてから、まさるくんを寝室へ。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "それと、寝る前の1時間を、まさるくんが少し楽しみにできることで埋めてください。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "楽しみ……。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……紙のネコ。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "写真集、いいですね。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "image": "夜11時のリビング。まさるがネコの写真集をめくって、満足そうにうとうとしている。その横で、カイヌシさんがソファに隠れてスマホを見ている",
+   "id": "S11",
+   "hud": {
+    "page": 6,
+    "memo": 3,
+    "of": 3,
+    "day": 55
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day55　夜11時",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day55。夜11時。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……紙のネコ、終わりがある。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "観察対象、最後のページで、あくび。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "一方、もうひとりの観察対象。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "……あと1本だけ。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……カイヌシさん。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "……はい。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "本日、飼い主の観察も、開始。",
+     "telop": "飼い主の観察、開始",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [],
+   "image": "夜10時半の廊下。充電スタンドに、スマホが2台並んで置かれている。その上に「おやすみ」と書いた小さなメモが貼ってある",
+   "id": "S12",
+   "hud": {
+    "page": 6,
+    "memo": 3,
+    "of": 3,
+    "day": 57
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day57",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day57。充電スタンドに、スマホが2台。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "まさる、私のも、おやすみさせた。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……仲間が、ふえた。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "スマホも、人間も、それぞれの寝床へ。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "朝7時半の寝室。まくらもとで、昔ながらのベルの目覚まし時計が鳴っている。まさるが目をこすりながら起き上がる",
+   "id": "S13",
+   "hud": {
+    "page": 6,
+    "memo": 3,
+    "of": 3,
+    "day": 59
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day59　朝7時半",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day59。朝7時半。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "目覚まし時計、初出勤。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……うるさい。でも、スマホを見ずに、起きられた。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "朝のニュース、見なくていいの？",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……朝の光を、見てる。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "第4話のページ、まだ有効である。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "mofu"
+   ],
+   "image": "ペットショップのカウンター。モフ店長が質問の書かれた紙を1枚読み上げている",
+   "id": "S14",
+   "prev": "petshop/episodes/s1e05/build/s15_raw.png",
+   "chapter": "店長への、よくある質問",
+   "hud": {
+    "page": 6,
+    "memo": 3,
+    "of": 3,
+    "day": 59
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "店長への、よくある質問。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "『ブルーライトをカットする眼鏡や、画面を暗くする機能は、効きますか？』",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "ブルーライトをカットする眼鏡が眠りを良くするかは、研究をまとめた報告でも、はっきりしていません。画面を暗くするのも、光を少し減らす工夫にはなりますが、「あと1本」は止まりません。まずは、置き場所です。",
+     "telop": "ブルーライトカット眼鏡：睡眠への効果は不明",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "『どうしても、仕事の連絡が気になります。』",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "寝る前に、明日やることを紙に書いて、区切りをつけてみてください。眠れない日や、昼間の強い眠気が続くときは、医療機関に相談を。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "card": {
+    "kind": "point",
+    "title": "：まさるの10日間（Day51〜60）\n寝つく時刻　0:30すぎ → 23:30\n布団の中のスマホ　約1時間 → 0分",
+    "sub": "※物語上の記録です"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Day60。観察結果。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "この10日間で、寝つく時間は、0時半すぎから、11時半に戻りました。布団の中でスマホを見ていた時間は、毎晩およそ1時間から、ゼロになりました。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "私も、ゼロです！……5日目からですけど。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "途中参加、歓迎です。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ],
+   "hud": {
+    "page": 6,
+    "memo": 3,
+    "of": 3,
+    "day": 60
+   },
+   "chapter": "観察結果"
+  },
+  {
+   "manual": {
+    "mode": "map",
+    "title": "人間の取扱説明書　睡眠編",
+    "chapters": [
+     {
+      "name": "序章",
+      "pages": [
+       1
+      ]
+     },
+     {
+      "name": "眠気の貯金",
+      "pages": [
+       2,
+       3
+      ],
+      "switch": true
+     },
+     {
+      "name": "体内時計",
+      "pages": [
+       4,
+       5
+      ],
+      "switch": true
+     },
+     {
+      "name": "おやすみモード",
+      "pages": [
+       6,
+       7,
+       8
+      ],
+      "switch": false
+     },
+     {
+      "name": "終章",
+      "pages": [
+       9,
+       10
+      ]
+     }
+    ],
+    "pages": {
+     "1": {
+      "title": "寝不足の正体",
+      "state": "done"
+     },
+     "2": {
+      "title": "眠気の貯金",
+      "state": "done"
+     },
+     "3": {
+      "title": "カフェイン",
+      "state": "done"
+     },
+     "4": {
+      "title": "朝の光",
+      "state": "done"
+     },
+     "5": {
+      "title": "休日のずれ",
+      "state": "done"
+     },
+     "6": {
+      "title": "スマホ",
+      "state": "done"
+     },
+     "7": {
+      "title": "お酒と夜食",
+      "state": "next"
+     },
+     "8": {
+      "title": "寝室とお風呂",
+      "state": "lock"
+     },
+     "9": {
+      "title": "誤解と病気",
+      "state": "lock"
+     },
+     "10": {
+      "title": "100日の結果",
+      "state": "lock"
+     }
+    },
+    "progress": "6/10ページ",
+    "caption": "まさるのスイッチ：2つ目まで点灯"
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "おやすみモードの章、1ページ目、完成です。3つ目のスイッチまで、あと2ページ。"
+    }
+   ],
+   "hud": {
+    "page": 6,
+    "memo": 3,
+    "of": 3,
+    "day": 60
+   }
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.6　スマホ",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "夜のスマホの光は、\n眠りの準備をおくらせる",
+      "open": true
+     },
+     {
+      "text": "「あと1本」が、\n眠る時間を削る",
+      "open": true
+     },
+     {
+      "text": "スマホの置き場所を、\n寝室の外へ",
+      "open": true
+     }
+    ]
+   },
+   "chapter": "本日のメモ・次回予告",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "本日のメモ。気合いより、置き場所です。"
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.6　スマホ",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "夜のスマホの光は、\n眠りの準備をおくらせる",
+      "open": true
+     },
+     {
+      "text": "「あと1本」が、\n眠る時間を削る",
+      "open": true
+     },
+     {
+      "text": "スマホの置き場所を、\n寝室の外へ",
+      "open": true
+     }
+    ],
+    "stamp": "完成"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.3,
+     "sub": "",
+     "se": "stamp"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi",
+    "mofu"
+   ],
+   "image": "人間専門ペットショップの店内。モフ店長が、カウンターの下で、ネコの写真集をこっそり読んでいる。カイヌシさんがのぞきこんでいる",
+   "id": "S15",
+   "hud": {
+    "page": 6,
+    "memo": 3,
+    "of": 3,
+    "day": 60
+   },
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "店長、それ、まさるの写真集じゃ……。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "紙なので、問題ありません。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "営業中ですよ。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "……あと1ページだけ。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "店長、本日の観察対象に追加。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "image": "夜11時のキッチン。まさるが、片手に缶ビール、片手にカップラーメンを持って、満足そうに立っている。カイヌシさんが冷蔵庫の前で固まっている",
+   "id": "S16",
+   "hud": {
+    "page": 6,
+    "memo": 3,
+    "of": 3,
+    "day": 60
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "次回。寝る前のお酒と夜食は、本当に眠りを助けるのか。",
+     "telop": "次回",
+     "telop_style": "label",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……これで、ぐっすり。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "その「ぐっすり」、後半を見てから決めましょう。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  }
+ ]
+}
