@@ -1,0 +1,109 @@
+{
+ "v": 3,
+ "format": "short",
+ "title": "お風呂は寝る直前？",
+ "headline": "お風呂は\n寝る直前？",
+ "speed": 1.05,
+ "bgm": "yuru",
+ "bgm_volume": 0.14,
+ "prev_run": 50503195350,
+ "endcard": {
+  "title": "本編：お風呂は寝る何時間前がいい？",
+  "sub": "続きは本編で"
+ },
+ "scenes": [
+  {
+   "id": "A",
+   "image": "熱い湯船で半分寝ているまさる",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e08/build/s01_raw.png",
+   "lines": [
+    {
+     "who": "masaru",
+     "text": "……寒いから、お風呂から、布団に、直行。",
+     "telop": "寝る直前に熱いお風呂"
+    },
+    {
+     "who": "narrator",
+     "text": "観察対象、湯船で、すでに半分寝ている。"
+    },
+    {
+     "who": "mofu",
+     "text": "湯船で眠ってしまうのは、危険です。",
+     "telop": "湯船での居眠りは危険",
+     "telop_style": "num"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "image": "お風呂のあと体温が下がっていく図",
+   "chars": [],
+   "prev": "petshop/episodes/s1e08/build/s05_raw.png",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "手や足から熱が逃げると、体の中心の温度が下がって、寝つきやすくなります。"
+    },
+    {
+     "who": "mofu",
+     "text": "国の睡眠ガイドによると、寝る1〜2時間前に入浴した人は、早く寝つけたと報告されています。",
+     "telop": "寝る1〜2時間前の入浴",
+     "telop_style": "num"
+    }
+   ],
+   "note": "※わかりやすくしたイメージ図です"
+  },
+  {
+   "id": "C",
+   "image": "浴室の前で首をかしげるまさる",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e08/build/s06_raw.png",
+   "lines": [
+    {
+     "who": "masaru",
+     "text": "……寝る1〜2時間前に入る。だから、寝るのを、1時半にした。"
+    },
+    {
+     "who": "narrator",
+     "text": "お風呂ではなく、睡眠のほうを、ずらした。",
+     "telop": "睡眠のほうをずらした"
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "image": "時間表を指さすまさる",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e08/build/s13_raw.png",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "寝る時間は、そのまま。お風呂を、その1〜2時間前に。熱すぎないお湯で。",
+     "telop": "寝る時間から逆算"
+    },
+    {
+     "who": "masaru",
+     "text": "……逆算、完了。"
+    }
+   ]
+  },
+  {
+   "endcard": true,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 2.2,
+     "sub": ""
+    }
+   ]
+  }
+ ]
+}
