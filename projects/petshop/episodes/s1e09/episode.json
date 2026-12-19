@@ -1,0 +1,1016 @@
+{
+ "v": 3,
+ "format": "long",
+ "title": "第9話 眠れない夜は、布団でじっとがまん？ 眠りの「よくある誤解」",
+ "speed": 1,
+ "bgm": "yuru",
+ "bgm_volume": 0.16,
+ "prev_run": 49573101776,
+ "scenes": [
+  {
+   "chars": [
+    "masaru",
+    "kainushi",
+    "mofu"
+   ],
+   "image": "人間専門ペットショップの店内が、クイズ番組のセットのようになっている。まさるが解答席で「〇」と「×」の札を持ち、カイヌシさんが司会者の蝶ネクタイをつけている。モフ店長は審査員席",
+   "id": "S1",
+   "chapter": "今日の結論",
+   "hud": {
+    "page": 9,
+    "memo": 0,
+    "of": 3
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "眠れない夜に、布団でじっとがまんするのは、逆効果のことがあります。",
+     "telop": "眠れない夜のがまんは、逆効果のことも",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "ここは、人間を観察するお店。",
+     "telop": "人間を観察するお店（フィクション）",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "始まりました！眠りの常識、〇か×か！",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……全問正解したら、何かもらえる？",
+     "telop": "3問中3問正解",
+     "telop_style": "num",
+     "se": "don",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "何も出ません。",
+     "telop": "賞品なし",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.9　誤解と病気",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "眠れないなら、\n一度布団を出るのも手",
+      "open": false
+     },
+     {
+      "text": "大きないびきは、\n熟睡の証拠とは限らない",
+      "open": false
+     },
+     {
+      "text": "眠れない日が続くなら、\n相談を",
+      "open": false
+     }
+    ]
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "終章、1ページ目。今日は、よくある誤解を、3つ、確かめます。",
+     "se": "chan"
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.9　誤解と病気",
+    "memo": 1,
+    "of": 3,
+    "title": "第1問：眠れない夜は、布団で目を閉じてじっとがまん？"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "image": "クイズ番組のセット。まさるが「〇」の札を高く上げている。司会のカイヌシさんが、まさるの答えに目を見開いている",
+   "id": "S2",
+   "hud": {
+    "page": 9,
+    "memo": 1,
+    "of": 3,
+    "day": 81
+   },
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "第1問。眠れない夜は、布団で目を閉じて、じっとがまんすれば休まる。〇か×か！",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……〇。目を閉じれば、ほぼ、睡眠。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Day81、夜0時の、観察対象の実例をご覧ください。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "夜0時の寝室。まさるが布団の中で、目を閉じているのに眉間にしわを寄せ、両手を握りしめている。頭の上に、ぐるぐるの渦巻きがいくつも浮かんでいる",
+   "id": "S3",
+   "hud": {
+    "page": 9,
+    "memo": 1,
+    "of": 3,
+    "day": 81
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Day81、夜0時。観察対象、全力で、眠ろうとしている。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……眠れ。眠れ。眠れ……。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "1時間後。目は閉じている。頭は、全開。",
+     "telop": "目は閉じている。頭は全開",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [],
+   "image": "図解風のイラスト：布団の中で目をぎらぎらさせている人と、薄暗いリビングのソファで静かに座り、眠くなったら布団に戻る人。矢印でつながっている",
+   "id": "S4",
+   "note": "※わかりやすくしたイメージ図です",
+   "hud": {
+    "page": 9,
+    "memo": 1,
+    "of": 3,
+    "day": 81
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "答えは、×。国の睡眠ガイドでは、眠くないのに無理に眠ろうとすると、かえって目がさえてしまう、とされています。",
+     "telop": "×",
+     "telop_style": "num",
+     "se": "don",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "寝つけないときの方法のひとつとして、一度、布団を出て、静かで少し暗めの、落ち着ける場所で過ごし、眠くなってから戻る、というやり方が紹介されています。",
+     "telop": "一度布団を出て、眠くなってから戻る",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "出た先で、スマホやゲームは？",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "明るくて、続きが気になるものは、ここまでのページで見たとおりです。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……がまんは、睡眠じゃなかった。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "夜0時のリビング。明かりは小さなスタンドだけ。まさるがソファで毛布にくるまり、紙のネコの写真集をゆっくりめくっている。まぶたが半分下がっている",
+   "id": "S5",
+   "hud": {
+    "page": 9,
+    "memo": 1,
+    "of": 3,
+    "day": 84
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day84　眠れない夜、ふたたび",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day84。眠れない夜、ふたたび。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……静かで、暗めで、紙のネコ。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "20分後。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……眠くなった。戻る。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "観察対象、布団と、仲直り。",
+     "telop": "布団と仲直り",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.9　誤解と病気",
+    "memo": 2,
+    "of": 3,
+    "title": "第2問：大きないびきは、ぐっすり眠っている証拠？"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "image": "クイズ番組のセット。司会のカイヌシさんが、スマホの「いびきは熟睡の証拠」というネット記事の画面を、自信満々に見せている。まさるは「〇」と「×」の札を両方持って迷っている",
+   "id": "S6",
+   "hud": {
+    "page": 9,
+    "memo": 2,
+    "of": 3,
+    "day": 84
+   },
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "第2問。大きないびきは、ぐっすり眠っている証拠。〇か×か！……私は〇だと思います！",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "司会者は、答えないでください。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……×。だって、店長のいびきは、うるさいけど、店長は、いつも眠そう。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "……私は、人間ではありません。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "根拠は不正確。答えは、正解。",
+     "telop": "根拠は不正確。答えは正解",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [],
+   "image": "図解風のイラスト：眠っている人の、のどの空気の通り道が細くなって、空気がうまく通らず、大きないびきになっているイメージ",
+   "id": "S7",
+   "note": "※わかりやすくしたイメージ図です",
+   "hud": {
+    "page": 9,
+    "memo": 2,
+    "of": 3,
+    "day": 84
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "答えは、×。大きないびきは、眠っているあいだに、のどの空気の通り道が狭くなっているサインのことがあります。",
+     "telop": "×",
+     "telop_style": "num",
+     "se": "don",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "第1話で少しだけ出てきた、閉塞性睡眠時無呼吸です。国のガイドで、睡眠に関係する病気のうち、最も注意が必要とされています。",
+     "telop": "閉塞性睡眠時無呼吸",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "呼吸が止まったり弱くなったりするたびに体が目を覚まし、深く眠れなくなります。そのため、昼間に強い眠気が出たり、「休めた」と感じにくくなったりします。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "肥満は、いちばん大きな危険因子ですが、やせている人でもなることがあります。それに、本人は「よく眠れている」と思っていることが多いんです。",
+     "telop": "本人は気づきにくい",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [],
+   "image": "取扱説明書の1ページのようなカード。「こんなときは、医療機関へ」という見出しと、3つのチェック項目",
+   "id": "S8",
+   "hud": {
+    "page": 9,
+    "memo": 2,
+    "of": 3,
+    "day": 84
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "家族に、いびきが大きい、息が止まっている、と言われた。昼間の強い眠気が続く。しっかり寝ているはずなのに、休めた感じがしない。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "こうしたときは、専門の医療機関で相談してください。検査をしないと、わからないことです。",
+     "telop": "検査しないとわからない",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "それから、昼間に強い眠気がある日は、車の運転を控えてください。",
+     "telop": "強い眠気の日は、運転を控える",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "card": {
+    "kind": "point",
+    "title": "：こんなときは、医療機関へ\n□ 大きないびき、息が止まると言われた\n□ 昼間の強い眠気が続く\n□ 寝ているのに、休めた感じがしない",
+    "sub": "※強い眠気がある日は、運転を控える"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 3.5,
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.9　誤解と病気",
+    "memo": 3,
+    "of": 3,
+    "title": "第3問：眠れない日が続くのは、気合いが足りないから？"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "image": "クイズ番組のセット。司会のカイヌシさんが、最後の問題のカードを読み上げている。まさるが、今度は迷わず「×」の札を上げている",
+   "id": "S9",
+   "hud": {
+    "page": 9,
+    "memo": 3,
+    "of": 3,
+    "day": 84
+   },
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "最終問題。眠れない日が続くのは、気合いが足りないから。〇か×か！",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……×。気合いを入れたら、Day81みたいになる。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "自分の失敗を、根拠に……！",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "答えは、×です。",
+     "telop": "×",
+     "telop_style": "num",
+     "se": "don",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "寝る時間も環境も整っているのに、なかなか寝つけない、夜中に何度も目が覚める。そのせいで昼間に困っている。それが続くなら、不眠症という病気のこともあります。",
+     "telop": "続くなら、不眠症のことも",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "がまんせず、医療機関に相談してください。眠るための薬について不安がある人も、自分の判断でやめたり増やしたりせず、かかりつけの医師に相談を。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "観察対象、全問正解。賞品は、ない。",
+     "telop": "3問中3問正解",
+     "telop_style": "num",
+     "se": "don",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru",
+    "kyaku"
+   ],
+   "image": "人間専門ペットショップの店内。目の下にクマのある新しい人間のお客さん（若い会社員風）が、スマホを握りしめてカウンターの前に立っている。その横に、まさるが立っている",
+   "id": "S10",
+   "hud": {
+    "page": 9,
+    "memo": 3,
+    "of": 3,
+    "day": 88
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day88　お店に、新しいお客さん",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day88。お店に、新しいお客さん。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "kyaku",
+     "text": "……夜、眠れなくて。布団で、ずっと、がまんしてて。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……ぼくも、Day81に、全力で、がまんした。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kyaku",
+     "text": "……どうなりました？",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……1時間、頭が、全開だった。だから今は、一回、布団を出る。紙のネコを見る。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kyaku",
+     "text": "……紙の、ネコ。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……眠れない日が、ずっと続いたら、病院。店長が、言ってた。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "まさるが、自分の話で、説明してる……！",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "……私の仕事が、ひとつ減りました。",
+     "telop": "店長の仕事が減った",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "card": {
+    "kind": "point",
+    "title": "：まさるの10日間（Day81〜90）\n眠れない夜　2回（2回目は、布団を出て、眠くなってから戻れた）\nクイズ　3問中3問正解",
+    "sub": "※物語上の記録です"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Day90。観察結果。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "この10日間で、眠れない夜は2回。2回目は、布団を出て、眠くなってから戻れました。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "私も、ネットの記事を、そのまま信じるのを、やめました！",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "司会者の成長も、記録しておきます。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ],
+   "hud": {
+    "page": 9,
+    "memo": 3,
+    "of": 3,
+    "day": 90
+   },
+   "chapter": "観察結果"
+  },
+  {
+   "manual": {
+    "mode": "map",
+    "title": "人間の取扱説明書　睡眠編",
+    "chapters": [
+     {
+      "name": "序章",
+      "pages": [
+       1
+      ]
+     },
+     {
+      "name": "眠気の貯金",
+      "pages": [
+       2,
+       3
+      ],
+      "switch": true
+     },
+     {
+      "name": "体内時計",
+      "pages": [
+       4,
+       5
+      ],
+      "switch": true
+     },
+     {
+      "name": "おやすみモード",
+      "pages": [
+       6,
+       7,
+       8
+      ],
+      "switch": true
+     },
+     {
+      "name": "終章",
+      "pages": [
+       9,
+       10
+      ]
+     }
+    ],
+    "pages": {
+     "1": {
+      "title": "寝不足の正体",
+      "state": "done"
+     },
+     "2": {
+      "title": "眠気の貯金",
+      "state": "done"
+     },
+     "3": {
+      "title": "カフェイン",
+      "state": "done"
+     },
+     "4": {
+      "title": "朝の光",
+      "state": "done"
+     },
+     "5": {
+      "title": "休日のずれ",
+      "state": "done"
+     },
+     "6": {
+      "title": "スマホ",
+      "state": "done"
+     },
+     "7": {
+      "title": "お酒と夜食",
+      "state": "done"
+     },
+     "8": {
+      "title": "寝室とお風呂",
+      "state": "done"
+     },
+     "9": {
+      "title": "誤解と病気",
+      "state": "done"
+     },
+     "10": {
+      "title": "100日の結果",
+      "state": "next"
+     }
+    },
+    "progress": "9/10ページ",
+    "caption": "まさるのスイッチ：3つすべて点灯"
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "終章、1ページ目、完成です。残りは、あと1ページ。"
+    }
+   ],
+   "hud": {
+    "page": 9,
+    "memo": 3,
+    "of": 3,
+    "day": 90
+   }
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.9　誤解と病気",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "眠れないなら、\n一度布団を出るのも手",
+      "open": true
+     },
+     {
+      "text": "大きないびきは、\n熟睡の証拠とは限らない",
+      "open": true
+     },
+     {
+      "text": "眠れない日が続くなら、\n相談を",
+      "open": true
+     }
+    ]
+   },
+   "chapter": "本日のメモ・次回予告",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "本日のメモ。眠りの悩みは、がまんより、相談です。"
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.9　誤解と病気",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "眠れないなら、\n一度布団を出るのも手",
+      "open": true
+     },
+     {
+      "text": "大きないびきは、\n熟睡の証拠とは限らない",
+      "open": true
+     },
+     {
+      "text": "眠れない日が続くなら、\n相談を",
+      "open": true
+     }
+    ],
+    "stamp": "完成"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.3,
+     "sub": "",
+     "se": "stamp"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "夜の繁華街。まさるが、忘年会の会場の看板の前で立ち止まっている。看板には「飲み放題」「朝まで」の文字。まさるのポケットから、取扱説明書の手帳がのぞいている",
+   "id": "S11",
+   "hud": {
+    "page": 9,
+    "memo": 3,
+    "of": 3,
+    "day": 90
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "次回、睡眠編、最終回。100日目を前に、観察対象に、最大の試練。",
+     "telop": "次回",
+     "telop_style": "label",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……忘年会。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "……取扱説明書は、持ちましたか。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  }
+ ]
+}
