@@ -1,0 +1,1150 @@
+{
+ "v": 3,
+ "format": "long",
+ "title": "第8話 お風呂は寝る直前？ それとも1〜2時間前？",
+ "speed": 1,
+ "bgm": "yuru",
+ "bgm_volume": 0.16,
+ "prev_run": 49573101776,
+ "scenes": [
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "冬の夜11時半の浴室。湯気がもうもうと立ちこめる中、まさるが熱いお湯につかったまま、顔を真っ赤にして目を閉じかけている",
+   "id": "S1",
+   "chapter": "今日の結論",
+   "hud": {
+    "page": 8,
+    "memo": 0,
+    "of": 3
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "寝つきを良くしたいなら、お風呂は、寝る直前より、寝る1〜2時間前がおすすめです。",
+     "telop": "お風呂は、寝る1〜2時間前",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "ここは、人間を観察するお店。",
+     "telop": "人間を観察するお店（フィクション）",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……寒いから、お風呂から、そのまま布団に、直行。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "観察対象、湯船で、すでに半分寝ている。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.8　寝室とお風呂",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "お風呂は、\n寝る1〜2時間前に",
+      "open": false
+     },
+     {
+      "text": "熱すぎるお湯は、\nかえって目がさえる",
+      "open": false
+     },
+     {
+      "text": "寝室は暗く、\n冬は寒すぎずに",
+      "open": false
+     }
+    ]
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "おやすみモードの章、3ページ目。わかることは、3つです。",
+     "se": "chan"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "image": "人間専門ペットショップの店内。カイヌシさんが、まさるの「お風呂に入った時刻」を書いた表を見せている。時刻は、毎日23時半〜0時",
+   "id": "S2",
+   "hud": {
+    "page": 8,
+    "memo": 0,
+    "of": 3
+   },
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "店長、寒くなってから、まさるが、寝る直前に、熱いお風呂に長く入るんです。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "おとといは、湯船で寝ちゃってて。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "……それは、危ないです。湯船で眠ってしまうのは、おぼれる事故につながります。",
+     "telop": "湯船での居眠りは危険",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "はい、すぐ起こしました。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "では、お風呂の時間を、見直しましょう。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "お風呂の話ですね。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "…………。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "店長の頭の毛、すべて逆立つ。",
+     "telop": "店長の頭の毛、逆立つ",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.8　寝室とお風呂",
+    "memo": 1,
+    "of": 3,
+    "title": "お風呂は、いつ入る？"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [],
+   "image": "図解風のイラスト：お風呂で温まった体から、手足を通して熱がふわっと外へ逃げ、そのあと体の中心の温度を表す線が、ゆっくり下り坂になっていくイメージ。下り坂のとちゅうに布団の絵",
+   "id": "S3",
+   "note": "※わかりやすくしたイメージ図です",
+   "hud": {
+    "page": 8,
+    "memo": 1,
+    "of": 3
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "……人間の体の中心の温度は、夜にかけて下がっていきます。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "手や足から熱が逃げると、体の中心の温度が下がって、寝つきやすくなります。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "国の睡眠ガイドによると、寝る1〜2時間前に入浴した人は、入浴しなかったときとくらべて、早く寝つけたと報告されています。",
+     "telop": "寝る1〜2時間前の入浴 → 早く寝つけた",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "お風呂のあと、体が冷めていく下り坂で、布団に入るんですね。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "……はい。私は、その坂を、一度も下ったことがありません。",
+     "telop": "店長、坂を下ったことがない",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "冬の夜11時の浴室の前。まさるが、浴室のドアの前でタオルを首にかけ、時計を見ながら首をかしげている",
+   "id": "S4",
+   "hud": {
+    "page": 8,
+    "memo": 1,
+    "of": 3,
+    "day": 72
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day72　観察対象、さっそく実行",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day72。観察対象、さっそく実行。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……寝る1〜2時間前に、入る。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "えらい！",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……だから、寝るのを、1時半にした。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "お風呂ではなく、睡眠のほうを、ずらした。",
+     "telop": "睡眠のほうをずらした",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.8　寝室とお風呂",
+    "memo": 2,
+    "of": 3,
+    "title": "熱いお湯のほうが、よく眠れる？"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [],
+   "image": "研究室風のボード。ぐつぐつ煮える大きな鍋のようなお風呂に、目がぎらぎらした小さな人が入っている絵と、ほどよい湯気のお風呂でほっとしている人の絵",
+   "id": "S5",
+   "note": "※わかりやすくしたイメージ図です",
+   "hud": {
+    "page": 8,
+    "memo": 2,
+    "of": 3,
+    "day": 72
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "熱すぎるお湯は、体を興奮させて、かえって寝つきが遅くなることがある、とされています。",
+     "telop": "熱すぎるお湯 → 寝つきが遅くなることも",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "寒い日ほど、熱いお湯に長く入りたくなります。でも、のぼせたり、湯船で眠ってしまったりするのは危険です。熱すぎないお湯で、ほどほどに。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……ぬるいと、出られない。寒いから。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "では、出たあとの部屋を、寒くしすぎないことです。次のメモへ。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.8　寝室とお風呂",
+    "memo": 3,
+    "of": 3,
+    "title": "冬の寝室は、どうする？"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [],
+   "image": "図解風のイラスト：冬の寝室。照明は消えて暗く、厚手のカーテン。布団の中は暖かそうで、部屋には温度計。廊下には足もとだけを照らす小さな明かり",
+   "id": "S6",
+   "note": "※わかりやすくしたイメージ図です",
+   "hud": {
+    "page": 8,
+    "memo": 3,
+    "of": 3,
+    "day": 72
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "まず、寝室は、できるだけ暗く。国のガイドでは、眠っているあいだの弱い光でも、夜中に目が覚めやすくなる、とされています。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "夜中にトイレに起きる人は、足もとだけを照らす小さな明かりにすると、転ばずにすみます。",
+     "telop": "夜中のトイレは足もとの小さな明かり",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "次に、冬の温度。布団の中が暖かければ、部屋が少し寒くても、眠りへの影響ははっきりしない、とされています。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "ただ、寒い部屋では、夜中に血圧が上がりやすく、体への負担になります。WHOは、寒さから健康を守るために、冬の室温を18度以上にすることをすすめています。眠りにいちばんいい温度、という意味ではありません。",
+     "telop": "冬の室温18℃以上（寒さから健康を守る目安）",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "お風呂上がりの部屋と、寝室を、寒くしすぎない。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "そうすれば、ぬるめのお湯でも、出られます。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi",
+    "mofu"
+   ],
+   "image": "人間専門ペットショップの店内。カイヌシさんが「店長も、ぬるめなら」と言いながらお風呂のチラシを見せ、モフ店長がカウンターの下に完全に隠れて、頭のアンテナだけ出している",
+   "id": "S7",
+   "hud": {
+    "page": 8,
+    "memo": 3,
+    "of": 3,
+    "day": 72
+   },
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "店長も、ぬるめのお湯なら、いけるんじゃないですか？",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "……本日は、閉店しました。",
+     "telop": "店長、営業時間を短縮",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "まだお昼ですよ。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "店長、営業時間を、自分で短縮。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi",
+    "mofu"
+   ],
+   "image": "カウンターでモフ店長が指を3本立て、カイヌシさんが真剣にメモを取っている",
+   "id": "S8",
+   "prev": "petshop/episodes/s1e05/build/s11_raw.png",
+   "chapter": "この10日間の飼育",
+   "hud": {
+    "page": 8,
+    "memo": 3,
+    "of": 3,
+    "day": 72
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "では、この10日間の飼育です。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "ひとつ。寝る時間は、そのまま。お風呂を、その1〜2時間前に動かす。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "ふたつ。お湯は、熱すぎず。湯船で眠くなったら、すぐ出る。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "みっつ。脱衣所と寝室を、寒くしすぎない。寝室の明かりは、消す。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……お風呂から、逆算。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "寝る時間から、逆算です。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "冬の夜9時半の浴室の前。まさるがタオルを首にかけ、ドアに貼った手書きの時間表（7:30起きる、23:15布団、21:30お風呂）を指さしている",
+   "id": "S9",
+   "hud": {
+    "page": 8,
+    "memo": 3,
+    "of": 3,
+    "day": 74
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day74　夜9時半",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day74。夜9時半。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……逆算、完了。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "湯加減は？",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……熱すぎない。ぬるすぎない。説明書どおり。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "観察対象、湯加減まで、取扱説明書で決める。",
+     "telop": "湯加減まで説明書どおり",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "image": "冬の夜10時半の脱衣所。まさるがお風呂から出た瞬間、寒さで固まり、湯船に引き返そうとしている。カイヌシさんが、小さなヒーターを持って脱衣所に駆けこんでくる",
+   "id": "S10",
+   "hud": {
+    "page": 8,
+    "memo": 3,
+    "of": 3,
+    "day": 76
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day76　夜10時半",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day76。夜10時半。脱衣所の気温に、観察対象、敗北。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……もう1回、入る。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "待って！脱衣所、あっためるから！",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "飼い主、ヒーターを持って、救出に向かう。",
+     "telop": "飼い主、救出に向かう",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "image": "冬の夜11時15分の寝室。部屋は暗く、まさるが自然にあくびをしながら布団に入っていく。カイヌシさんがドアのすき間から、親指を立てている",
+   "id": "S11",
+   "hud": {
+    "page": 8,
+    "memo": 3,
+    "of": 3,
+    "day": 79
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day79　夜11時15分",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day79。夜11時15分。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……ふぁあ。体が、下り坂。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "自分から……！",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "観察対象、坂の途中で、布団に乗る。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "card": {
+    "kind": "point",
+    "title": "：まさるの10日間（Day71〜80）\nお風呂　23:30〜0:00 → 21:30ごろ\n布団に入ってから寝つくまで　約40分 → 約15分\n湯船での居眠り　2回 → 0回",
+    "sub": "※物語上の記録です"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Day80。観察結果。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "この10日間で、お風呂の時間は、寝る直前から、寝る1時間半ほど前に。布団に入ってから寝つくまでの時間は、およそ40分から15分になりました。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "湯船で寝ちゃうことも、なくなりました！",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "それが、いちばんの結果です。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ],
+   "hud": {
+    "page": 8,
+    "memo": 3,
+    "of": 3,
+    "day": 80
+   },
+   "chapter": "観察結果"
+  },
+  {
+   "manual": {
+    "mode": "map",
+    "title": "人間の取扱説明書　睡眠編",
+    "chapters": [
+     {
+      "name": "序章",
+      "pages": [
+       1
+      ]
+     },
+     {
+      "name": "眠気の貯金",
+      "pages": [
+       2,
+       3
+      ],
+      "switch": true
+     },
+     {
+      "name": "体内時計",
+      "pages": [
+       4,
+       5
+      ],
+      "switch": true
+     },
+     {
+      "name": "おやすみモード",
+      "pages": [
+       6,
+       7,
+       8
+      ],
+      "switch": true
+     },
+     {
+      "name": "終章",
+      "pages": [
+       9,
+       10
+      ]
+     }
+    ],
+    "pages": {
+     "1": {
+      "title": "寝不足の正体",
+      "state": "done"
+     },
+     "2": {
+      "title": "眠気の貯金",
+      "state": "done"
+     },
+     "3": {
+      "title": "カフェイン",
+      "state": "done"
+     },
+     "4": {
+      "title": "朝の光",
+      "state": "done"
+     },
+     "5": {
+      "title": "休日のずれ",
+      "state": "done"
+     },
+     "6": {
+      "title": "スマホ",
+      "state": "done"
+     },
+     "7": {
+      "title": "お酒と夜食",
+      "state": "done"
+     },
+     "8": {
+      "title": "寝室とお風呂",
+      "state": "done"
+     },
+     "9": {
+      "title": "誤解と病気",
+      "state": "next"
+     },
+     "10": {
+      "title": "100日の結果",
+      "state": "lock"
+     }
+    },
+    "progress": "8/10ページ",
+    "caption": "まさるのスイッチ：3つ目が点灯"
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "おやすみモードの章、完成です。3つ目のスイッチが、入りました。"
+    },
+    {
+     "who": "kainushi",
+     "text": "スイッチ、3つ、ぜんぶ……！"
+    },
+    {
+     "who": "masaru",
+     "text": "……全部、点いた。"
+    }
+   ],
+   "hud": {
+    "page": 8,
+    "memo": 3,
+    "of": 3,
+    "day": 80
+   }
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.8　寝室とお風呂",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "お風呂は、\n寝る1〜2時間前に",
+      "open": true
+     },
+     {
+      "text": "熱すぎるお湯は、\nかえって目がさえる",
+      "open": true
+     },
+     {
+      "text": "寝室は暗く、\n冬は寒すぎずに",
+      "open": true
+     }
+    ]
+   },
+   "chapter": "本日のメモ・次回予告",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "本日のメモ。お風呂は、寝る時間から逆算です。"
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.8　寝室とお風呂",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "お風呂は、\n寝る1〜2時間前に",
+      "open": true
+     },
+     {
+      "text": "熱すぎるお湯は、\nかえって目がさえる",
+      "open": true
+     },
+     {
+      "text": "寝室は暗く、\n冬は寒すぎずに",
+      "open": true
+     }
+    ],
+    "stamp": "完成"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.3,
+     "sub": "",
+     "se": "stamp"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "kainushi",
+    "mofu"
+   ],
+   "image": "閉店後のペットショップ。カイヌシさんが、モフ店長に小さな「ぬれタオル」を差し出している。モフ店長は、タオルの端を、触手の先だけでちょんとつまんでいる",
+   "id": "S12",
+   "hud": {
+    "page": 8,
+    "memo": 3,
+    "of": 3,
+    "day": 80
+   },
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "店長、お風呂がだめなら、せめて、これで。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "……触手の先だけなら。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "手足から熱が逃げると、眠りやすいんですよね。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "……今夜は、よく眠れそうです。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "ぬれたのは、触手の先、1センチである。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "image": "夜0時の寝室。まさるが布団の中で目をぎらぎらさせ、天井を見つめている。その横で、カイヌシさんが「いびきは熟睡の証拠」と書かれたネット記事を見て、うなずいている",
+   "id": "S13",
+   "hud": {
+    "page": 8,
+    "memo": 3,
+    "of": 3,
+    "day": 80
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "次回、終章。眠りの「よくある誤解」と、気をつけたい病気。",
+     "telop": "次回",
+     "telop_style": "label",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……眠れないときは、目を閉じて、じっとがまん。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "いびきは、ぐっすりの証拠！",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "おふたりとも、次のページで、確かめましょう。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  }
+ ]
+}
