@@ -25,7 +25,8 @@
      }
     }
    ],
-   "chapter": "はじめに 同じ6時間なのに"
+   "chapter": "はじめに 同じ6時間なのに",
+   "prev": "shinjoshiki/episodes/e01/build/s01_raw.png"
   },
   {
    "infographic": {
@@ -138,7 +139,8 @@
       "move": "none"
      }
     }
-   ]
+   ],
+   "prev": "shinjoshiki/episodes/e01/build/s03_raw.png"
   },
   {
    "chars": [],
@@ -185,7 +187,8 @@
      }
     }
    ],
-   "chapter": "1. 母と娘の遺伝子"
+   "chapter": "1. 母と娘の遺伝子",
+   "prev": "shinjoshiki/episodes/e01/build/s04_raw.png"
   },
   {
    "chars": [],
@@ -240,7 +243,8 @@
       "move": "none"
      }
     }
-   ]
+   ],
+   "prev": "shinjoshiki/episodes/e01/build/s05_raw.png"
   },
   {
    "chars": [],
@@ -269,7 +273,8 @@
      "se": "pon"
     }
    ],
-   "chapter": "2. 寝不足なのに、なぜ平気だと感じるのか"
+   "chapter": "2. 寝不足なのに、なぜ平気だと感じるのか",
+   "prev": "shinjoshiki/episodes/e01/build/s06_raw.png"
   },
   {
    "card": {
@@ -369,7 +374,8 @@
       "move": "none"
      }
     }
-   ]
+   ],
+   "prev": "shinjoshiki/episodes/e01/build/s09_raw.png"
   },
   {
    "card": {
@@ -431,7 +437,8 @@
      }
     }
    ],
-   "chapter": "3. 38時間眠らずに、差がついた双子"
+   "chapter": "3. 38時間眠らずに、差がついた双子",
+   "prev": "shinjoshiki/episodes/e01/build/s11_raw.png"
   },
   {
    "infographic": {
@@ -587,7 +594,8 @@
      }
     }
    ],
-   "chapter": "4. 遺伝子だけでは、説明できなかった"
+   "chapter": "4. 遺伝子だけでは、説明できなかった",
+   "prev": "shinjoshiki/episodes/e01/build/s14_raw.png"
   },
   {
    "card": {
@@ -764,7 +772,8 @@
      "se": "pon"
     }
    ],
-   "chapter": "5. あなたの睡眠は、足りているか"
+   "chapter": "5. あなたの睡眠は、足りているか",
+   "prev": "shinjoshiki/episodes/e01/build/s17_raw.png"
   },
   {
    "chars": [],
@@ -801,7 +810,8 @@
      },
      "se": "pon"
     }
-   ]
+   ],
+   "prev": "shinjoshiki/episodes/e01/build/s17_raw.png"
   },
   {
    "chars": [],
@@ -866,7 +876,8 @@
      }
     }
    ],
-   "chapter": "まとめ・次回"
+   "chapter": "まとめ・次回",
+   "prev": "shinjoshiki/episodes/e01/build/s01_raw.png"
   },
   {
    "endcard": true,
@@ -879,5 +890,6 @@
     }
    ]
   }
- ]
+ ],
+ "prev_run": 51632924150
 }
