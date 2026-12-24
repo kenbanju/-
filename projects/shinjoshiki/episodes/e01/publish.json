@@ -1,0 +1,56 @@
+{
+ "title": "「6時間睡眠で平気」は本当か？研究でわかったショートスリーパーの正体",
+ "description": "「自分は6時間睡眠で平気」。本当でしょうか？\n毎晩6時間ほどで元気な母と娘から見つかった遺伝子の違い。一方で、6時間の寝床を2週間続けた人たちは、注意力が徹夜並みに落ちても気づきませんでした。ショートスリーパーの正体を、実際の研究から確かめます。\n\n■ もくじ\n{chapters}\n\n■ 出典\n{sources}\n\n■ ご注意\n・一般的な健康情報の紹介です。診断や治療の代わりにはなりません。\n・紹介した断眠の実験は、研究者の管理下で行われたものです。真似しないでください。\n・昼間の強い眠気が続くとき、大きないびきを指摘されたときは、医療機関に相談してください。眠気が強い日は車の運転を控えてください。\n・イラストは画像生成AI、声は音声合成で制作し、公開前に人が内容を確認しています。イラストはイメージです。\n・音声：{credit}\n\n#健康の新常識 #ショートスリーパー #睡眠",
+ "tags": [
+  "ショートスリーパー",
+  "6時間睡眠",
+  "睡眠時間",
+  "寝不足",
+  "遺伝子",
+  "睡眠",
+  "健康の新常識"
+ ],
+ "category_id": 27,
+ "contains_synthetic_media": false,
+ "first_chapter": "はじめに 同じ6時間なのに",
+ "thumbnail": {
+  "image": "s03_raw.png",
+  "text": "6時間で平気？\n実は寝不足？",
+  "hi": 1,
+  "label": "健康の新常識 #01"
+ },
+ "sources": [
+  {
+   "title": "He ほか（2009）Science 325:866-870（DEC2）",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2884988/"
+  },
+  {
+   "title": "Van Dongen ほか（2003）Sleep 26:117-126（14日間の睡眠制限）",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12683469/"
+  },
+  {
+   "title": "McHill ほか（2018）PNAS 115:6070-6075",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6003377/"
+  },
+  {
+   "title": "Pellegrino ほか（2014）Sleep 37:1327-1336（双子の研究）",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4096202/"
+  },
+  {
+   "title": "Shi ほか（2019）Neuron 103:1044-1055（ADRB1）",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31473062/"
+  },
+  {
+   "title": "Weedon ほか（2022）PLOS Genetics 18:e1010356（約19万人の研究）",
+   "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1010356"
+  },
+  {
+   "title": "Chen ほか（2025）PNAS 122:e2500356122（SIK3）",
+   "url": "https://doi.org/10.1073/pnas.2500356122"
+  },
+  {
+   "title": "厚生労働省「健康づくりのための睡眠ガイド2023」",
+   "url": "https://www.mhlw.go.jp/content/001305530.pdf"
+  }
+ ]
+}
