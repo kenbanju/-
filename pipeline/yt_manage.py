@@ -70,7 +70,11 @@ def main():
                     "status": {"privacyStatus": os.environ.get("PL_PRIVACY", "public")}}
             pl = call("POST", "playlists", tok, {"part": "snippet,status"}, body)
             lines.append(f"- 再生リストを作成: {title}（https://www.youtube.com/playlist?list={pl['id']}）")
-        items = call("GET", "playlistItems", tok, {"part": "snippet", "playlistId": pl["id"], "maxResults": 50})["items"]
+            import time
+            time.sleep(10)  # 作った直後は見つからないことがある
+            items = []
+        else:
+            items = call("GET", "playlistItems", tok, {"part": "snippet", "playlistId": pl["id"], "maxResults": 50})["items"]
         have = {i["snippet"]["resourceId"]["videoId"]: i for i in items}
         # 並び順は再生リストの設定（例：公開日の古い順）に任せる
         for vid in ids:
