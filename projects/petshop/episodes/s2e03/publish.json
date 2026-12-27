@@ -1,0 +1,34 @@
+{
+ "title": "ゲームしながら食べると、あとでまた食べたくなる？",
+ "description": "ゲームや動画を見ながらごはんを食べて、30分後にまたお菓子…ということはありませんか？\nイギリスの実験から、ながら食べと満腹感、食べた記憶の関係を見ていきます。\n人間の取扱説明書 体重編、3ページ目「ながら食べ」。\n\n「人間の取扱説明書」は、からだのことを笑いながら学べるアニメシリーズです。\n舞台は人間専門のお店。店長のモフが、人間「まさる」を100日かけて観察します（物語はフィクションです）。\n\n前回：体重編 #02「大袋のお菓子、気づくと空？」\n\n■ もくじ\n{chapters}\n\n■ 人間の取扱説明書（体重編）\np.1 年末年始の体重\np.2 大袋\np.3 ながら食べ（今回）\np.4 睡眠と食欲\np.5 体を動かす\np.6〜10 つづく\n\n■ 出典\n{sources}\n\n■ ご注意\n・一般的な健康情報の紹介です。診断や治療の代わりにはなりません。\n・急な体重の変化がある人、食事や体重のことで不安が強い人は、医療機関などに相談してください。\n・まさるの記録は、番組で作った架空のものです。\n・キャラクターはアニメの登場人物で、医師などの専門家ではありません。\n・絵は画像生成AI、声は音声合成で制作し、公開前に人が内容を確認しています。\n・音声：{credit}\n\n#からだ日和 #人間の取扱説明書 #ながら食べ",
+ "tags": [
+  "ながら食べ",
+  "ゲーム",
+  "満腹感",
+  "間食",
+  "食べ方",
+  "アニメ",
+  "人間の取扱説明書",
+  "からだ日和"
+ ],
+ "category_id": 27,
+ "contains_synthetic_media": false,
+ "first_chapter": "今日の結論",
+ "thumbnail": {
+  "image": "s07_raw.png",
+  "text": "ゲームしながら\n食べると？",
+  "hi": 1,
+  "label": "体重編 #03"
+ },
+ "sources": [
+  {
+   "title": "Oldham-Cooper RE ほか. Playing a computer game during lunch affects fullness, memory for lunch, and later snack intake. Am J Clin Nutr. 2011",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21147857/"
+  },
+  {
+   "title": "Higgs S, Donohoe JE. Focusing on food during lunch enhances lunch memory and decreases later snack intake. Appetite. 2011",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21569808/"
+  }
+ ],
+ "drive_name": "体重編_第03話"
+}

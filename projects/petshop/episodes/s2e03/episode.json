@@ -1,0 +1,811 @@
+{
+ "v": 3,
+ "format": "long",
+ "title": "体重編 #03 ゲームしながら食べると、あとでまた食べたくなる？",
+ "speed": 1,
+ "bgm": "yuru",
+ "bgm_volume": 0.16,
+ "scenes": [
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "夜9時のリビング。まさるがゲームのコントローラーを握ったまま、口にからあげをくわえている。テーブルの上の晩ごはんの皿は、いつのまにか空",
+   "id": "S1",
+   "chapter": "今日の結論",
+   "hud": {
+    "page": 3,
+    "memo": 0,
+    "of": 3,
+    "day": 21
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "食事中、画面に気を取られると、満腹感や、食べた記憶に影響することがあります。",
+     "telop": "画面に気を取られると、満腹感や記憶に影響することも",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "ここは、人間を観察するお店。",
+     "telop": "人間を観察するお店（フィクション）",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Day21。観察対象、ゲームをしながら、晩ごはんを完食。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……晩ごはん、まだ？",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "今、食べ終わったよ。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.3　ながら食べ",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "ゲームしながら食べると、\n満腹感がうすかった",
+      "open": false
+     },
+     {
+      "text": "あとのおやつを、\n多く食べていた",
+      "open": false
+     },
+     {
+      "text": "ひと口目だけでも、\n味わってみる",
+      "open": false
+     }
+    ]
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "体重編、3ページ目です。わかることは、3つ。",
+     "se": "chan"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "image": "夜9時半のキッチン。まさるが戸棚を開けて、クッキーの箱を取り出している。カイヌシさんが、空になった晩ごはんの皿を持ったまま立ちつくしている",
+   "id": "S2",
+   "hud": {
+    "page": 3,
+    "memo": 0,
+    "of": 3,
+    "day": 21
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "その30分後。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……なんか、口が、さみしい。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "さっき、からあげ、食べたよ。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……からあげ、いた？",
+     "telop": "からあげ、いた？",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "観察対象の記憶に、からあげは、あいまいにしか、いない。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.3　ながら食べ",
+    "memo": 1,
+    "of": 3,
+    "title": "ゲームしながら食べると、どうなる？"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [],
+   "image": "研究室風の部屋。2つの机が並び、片方の人はパソコンでトランプのゲームをしながら昼ごはんを食べ、もう片方の人はゲームをせずに昼ごはんを食べている",
+   "id": "S3",
+   "note": "※短い時間の実験の結果です",
+   "hud": {
+    "page": 3,
+    "memo": 1,
+    "of": 3,
+    "day": 21
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "イギリスで、大人44人に、同じ昼ごはんを、同じ速さで食べてもらった実験があります。半分の人は、パソコンでトランプのゲームをしながら。もう半分の人は、ゲームをせずに。",
+     "telop": "大人44人・同じ昼ごはんを同じ速さで",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "ゲームをしながら食べた人は、食べ終わったあと、「おなかいっぱい」と感じにくかった。",
+     "telop": "ゲームあり：おなかいっぱいと感じにくい",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "そして30分後。おやつの味見として、クッキーを好きなだけ食べてもらうと、ゲームをしながら食べた人のほうが、およそ2倍、食べていました。",
+     "telop": "30分後のクッキー　約2倍",
+     "telop_style": "num",
+     "se": "don",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "昼ごはんに出たものを、出た順番に思い出すテストでも、ゲームをしていた人のほうが、正確に思い出せませんでした。",
+     "telop": "出た順番を、正確に思い出せず",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……からあげの、順番。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "からあげしか、出てないよ。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [],
+   "image": "おなかの形をしたレジから、長いレシートが出てきているイメージ図。レシートには、からあげ、ごはん、みそ汁のアイコン",
+   "id": "S4",
+   "note": "※番組で考えたたとえです",
+   "hud": {
+    "page": 3,
+    "memo": 1,
+    "of": 3,
+    "day": 21
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "食べた記憶も、次に食べる量に、関係する可能性があります。番組では、それを「おなかのレシート」と呼んでみます。",
+     "telop": "食べた記憶＝おなかのレシート（番組のたとえ）",
+     "telop_style": "label",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "「さっき、これを食べた」というレシートが、ちゃんと出ていると、次の食べ物に、手が伸びにくい。そんなイメージです。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "image": "リビングのテーブル。カイヌシさんが、手づくりの段ボールのレジを置き、紙のレシートを手で書いてまさるに渡している。まさるがぽかんとしている",
+   "id": "S5",
+   "hud": {
+    "page": 3,
+    "memo": 1,
+    "of": 3,
+    "day": 21
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "その夜。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "まさる！　レシートです！　からあげ、ごはん、みそ汁！",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……手書き。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……ポイントカードは？",
+     "telop": "ポイントカードは？",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "あります！",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "よけいな事業を、始めないでください。",
+     "telop": "よけいな事業",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "飼い主、レジとポイントカードで、開店。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.3　ながら食べ",
+    "memo": 2,
+    "of": 3,
+    "title": "味わって食べると？"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [],
+   "image": "昼ごはんのお弁当を前に、人のシルエットが、ひと口ずつゆっくり味わっている。横には、新聞を読みながら食べる人のシルエット",
+   "id": "S6",
+   "note": "※わかりやすくしたイメージ図です",
+   "hud": {
+    "page": 3,
+    "memo": 2,
+    "of": 3,
+    "day": 21
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "別のイギリスの研究では、女子大学生29人が、決まった昼ごはんを食べました。食べ物の見た目や味に意識を向けて食べたグループと、新聞の記事を読みながら食べたグループなどを、比べました。",
+     "telop": "女子大学生29人の実験",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "食べ物に意識を向けたグループは、昼ごはんの記憶がはっきりしていて、その日の午後に食べたクッキーが、少なくなりました。",
+     "telop": "味わって食べると、午後のクッキーが少なかった",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "レシートが、くっきり出たんですね。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "たとえとしては、そうです。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "食卓。スマホは裏返してテーブルのすみに置かれ、ゲーム機には布がかかっている。まさるが、ひと口目のからあげを、じっと見つめている",
+   "id": "S7",
+   "hud": {
+    "page": 3,
+    "memo": 2,
+    "of": 3,
+    "day": 21
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "ここからは、番組からの提案です。毎回、完全に集中しなくても、大丈夫。",
+     "telop": "ここからは番組からの提案",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "たとえば、ひと口目だけ、画面から目をはなして、味わってみる。それだけでも、食事が、ちょっと、ちがって感じられるかもしれません。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……からあげ、ひと口目。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……からあげって、こんな味だった。",
+     "telop": "からあげって、こんな味",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "毎日、食べてたのに！",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.3　ながら食べ",
+    "memo": 3,
+    "of": 3,
+    "title": "まさるの10日間"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "image": "夜の食卓。冷蔵庫に手書きのレシートが何枚も貼られ、横にスタンプがたまったポイントカード。まさるが、自分でメモ帳に何かを書いている。カイヌシさんが、さみしそうにレジを抱えている",
+   "id": "S8",
+   "hud": {
+    "page": 3,
+    "memo": 3,
+    "of": 3,
+    "day": 22
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day22",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day22。観察対象、ゲーム機に、布をかける。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……ゲームも、休憩。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Day24。ポイントカード、満点。特典は、からあげ、1個。",
+     "telop": "ポイントカード満点　特典：からあげ1個",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "結局、からあげが、増えています。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Day27。昼休み。観察対象、動画を見ながら、おにぎり。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……レジのない国で、ごはん、食べた。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Day28。観察対象、メモ帳に、自分で、レシートを書きはじめる。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "まさるが、自分で……！",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "飼い主のレジは、そろそろ、閉店ですね。",
+     "telop": "飼い主のレジ、閉店",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "……ポイントカードだけ、残してもいいですか。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "ゲームのステータス画面のようなボード。左に「Day21のまさる」（コントローラーとからあげ）、右に「Day30のまさる」（メモ帳とおはしを持ち、ひと口目を味わっている）",
+   "id": "S9",
+   "chapter": "観察結果",
+   "hud": {
+    "page": 3,
+    "memo": 3,
+    "of": 3,
+    "day": 22
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "観察、21日目から30日目。画面を消して、食事を楽しめる日が、増えました。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "からあげの味を、思い出してくれました。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "card": {
+    "kind": "point",
+    "title": "まさるの体重編 ステータス（Day21〜30）\n画面を消して食べた晩ごはん　10日中7日\n新しい発見　からあげの味を、思い出した\nレシート　飼い主のレジ → 自分のメモ帳へ\nポイントカード　満点（特典：からあげ1個）",
+    "sub": "※物語上の記録です"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 3.5,
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.3　ながら食べ",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "ゲームしながら食べると、\n満腹感がうすかった",
+      "open": true
+     },
+     {
+      "text": "あとのおやつを、\n多く食べていた",
+      "open": true
+     },
+     {
+      "text": "ひと口目だけでも、\n味わってみる",
+      "open": true
+     }
+    ]
+   },
+   "chapter": "本日のメモ・次回予告",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "本日のメモ。食べた記憶は、おなかのレシートのようなもの。ひと口目だけでも、食事に目を向けてみる。"
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.3　ながら食べ",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "ゲームしながら食べると、\n満腹感がうすかった",
+      "open": true
+     },
+     {
+      "text": "あとのおやつを、\n多く食べていた",
+      "open": true
+     },
+     {
+      "text": "ひと口目だけでも、\n味わってみる",
+      "open": true
+     }
+    ],
+    "stamp": "完成"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.3,
+     "sub": "",
+     "se": "stamp"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "image": "夜中の2時のリビング。睡眠編で廊下に置いたはずのスマホを、まさるがソファで見ている。テーブルの上には、カップめん。カイヌシさんが、睡眠編の本を持って、廊下から顔を出している",
+   "id": "S10",
+   "hud": {
+    "page": 3,
+    "memo": 3,
+    "of": 3,
+    "day": 22
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "次回、Day31。観察対象、夜ふかしが、ふたたび。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……夜中は、おなかが、すく。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "睡眠編、もう忘れたの！",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "次回、寝不足の夜に、つい食べたくなる理由を、見ていきます。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  }
+ ]
+}
