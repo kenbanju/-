@@ -1,0 +1,85 @@
+name: まとめ動画を作る
+
+# 各話の動画（render2 の成果物）をつなげて、まとめ動画を作る。
+# projects/<作品>/episodes/<まとめ>/compile.json を push すると動く。
+# 新しい絵は作らない（費用0円）。YouTube には上げない。ドライブ「完成版」に保存する。
+on:
+  push:
+    paths: ["projects/**/compile.json"]
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "まとめのフォルダ（例: projects/petshop/episodes/s1-matome）"
+        required: true
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 2
+
+      - name: 準備
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ffmpeg fonts-noto-cjk
+          pip install pillow
+
+      - name: 対象のフォルダ
+        id: target
+        env:
+          INPUT_EP: ${{ github.event.inputs.episode }}
+        run: |
+          if [ -n "$INPUT_EP" ]; then
+            d="$INPUT_EP"
+          else
+            d=$(git diff --name-only HEAD^ HEAD -- 'projects/*/episodes/*/compile.json' | head -n1 | xargs -r dirname)
+          fi
+          echo "dir=$d" >> "$GITHUB_OUTPUT"
+          echo "対象: $d"
+
+      - name: 各話の動画を取ってくる
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          EP: ${{ steps.target.outputs.dir }}
+        run: |
+          for run in $(python3 -c "import json,sys;print(' '.join(dict.fromkeys(str(p['run']) for p in json.load(open(sys.argv[1]))['parts'])))" "$EP/compile.json"); do
+            gh run download "$run" -n videos -D "dl/$run"
+          done
+
+      - name: つなげる
+        env:
+          EP: ${{ steps.target.outputs.dir }}
+        run: python pipeline/compile_video.py "$EP" dl
+
+      - name: 説明文とサムネイルを作る（投稿はしない）
+        env:
+          EP: ${{ steps.target.outputs.dir }}
+        run: python pipeline/publish_youtube.py "$EP" --dry-run
+
+      - name: 動画をアップロード
+        uses: actions/upload-artifact@v4
+        with:
+          name: videos
+          path: |
+            projects/*/episodes/*/video.mp4
+            projects/*/episodes/*/chapters.json
+            projects/*/episodes/*/thumbnail.jpg
+            projects/*/episodes/*/youtube_description.txt
+            projects/*/episodes/*/build/*_raw.png
+
+      - name: ドライブに保存
+        env:
+          GDRIVE_CLIENT_ID: ${{ secrets.GDRIVE_CLIENT_ID }}
+          GDRIVE_CLIENT_SECRET: ${{ secrets.GDRIVE_CLIENT_SECRET }}
+          GDRIVE_REFRESH_TOKEN: ${{ secrets.GDRIVE_REFRESH_TOKEN }}
+          GDRIVE_FOLDER_ID: ${{ secrets.GDRIVE_FOLDER_ID }}
+          EP: ${{ steps.target.outputs.dir }}
+        run: python pipeline/compile_video.py "$EP" dl --drive
