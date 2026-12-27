@@ -1,0 +1,805 @@
+{
+ "v": 3,
+ "format": "long",
+ "title": "体重編 #04 寝不足の夜、つい食べたくなるのはなぜ？睡眠と食欲の関係",
+ "speed": 1,
+ "bgm": "yuru",
+ "bgm_volume": 0.16,
+ "scenes": [
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "夜中の2時のリビング。ソファで、まさるがスマホの明かりに照らされながら、カップめんをすすっている",
+   "id": "S1",
+   "chapter": "今日の結論",
+   "hud": {
+    "page": 4,
+    "memo": 0,
+    "of": 3,
+    "day": 31
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "睡眠不足は、眠気だけでなく、食べ方にも影響することがあります。",
+     "telop": "睡眠不足は、食べ方にも影響することがある",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "ここは、人間を観察するお店。",
+     "telop": "人間を観察するお店（フィクション）",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Day31。夜中の2時。観察対象、夜ふかしが、ふたたび。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……起きてると、カロリーを、使う。つまり、夜ふかしは、ダイエット。",
+     "telop": "夜ふかしは、ダイエット？",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "その手に持ってるのは、なに。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……燃料。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "その理屈は、今日、くずれます。",
+     "telop": "その理屈、くずれます",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.4　睡眠と食欲",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "起きている時間が長いと、\n使うエネルギーは少し増えた",
+      "open": false
+     },
+     {
+      "text": "でも、夕食のあとに\nそれ以上食べていた",
+      "open": false
+     },
+     {
+      "text": "夜ふかしは、\nダイエットにならない",
+      "open": false
+     }
+    ]
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "体重編、4ページ目です。わかることは、3つ。",
+     "se": "chan"
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.4　睡眠と食欲",
+    "memo": 1,
+    "of": 3,
+    "title": "起きていると、カロリーを使う？"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [],
+   "image": "研究施設の個室。ベッドの横に時計があり、カレンダーに「5時間」と「9時間」の2種類の札がかかっている。部屋のすみに、果物やヨーグルト、お菓子が並んだ棚",
+   "id": "S2",
+   "note": "※健康な大人16人・5日間ずつの、施設の中での実験です",
+   "hud": {
+    "page": 4,
+    "memo": 1,
+    "of": 3,
+    "day": 31
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "アメリカで、健康な大人16人に、2週間ほど、研究施設で暮らしてもらった実験があります。",
+     "telop": "健康な大人16人・施設で約2週間",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "眠れる時間を5時間に設定した5日間と、9時間に設定した5日間を、比べました。食事は多めに用意され、お菓子も自由に食べられました。",
+     "telop": "眠れる時間　5時間 vs 9時間（各5日）",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "5時間の期間は、起きている時間が長いぶん、1日に使ったエネルギーが、約5％増えていました。",
+     "telop": "使ったエネルギー　約5％増",
+     "telop_style": "num",
+     "se": "don",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……ほら。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "ところが、食べる量は、それ以上に増えました。とくに、夕食のあとです。この期間、体重も、平均で増えていました。",
+     "telop": "でも、それ以上に食べた（とくに夕食後）",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "使ったぶんより、食べちゃった。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……燃料、入れすぎ。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [],
+   "image": "天びんのイメージ図。左の皿に「使ったエネルギー」の小さな炎のマーク、右の皿にお菓子の山。右の皿のほうが下がっている。横に、夜の時計と、近くにあるお菓子の棚",
+   "id": "S3",
+   "note": "※わかりやすくしたイメージ図です",
+   "hud": {
+    "page": 4,
+    "memo": 1,
+    "of": 3,
+    "day": 31
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "この実験では、食欲に関わるホルモンの変化だけでは、食べ方の変化を、説明しきれませんでした。",
+     "telop": "ホルモンの変化だけでは説明しきれず",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "研究者は、起きている時間が長いぶん、体はエネルギーを求める。でも、食べ物がすぐそばにあると、必要なぶんを超えて食べてしまう、と考えています。",
+     "telop": "食べ物が近くにあると、必要以上に",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "まさるの家は、キッチンが、近い。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……2歩。",
+     "telop": "キッチンまで2歩",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.4　睡眠と食欲",
+    "memo": 2,
+    "of": 3,
+    "title": "眠れる生活にもどすと？"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [],
+   "image": "同じ研究施設の個室。今度は部屋が暗く、人のシルエットがぐっすり眠っている。棚のお菓子には、布がかかっている",
+   "id": "S4",
+   "note": "※わかりやすくしたイメージ図です",
+   "hud": {
+    "page": 4,
+    "memo": 2,
+    "of": 3,
+    "day": 31
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "この実験には、続きがあります。十分に眠れる条件にもどした参加者では、食べる量が減りました。とくに、脂っこいものや、甘いものです。",
+     "telop": "十分眠れる条件に戻すと、食べる量が減った",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "ただし、少人数の、短い期間の実験です。ふだんの生活で、ずっと続けたらどうなるかまでは、わかりません。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "ひとつ、はっきり言えるのは、夜ふかしは、ダイエットの方法ではない、ということです。",
+     "telop": "夜ふかしは、ダイエットではない",
+     "telop_style": "label",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……燃料作戦、失敗。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "最初から、作戦じゃないよ。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.4　睡眠と食欲",
+    "memo": 3,
+    "of": 3,
+    "title": "店長の、夜ふかし"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "mofu"
+   ],
+   "image": "夜中の1時のペットショップ。カウンターの奥で、モフ店長がサングラスを頭にのせたまま、小さなテレビで深夜の通販番組を見ている。手もとにカップのアイス",
+   "id": "S5",
+   "hud": {
+    "page": 4,
+    "memo": 3,
+    "of": 3,
+    "day": 33
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day33　夜中の1時",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day33。夜中の1時。観察対象ではなく、店長を、観察。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "……店長？",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "……この、何でも切れる包丁が、気になって。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "毎日14時間寝る人が、なんで起きてるんですか。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "……昼寝を、14時間、しました。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "店長、昼夜が、逆転。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru",
+    "mofu"
+   ],
+   "image": "昼の店内。まさるが、睡眠編の本を片手に、モフ店長に向かって指を立てて説明している。モフ店長は、正座して聞いている",
+   "id": "S6",
+   "hud": {
+    "page": 4,
+    "memo": 3,
+    "of": 3,
+    "day": 33
+   },
+   "lines": [
+    {
+     "who": "masaru",
+     "text": "……店長。夕方の長い昼寝は、夜の眠気を、食べる。第2話。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "……はい。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……寝る前の画面は、ひかえめに。第6話。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "これは、通販番組です。",
+     "telop": "これは通販番組です",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……言いわけも、人間と、同じ。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "……その説明書、わたしも対象ですか。",
+     "telop": "その説明書、わたしも対象ですか",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……店長は、人間じゃないから、たぶん、対象外。でも、包丁は、買わないほうがいい。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "観察対象が、ひとり、増えた。",
+     "telop": "観察対象、ひとり増加",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru",
+    "mofu"
+   ],
+   "image": "夜11時のペットショップと、まさるの家の寝室が、画面の左右に並んでいる。左ではモフ店長がテレビを消してカウンターで丸くなり、右ではまさるがスマホを廊下で充電して布団に入っている",
+   "id": "S7",
+   "hud": {
+    "page": 4,
+    "memo": 3,
+    "of": 3,
+    "day": 35
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day35",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day35。店長、深夜の通販番組を、録画にする。まさる、スマホを、廊下へもどす。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Day37。店長、包丁を、買わずにすむ。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "……録画で見たら、冷静に、なれました。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Day38。まさる、11時半に、寝つく。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……夜中に起きてないと、夜食の時間が、来ない。",
+     "telop": "夜中に起きてないと、夜食の時間が来ない",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "それ、今日いちばんの名言かも。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru",
+    "mofu"
+   ],
+   "image": "ゲームのステータス画面のようなボード。左に「Day31のまさる」（夜中のスマホとカップめん）、右に「Day40のまさる」（布団でぐっすり）。すみに小さく「Day40の店長」（テレビを消して丸くなっている）",
+   "id": "S8",
+   "chapter": "観察結果",
+   "hud": {
+    "page": 4,
+    "memo": 3,
+    "of": 3,
+    "day": 35
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "観察、31日目から40日目。夜の生活リズムが、もどってきました。ちゃんと休めている日が、増えています。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "店長の観察結果も、良好です。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "……ノーコメントです。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "card": {
+    "kind": "point",
+    "title": "まさるの体重編 ステータス（Day31〜40）\n寝つく時刻　夜中の2時 → 23時半ごろ\nスマホの寝床　廊下に復帰\n朝の目覚め　すっきりの日が増えた\n店長の通販番組　生で見る → 録画",
+    "sub": "※物語上の記録です"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 3.5,
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.4　睡眠と食欲",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "起きている時間が長いと、\n使うエネルギーは少し増えた",
+      "open": true
+     },
+     {
+      "text": "でも、夕食のあとに\nそれ以上食べていた",
+      "open": true
+     },
+     {
+      "text": "夜ふかしは、\nダイエットにならない",
+      "open": true
+     }
+    ]
+   },
+   "chapter": "本日のメモ・次回予告",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "本日のメモ。睡眠不足は、食べ方にも影響することがある。眠ることも、体のページです。"
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.4　睡眠と食欲",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "起きている時間が長いと、\n使うエネルギーは少し増えた",
+      "open": true
+     },
+     {
+      "text": "でも、夕食のあとに\nそれ以上食べていた",
+      "open": true
+     },
+     {
+      "text": "夜ふかしは、\nダイエットにならない",
+      "open": true
+     }
+    ],
+    "stamp": "完成"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.3,
+     "sub": "",
+     "se": "stamp"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "夕方の川ぞいの道。まさるが、歩数計を見ながら、むずかしい顔で歩いている。道ばたにネコがいる",
+   "id": "S9",
+   "hud": {
+    "page": 4,
+    "memo": 3,
+    "of": 3,
+    "day": 35
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "次回、Day41。観察対象、歩きはじめる。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……歩数が、気になって、景色が、見えない。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "それ、楽しい？",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "次回、体重が変わらなくても、体を動かす意味は、あるのか。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  }
+ ]
+}
