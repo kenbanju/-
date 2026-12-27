@@ -198,8 +198,15 @@ def main():
     pdir = os.path.dirname(os.path.dirname(ep_dir))
     with open(os.path.join(ep_dir, "publish.json"), encoding="utf-8") as f:
         pub = json.load(f)
-    with open(os.path.join(ep_dir, "episode.json"), encoding="utf-8") as f:
-        ep = json.load(f)
+    ep_path = os.path.join(ep_dir, "episode.json")
+    if os.path.exists(ep_path):
+        with open(ep_path, encoding="utf-8") as f:
+            ep = json.load(f)
+    else:
+        # まとめ動画（compile.json）には episode.json がない。クレジット用に声の一覧だけ作る
+        with open(os.path.join(ep_dir, "compile.json"), encoding="utf-8") as f:
+            who = json.load(f).get("voices", ["narrator"])
+        ep = {"scenes": [{"lines": [{"who": w, "text": "-"} for w in who]}]}
     with open(os.path.join(pdir, "world.json"), encoding="utf-8") as f:
         world = json.load(f)
 
