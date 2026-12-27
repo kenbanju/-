@@ -1,0 +1,131 @@
+{
+ "v": 3,
+ "format": "short",
+ "title": "小皿に名前をつけた人間",
+ "headline": "小皿に\n名前をつけた",
+ "speed": 1.05,
+ "bgm": "yuru",
+ "bgm_volume": 0.14,
+ "prev_run": 52109734674,
+ "endcard": {
+  "title": "本編：大袋のお菓子、気づくと空？食べる量が変わる理由",
+  "sub": "続きは本編で"
+ },
+ "scenes": [
+  {
+   "id": "A",
+   "image": "空の大袋を逆さにするまさる",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s2e02/build/s01_raw.png",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "パーティーサイズを、ひとりで完食。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……ちょっとだけの、つもりだった。",
+     "shot": {
+      "zoom": 1.1,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "image": "小皿に「おかわり君」と付せん",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s2e02/build/s09_raw.png",
+   "lines": [
+    {
+     "who": "masaru",
+     "text": "……小皿に、名前を、つけた。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "なんて？",
+     "shot": {
+      "zoom": 1.1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……おかわり君。",
+     "telop": "小皿の名前：おかわり君",
+     "telop_style": "label",
+     "shot": {
+      "zoom": 1.1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "用途が、そのまま、名前になっています。",
+     "shot": {
+      "zoom": 1.1,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "image": "大きさのちがう5つの袋",
+   "chars": [],
+   "prev": "petshop/episodes/s2e02/build/s05_raw.png",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "袋が大きいほど、食べる量が増えた、という実験があります。",
+     "telop": "袋が大きいほど、食べる量が増えた（大人60人の実験）",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "小皿に出すのも、ひとつの方法。まだおなかがすいていたら、おかわりして、かまいません。",
+     "telop": "おかわりOK",
+     "shot": {
+      "zoom": 1.1,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "endcard": true,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 2.2,
+     "sub": ""
+    }
+   ]
+  }
+ ]
+}
