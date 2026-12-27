@@ -1,0 +1,142 @@
+{
+ "v": 3,
+ "format": "short",
+ "title": "ゲームしながら食べた30分後",
+ "headline": "ゲームしながら\n食べた30分後",
+ "speed": 1.05,
+ "bgm": "yuru",
+ "bgm_volume": 0.14,
+ "prev_run": 52109776848,
+ "endcard": {
+  "title": "本編：ゲームしながら食べると、あとでまた食べたくなる？",
+  "sub": "続きは本編で"
+ },
+ "scenes": [
+  {
+   "id": "A",
+   "image": "ゲームしながらからあげをくわえるまさる",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s2e03/build/s01_raw.png",
+   "lines": [
+    {
+     "who": "masaru",
+     "text": "……晩ごはん、まだ？",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "今、食べ終わったよ。",
+     "shot": {
+      "zoom": 1.1,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "image": "30分後、クッキーを取り出すまさる",
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "prev": "petshop/episodes/s2e03/build/s03_raw.png",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "30分後。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……なんか、口が、さみしい。",
+     "shot": {
+      "zoom": 1.1,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "image": "ゲームをしながら食べる人の実験",
+   "chars": [],
+   "prev": "petshop/episodes/s2e03/build/s05_raw.png",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "ゲームをしながら昼ごはんを食べた人は、30分後のクッキーを、およそ2倍食べていた、という実験があります。",
+     "telop": "30分後のクッキー　約2倍（大人44人の実験）",
+     "telop_style": "num",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "image": "手づくりレジでレシートを渡すカイヌシさん",
+   "chars": [
+    "kainushi",
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s2e03/build/s07_raw.png",
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "まさる！　レシートです！",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……ポイントカードは？",
+     "shot": {
+      "zoom": 1.1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "よけいな事業を、始めないでください。",
+     "telop": "よけいな事業",
+     "shot": {
+      "zoom": 1.1,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "endcard": true,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 2.2,
+     "sub": ""
+    }
+   ]
+  }
+ ]
+}
