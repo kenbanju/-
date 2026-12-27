@@ -87,7 +87,9 @@ def main(root):
             continue
         pub = json.load(open(pub_path, encoding="utf-8"))
         series = (world_title(rel) or "動画").rstrip("。")
-        if pub.get("short_no"):
+        if pub.get("drive_name"):  # 例: 体重編_第01話（睡眠編の「第01話」と名前がぶつからないように）
+            base = f"{series}_{pub['drive_name']}"
+        elif pub.get("short_no"):
             base = f"{series}_ショート{int(pub['short_no']):02d}"
         else:
             n = episode_no(pub, os.path.basename(dirpath))
