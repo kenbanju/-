@@ -1,0 +1,888 @@
+{
+ "v": 3,
+ "format": "long",
+ "title": "体重編 #05 体重が減らなくても、運動する意味はある？",
+ "speed": 1,
+ "bgm": "yuru",
+ "bgm_volume": 0.16,
+ "scenes": [
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "夕方の川ぞいの道。まさるが、歩数計の画面だけを見つめながら、むずかしい顔で歩いている。道ばたのネコにも、夕焼けにも気づいていない",
+   "id": "S1",
+   "chapter": "今日の結論",
+   "hud": {
+    "page": 5,
+    "memo": 0,
+    "of": 3,
+    "day": 41
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "体重が減らなくても、体を動かすことには、意味があります。",
+     "telop": "体重が減らなくても、体を動かす意味はある",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "ここは、人間を観察するお店。",
+     "telop": "人間を観察するお店（フィクション）",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Day41。観察対象、歩きはじめる。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……体重、変わらない。歩くの、意味ない。",
+     "telop": "歩くの、意味ない？",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "まだ、1日目だよ。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.5　体を動かす",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "運動には、\n体重以外のメリットがある",
+      "open": false
+     },
+     {
+      "text": "ふだんの生活の動きも、\n身体活動",
+      "open": false
+     },
+     {
+      "text": "続ける理由は、\n楽しみでいい",
+      "open": false
+     }
+    ]
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "体重編、5ページ目。ここで、前半が完成します。わかることは、3つ。",
+     "se": "chan"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "image": "まさるの部屋。壁に、歩数のグラフが手書きで貼られている。まさるが、部屋の中をぐるぐる歩きながら、歩数計をにらんでいる。カイヌシさんが、あきれて見ている",
+   "id": "S2",
+   "hud": {
+    "page": 5,
+    "memo": 0,
+    "of": 3,
+    "day": 42
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day42",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day42。観察対象、歩数だけを、見つめる。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……あと、312歩。",
+     "telop": "あと312歩",
+     "telop_style": "num",
+     "se": "don",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "部屋の中で、まわってるだけだよ。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……景色は、変わらない。歩数は、変わる。",
+     "telop": "景色は変わらない、歩数は変わる",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "観察対象、歩数の、とりこになる。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.5　体を動かす",
+    "memo": 1,
+    "of": 3,
+    "title": "体重が変わらなくても、意味はある？"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [],
+   "image": "たくさんの研究の書類が積み上がった机。上に、体重計、心臓、血管、血液のしずくのアイコンが並んでいる",
+   "id": "S3",
+   "note": "※体重が多めの大人を対象にした研究のまとめです",
+   "hud": {
+    "page": 5,
+    "memo": 1,
+    "of": 3,
+    "day": 42
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "体重が多めの大人を対象にした、運動の研究を、まとめた分析があります。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "運動だけでも、体重は減っていましたが、減り方は、小さめでした。",
+     "telop": "運動だけの体重減少は、小さめ",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "一方で、運動をした人では、体重があまり減らなくても、血圧や、血液の脂、血糖などが、よくなる方向でした。",
+     "telop": "体重が減らなくても、血圧・血液の脂・血糖がよい方向に",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "体重計には出ないところで、変わってる。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "体重計は、体の、ほんの一部しか、見ていません。",
+     "telop": "体重計は、体のほんの一部",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [],
+   "image": "国のガイドブックのイメージ。表紙に、歩く人、階段を上る人、掃除機をかける人のシルエット",
+   "id": "S4",
+   "note": "※持病がある人や、運動を急に始める人は、無理をせず、必要に応じて医師に相談してください",
+   "hud": {
+    "page": 5,
+    "memo": 1,
+    "of": 3,
+    "day": 42
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "国の「身体活動・運動ガイド」では、体をよく動かす人ほど、心臓や血管の病気、糖尿病、うつ病などになるリスクが低い、という研究が紹介されています。",
+     "telop": "よく体を動かす人ほど、病気のリスクが低いと報告",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "そして、大人には、個人差をふまえて、できることから、今より少しでも多く、体を動かすことを、すすめています。",
+     "telop": "できることから、今より少しでも多く",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "目安として、歩くか、それと同じくらいの強さの動きを、1日60分。ただ、いきなり目指さなくて、大丈夫です。まずは、今より10分。",
+     "telop": "まずは、今より10分（プラス・テン）",
+     "telop_style": "label",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……10分なら、できる。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.5　体を動かす",
+    "memo": 2,
+    "of": 3,
+    "title": "運動が苦手でも？"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "1日のまさるの生活が、4コマで並んでいる。駅の階段を上る、掃除機をかける、買い物袋を運ぶ、ネコとじゃれる",
+   "id": "S5",
+   "hud": {
+    "page": 5,
+    "memo": 2,
+    "of": 3,
+    "day": 42
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "体を動かすのは、運動だけでは、ありません。通勤で歩く、階段を使う、掃除をする、買い物袋を運ぶ。こうした、ふだんの動きも、身体活動です。",
+     "telop": "通勤・階段・掃除・買い物も身体活動",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "座りっぱなしの時間を、ときどき、立って区切るのも、国のガイドで、すすめられています。",
+     "telop": "座りっぱなしを、ときどき立って区切る",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "掃除も、入るんですね。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……じゃあ、ぼくは、ゲームの、コントローラーを、振る。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "それは、座ったままです。",
+     "telop": "それは座ったまま",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.5　体を動かす",
+    "memo": 3,
+    "of": 3,
+    "title": "まさるが、続けられた理由"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "朝の川ぞいの道。まさるが、歩数計をポケットにしまい、楽しそうに歩いている。道ばたのネコたちに、手をふっている",
+   "id": "S6",
+   "hud": {
+    "page": 5,
+    "memo": 3,
+    "of": 3,
+    "day": 43
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day43",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day43。観察対象、歩く道に、ネコの集まる場所を、発見する。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……今日は、運動じゃなくて、ネコに、会いに行く。",
+     "telop": "運動じゃなくて、ネコに会いに",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Day45。観察対象、ネコのため、毎朝、歩く。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "昨日も、そう言ってたよ。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……ネコには、毎日、会いたい。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "続ける理由が、見つかりましたね。",
+     "telop": "続ける理由、発見",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "観察対象、観察対象を、見つける。",
+     "telop": "観察対象、観察対象を見つける",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "image": "夕方のまさるの家の玄関。ウォーキングから帰ってきたまさるが、目をかがやかせてカイヌシさんに話している。手には、道で拾ったきれいな落ち葉",
+   "id": "S7",
+   "hud": {
+    "page": 5,
+    "memo": 3,
+    "of": 3,
+    "day": 48
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day48",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day48。観察対象、帰り道の報告が、長くなる。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……今日、茶色のネコが、2匹に、ふえてた。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……川に、カモが、いた。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……パン屋が、新しく、できてた。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "パン屋は、行った？",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……行った。あんパン、おいしかった。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "歩いて行って、食べて、帰ってきたんだね。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "それで、いいんです。",
+     "telop": "それで、いい",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "ゲームのステータス画面のようなボード。左に「Day41のまさる」（歩数計をにらんで歩く）、右に「Day50のまさる」（ネコと並んで歩く）",
+   "id": "S8",
+   "chapter": "観察結果",
+   "hud": {
+    "page": 5,
+    "memo": 3,
+    "of": 3,
+    "day": 48
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "観察、41日目から50日目。歩くことが、毎日の楽しみに、なりました。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    }
+   ]
+  },
+  {
+   "card": {
+    "kind": "point",
+    "title": "まさるの体重編 ステータス（Day41〜50）\n歩く理由　歩数 → ネコ\n朝の散歩　10日中8日\n見つけたもの　茶色のネコ2匹・カモ・新しいパン屋\n歩数計　ポケットの中で休業中",
+    "sub": "※物語上の記録です"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 3.5,
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru",
+    "kainushi",
+    "mofu"
+   ],
+   "image": "取扱説明書「体重編」が半分まで完成し、5つのページにしおりがはさまっている。まわりで、まさる、カイヌシさん、モフ店長が、のぞきこんでいる",
+   "chapter": "体重編 前半のまとめ",
+   "hud": {
+    "page": 5,
+    "memo": 3,
+    "of": 3
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.5,
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "map",
+    "title": "人間の取扱説明書　体重編",
+    "chapters": [
+     {
+      "name": "前半",
+      "pages": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ]
+     },
+     {
+      "name": "後半",
+      "pages": [
+       6,
+       7,
+       8,
+       9,
+       10
+      ]
+     }
+    ],
+    "pages": {
+     "1": {
+      "title": "年末年始の体重",
+      "state": "done"
+     },
+     "2": {
+      "title": "大袋",
+      "state": "done"
+     },
+     "3": {
+      "title": "ながら食べ",
+      "state": "done"
+     },
+     "4": {
+      "title": "睡眠と食欲",
+      "state": "done"
+     },
+     "5": {
+      "title": "体を動かす",
+      "state": "done"
+     },
+     "6": {
+      "title": "飲みもの",
+      "state": "next"
+     },
+     "7": {
+      "title": "？",
+      "state": "lock"
+     },
+     "8": {
+      "title": "？",
+      "state": "lock"
+     },
+     "9": {
+      "title": "？",
+      "state": "lock"
+     },
+     "10": {
+      "title": "100日の結果",
+      "state": "lock"
+     }
+    },
+    "progress": "5/10ページ",
+    "caption": "前半5ページ　完成"
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "体重編、5ページまで、完成しました。"
+    },
+    {
+     "who": "mofu",
+     "text": "ふだんの生活をふり返る。量の区切りは、自分で決める。ひと口目を、味わう。よく眠る。そして、楽しく、体を動かす。"
+    },
+    {
+     "who": "kainushi",
+     "text": "ぜんぶ、体重計の外の話ですね。"
+    },
+    {
+     "who": "mofu",
+     "text": "そうです。体重計は、ときどき見れば、十分です。"
+    },
+    {
+     "who": "masaru",
+     "text": "……体重計、お正月休み、延長。"
+    },
+    {
+     "who": "mofu",
+     "text": "休暇申請は、受け付けておきます。"
+    }
+   ],
+   "hud": {
+    "page": 5,
+    "memo": 3,
+    "of": 3,
+    "day": 48
+   }
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.5　体を動かす",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "運動には、\n体重以外のメリットがある",
+      "open": true
+     },
+     {
+      "text": "ふだんの生活の動きも、\n身体活動",
+      "open": true
+     },
+     {
+      "text": "続ける理由は、\n楽しみでいい",
+      "open": true
+     }
+    ]
+   },
+   "chapter": "本日のメモ・次回予告",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "本日のメモ。体重が変わらなくても、体を動かす意味はある。続ける理由は、楽しみでいい。"
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.5　体を動かす",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "運動には、\n体重以外のメリットがある",
+      "open": true
+     },
+     {
+      "text": "ふだんの生活の動きも、\n身体活動",
+      "open": true
+     },
+     {
+      "text": "続ける理由は、\n楽しみでいい",
+      "open": true
+     }
+    ],
+    "stamp": "完成"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.3,
+     "sub": "",
+     "se": "stamp"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "image": "夜のキッチン。まさるが、冷蔵庫の前で、いろいろな飲みもののペットボトルを並べて、ラベルを見くらべている。カイヌシさんが横からのぞきこんでいる",
+   "id": "S10",
+   "hud": {
+    "page": 5,
+    "memo": 3,
+    "of": 3,
+    "day": 48
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "次回、Day51。観察対象、飲みものの、ラベルを読む。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……ラベルって、裏にも、文字がある。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "ずっと、あったよ。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "次回、ふだんの飲みものの、ラベルの読み方を、見ていきます。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  }
+ ]
+}
