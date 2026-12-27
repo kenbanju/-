@@ -1,0 +1,119 @@
+{
+ "v": 3,
+ "format": "short",
+ "title": "歩くのが続かない人間が、続いた理由",
+ "headline": "散歩が続いた\n理由",
+ "speed": 1.05,
+ "bgm": "yuru",
+ "bgm_volume": 0.14,
+ "prev_run": 52109865430,
+ "endcard": {
+  "title": "本編：体重が減らなくても、運動する意味はある？",
+  "sub": "続きは本編で"
+ },
+ "scenes": [
+  {
+   "id": "A",
+   "image": "部屋の中をぐるぐる歩くまさる",
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "prev": "petshop/episodes/s2e05/build/s03_raw.png",
+   "lines": [
+    {
+     "who": "masaru",
+     "text": "……あと、312歩。",
+     "telop": "あと312歩",
+     "telop_style": "num",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "部屋の中で、まわってるだけだよ。",
+     "shot": {
+      "zoom": 1.1,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "image": "ネコに手をふりながら歩くまさる",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s2e05/build/s10_raw.png",
+   "lines": [
+    {
+     "who": "masaru",
+     "text": "……今日は、運動じゃなくて、ネコに、会いに行く。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "続ける理由が、見つかりましたね。",
+     "telop": "続ける理由は、楽しみでいい",
+     "shot": {
+      "zoom": 1.1,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "image": "帰り道の報告をするまさる",
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "prev": "petshop/episodes/s2e05/build/s11_raw.png",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "体重が変わらなくても、体を動かすことには、体重以外のメリットがあります。",
+     "telop": "体重が減らなくても、運動には意味がある",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "まずは、今より10分。",
+     "telop": "まずは今より10分",
+     "telop_style": "label",
+     "shot": {
+      "zoom": 1.1,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "endcard": true,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 2.2,
+     "sub": ""
+    }
+   ]
+  }
+ ]
+}
