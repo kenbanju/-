@@ -1,0 +1,65 @@
+{
+ "parts": [
+  {
+   "run": 49126791973,
+   "episode": "petshop/episodes/s1e01-v3",
+   "chapter": "第1話 寝不足のサイン"
+  },
+  {
+   "run": 49127129973,
+   "episode": "petshop/episodes/s1e02",
+   "chapter": "第2話 昼寝のコツ"
+  },
+  {
+   "run": 49129261550,
+   "episode": "petshop/episodes/s1e03",
+   "chapter": "第3話 カフェイン"
+  },
+  {
+   "run": 49572893075,
+   "episode": "petshop/episodes/s1e04",
+   "chapter": "第4話 朝の光"
+  },
+  {
+   "run": 49573101776,
+   "episode": "petshop/episodes/s1e05",
+   "chapter": "第5話 休日の朝寝坊"
+  },
+  {
+   "run": 50503092213,
+   "episode": "petshop/episodes/s1e06",
+   "chapter": "第6話 寝る前のスマホ"
+  },
+  {
+   "run": 50503129312,
+   "episode": "petshop/episodes/s1e07",
+   "chapter": "第7話 寝酒"
+  },
+  {
+   "run": 50503195350,
+   "episode": "petshop/episodes/s1e08",
+   "chapter": "第8話 お風呂のタイミング"
+  },
+  {
+   "run": 50503221261,
+   "episode": "petshop/episodes/s1e09",
+   "chapter": "第9話 眠れない夜の過ごし方"
+  },
+  {
+   "run": 50509060368,
+   "episode": "petshop/episodes/s1e10",
+   "chapter": "第10話 夜ふかしした翌日"
+  }
+ ],
+ "thumb_from": {
+  "run": 50509060368,
+  "path": "petshop/episodes/s1e10/build/s01_raw.png"
+ },
+ "drive_name": "睡眠編まとめ",
+ "voices": [
+  "narrator",
+  "mofu",
+  "kainushi",
+  "masaru"
+ ]
+}
