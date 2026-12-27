@@ -2,7 +2,8 @@
 
 使い方（環境変数で指定）:
   SCHEDULE   "動画ID=2026-12-14T20:00:00+09:00 動画ID=..."  … 非公開のまま公開日時を予約
-  PLAYLIST   再生リストの名前（完全一致）
+  PLAYLIST   再生リストの名前（完全一致。なければ公開で作る）
+  PL_DESC    再生リストを新しく作るときの説明文（任意）
   PL_IDS     "動画ID 動画ID ..."  … この順で再生リストに入れる（入っていなければ追加）
   DELETE     "動画ID ..."  … 動画を削除（元に戻せない）
   PL_RENAME  "今の名前 => 新しい名前"  … 再生リストの名前を変える
@@ -64,7 +65,11 @@ def main():
         pls = call("GET", "playlists", tok, {"part": "snippet", "mine": "true", "maxResults": 50})["items"]
         pl = next((p for p in pls if p["snippet"]["title"] == title), None)
         if not pl:
-            raise SystemExit(f"再生リストが見つかりません: {title}（ある再生リスト: {[p['snippet']['title'] for p in pls]}）")
+            # なければ作る（公開。説明文は PL_DESC があれば使う）
+            body = {"snippet": {"title": title, "description": os.environ.get("PL_DESC") or "からだのことを笑いながら学べるアニメシリーズ「人間の取扱説明書」（物語はフィクションです）。", "defaultLanguage": "ja"},
+                    "status": {"privacyStatus": os.environ.get("PL_PRIVACY", "public")}}
+            pl = call("POST", "playlists", tok, {"part": "snippet,status"}, body)
+            lines.append(f"- 再生リストを作成: {title}（https://www.youtube.com/playlist?list={pl['id']}）")
         items = call("GET", "playlistItems", tok, {"part": "snippet", "playlistId": pl["id"], "maxResults": 50})["items"]
         have = {i["snippet"]["resourceId"]["videoId"]: i for i in items}
         # 並び順は再生リストの設定（例：公開日の古い順）に任せる
