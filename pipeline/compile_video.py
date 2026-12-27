@@ -66,6 +66,12 @@ def build(ep_dir, dl):
     json.dump(chs, open(os.path.join(ep_dir, "chapters.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     total, _ = probe(out)
     log(f"完成: {out}（{total/60:.1f}分）")
+    # 説明文のクレジット用（publish_youtube.py が読む）。push すると動画生成が動くので、リポジトリには置かない
+    ep_json = os.path.join(ep_dir, "episode.json")
+    if not os.path.exists(ep_json):
+        who = cfg.get("voices", ["narrator"])
+        json.dump({"v": 3, "format": "long", "scenes": [{"lines": [{"who": w, "text": "-"} for w in who]}]},
+                  open(ep_json, "w", encoding="utf-8"), ensure_ascii=False)
     th = cfg.get("thumb_from")
     if th:
         os.makedirs(os.path.join(ep_dir, "build"), exist_ok=True)
