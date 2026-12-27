@@ -1,0 +1,132 @@
+{
+ "v": 3,
+ "format": "short",
+ "title": "正月明け、体重計に乗れない人へ",
+ "headline": "正月明けの\n体重計…",
+ "speed": 1.05,
+ "bgm": "yuru",
+ "bgm_volume": 0.14,
+ "prev_run": 52109689865,
+ "endcard": {
+  "title": "本編：正月太り、どう考える？年末年始の体重変化の正体",
+  "sub": "続きは本編で"
+ },
+ "scenes": [
+  {
+   "id": "A",
+   "image": "体重計の前で正座して拝むまさる",
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "prev": "petshop/episodes/s2e01/build/s03_raw.png",
+   "lines": [
+    {
+     "who": "masaru",
+     "text": "……今日は、体重計の、お正月休み。",
+     "telop": "体重計の、お正月休み？",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "家電に、お正月休みはないよ。",
+     "shot": {
+      "zoom": 1.1,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "image": "年末年始の研究のボード",
+   "chars": [],
+   "prev": "petshop/episodes/s2e01/build/s05_raw.png",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "アメリカで、大人195人の体重を、1年かけて測った研究。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "年末年始の6週間で増えた体重は、平均0.37キロ。",
+     "telop": "年末年始の6週間　平均＋0.37kg",
+     "telop_style": "num",
+     "shot": {
+      "zoom": 1.1,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "image": "下がらない折れ線グラフ",
+   "chars": [],
+   "prev": "petshop/episodes/s2e01/build/s06_raw.png",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "思ったより、少ない。でも、平均では、春になっても、戻っていなかった。",
+     "telop": "平均では、春になっても戻らず",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "※アメリカの研究です。日本のお正月とは、期間も食べるものも、ちがいます。",
+     "shot": {
+      "zoom": 1.1,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "image": "ふり返りノートを書くまさる",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s2e01/build/s11_raw.png",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "まずは、数字より、ふだんの生活を、ふり返ってみてください。",
+     "telop": "数字より、まず生活をふり返る",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    }
+   ]
+  },
+  {
+   "endcard": true,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 2.2,
+     "sub": ""
+    }
+   ]
+  }
+ ]
+}
