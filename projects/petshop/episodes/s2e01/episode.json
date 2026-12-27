@@ -1,0 +1,839 @@
+{
+ "v": 3,
+ "format": "long",
+ "title": "体重編 #01 正月太り、どう考える？年末年始の体重変化の正体",
+ "speed": 1,
+ "bgm": "yuru",
+ "bgm_volume": 0.16,
+ "scenes": [
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "1月1日の朝のリビング。こたつの上に、空になったパーティーサイズのポテトチップスの袋と、おせちの重箱。こたつに肩まで入ったまさるが、すみに置かれた体重計から目をそらしている",
+   "id": "S1",
+   "chapter": "今日の結論",
+   "hud": {
+    "page": 1,
+    "memo": 0,
+    "of": 3,
+    "day": 1
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "年末年始の体重の増え方は、平均すると、思ったより小さい。でも、春になっても、平均では元に戻っていなかった、という研究があります。",
+     "telop": "年末年始の体重の増え方は、平均では小さい",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "ここは、人間を観察するお店。",
+     "telop": "人間を観察するお店（フィクション）",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Day1。元日。睡眠編を終えた、まさるの、新しい観察が始まる。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……今日は、体重計の、お正月休み。",
+     "telop": "体重計の、お正月休み",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "家電に、お正月休みはないよ。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "休暇申請も、届いていません。",
+     "telop": "休暇申請なし",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.1　年末年始の体重",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "年末年始の増え方は、\n平均では小さい",
+      "open": false
+     },
+     {
+      "text": "平均では春になっても\n戻っていなかった",
+      "open": false
+     },
+     {
+      "text": "数字より、\nまず生活をふり返る",
+      "open": false
+     }
+    ]
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "体重編は、全10ページ。今日は、1ページ目です。わかることは、3つ。",
+     "se": "chan"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "image": "脱衣所。まさるが体重計の前で正座し、体重計に向かって両手を合わせている。後ろでカイヌシさんが、ノートを持って見守っている",
+   "id": "S2",
+   "hud": {
+    "page": 1,
+    "memo": 0,
+    "of": 3,
+    "day": 1
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "観察対象、体重計を、拝む。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……どうか、去年の数字のままで。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "神さまじゃないよ。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "観察対象、つま先だけで、乗る。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "それ、軽くならないよ。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……気持ちの問題。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "結果。11月の健康診断より、2キロほど、多い。",
+     "telop": "11月より約2kg多い　※物語上の記録",
+     "telop_style": "label",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……体重計が、正月太り。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "体重計は、おせち食べてないよ。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.1　年末年始の体重",
+    "memo": 1,
+    "of": 3,
+    "title": "年末年始で、何キロ増える？"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [],
+   "image": "研究室風のボード。カレンダーが「秋」「年末年始の6週間」「年明け」「春から秋」に色分けされ、それぞれの下に体重計のアイコンが並んでいる",
+   "id": "S3",
+   "note": "※わかりやすくしたイメージ図です",
+   "hud": {
+    "page": 1,
+    "memo": 1,
+    "of": 3,
+    "day": 1
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "アメリカで、大人195人の体重を、秋から次の年の秋まで、くり返し測った研究があります。",
+     "telop": "アメリカの大人195人を約1年追跡",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "「年末年始で、2キロ以上太る」とよく言われていたので、本当か確かめたのです。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "感謝祭からお正月までの、約6週間。増えた体重は、平均で、0.37キロでした。",
+     "telop": "年末年始の6週間　平均＋0.37kg",
+     "telop_style": "num",
+     "se": "don",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……0.37キロ。ぼくの2キロと、ぜんぜん、ちがう。",
+     "telop": "年末年始の6週間　平均＋0.37kg",
+     "telop_style": "num",
+     "se": "don",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "アメリカの年末年始の研究です。日本のお正月とは、期間も、食べるものも、ちがいます。測った時期も条件もちがうので、まさるくんの2キロとは、単純には比べられません。",
+     "telop": "日本のお正月とは期間も食習慣も違う",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……比べられないなら、ぼくの勝ち。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "勝ち負けじゃないよ。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [],
+   "image": "折れ線グラフ風のイメージ図。秋から年末年始にかけて少し上がった線が、春から秋にかけて、下がらずに横ばいで続いている。目盛りの数字はない",
+   "id": "S4",
+   "note": "※わかりやすくしたイメージ図です。目盛りは入れていません",
+   "hud": {
+    "page": 1,
+    "memo": 1,
+    "of": 3,
+    "day": 1
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "大事なのは、そのあとです。この研究では、参加者の平均として、年明けから春、夏にかけても、増えたぶんが元に戻ったとは、いえませんでした。",
+     "telop": "平均では、春・夏になっても戻ったとはいえず",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "ただし、平均の話です。体重の変わり方には、人によって、大きな差がありました。2キロ以上増えた人は、全体の1割もいませんでした。",
+     "telop": "2kg以上増えた人は1割未満",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "じゃあ、2キロ増えたまさるは……。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……少数派。えらい。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "観察対象、少数派を、ほこる。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.1　年末年始の体重",
+    "memo": 2,
+    "of": 3,
+    "title": "BMIって、なに？"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "mofu"
+   ],
+   "image": "店のカウンター。モフ店長が、身長計と体重計のイラストが描かれた黒板の前で、指し棒を持っている。黒板には「BMI」の文字だけ",
+   "id": "S5",
+   "hud": {
+    "page": 1,
+    "memo": 2,
+    "of": 3,
+    "day": 1
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "体重を考えるとき、よく使われるのが、BMI。体重を、身長で2回割った数字です。日本では、18.5未満を「低体重」、25以上を「肥満」と判定します。",
+     "telop": "BMI＝体重(kg)÷身長(m)÷身長(m)",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "国の調査では、20歳以上で、BMIが25以上の人は、男性で約3割、女性で約2割でした。",
+     "telop": "BMI25以上　男性約3割・女性約2割（令和6年・20歳以上）",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "ただし、BMIは、筋肉と脂肪の区別がつきません。低ければ低いほどいい数字でもありません。やせすぎも、体の負担になります。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "この数字だけで、健康かどうかは、決まりません。体のことを考えるための、目安のひとつです。",
+     "telop": "BMIは、体を考えるための目安のひとつ",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "数字に、ふりまわされない。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……体重計に、ふりまわされない。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "それは、ちょっと、ちがう。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "topic": {
+    "label": "人間の取扱説明書　p.1　年末年始の体重",
+    "memo": 3,
+    "of": 3,
+    "title": "まさるは、何から始める？"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.6,
+     "sub": "",
+     "se": "mekuri"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "こたつの上に、まさるの年末年始の1日が、絵日記のように並んでいる。昼まで寝る、こたつでお菓子、深夜のゲーム、またお菓子",
+   "id": "S6",
+   "note": "※急な体重の変化がある人、食事や体重のことで不安が強い人は、医療機関などに相談してください",
+   "hud": {
+    "page": 1,
+    "memo": 3,
+    "of": 3,
+    "day": 1
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "では、まさるくんは、何から始めるか。いきなり、食事を減らすことでは、ありません。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "急に食事を減らす方法は、続けにくいことが、よくあります。まず、ふだん、いつ、何を、どんなふうに食べているかを、ふり返ります。",
+     "telop": "急な食事制限は、続けにくい",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "この取扱説明書では、続けられそうなことを、1ページずつ、足していきます。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……ふり返る、なら、できる気がする。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "その手のお餅は、ふり返ってる？",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……前を、向いてる。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "1月のリビング。こたつの上に、まさるの手書きの「ふり返りノート」が開かれている。日付の欄に、食べたもののイラストと、時計のイラストが描かれている。まさるがペンを持って首をかしげている",
+   "id": "S7",
+   "hud": {
+    "page": 1,
+    "memo": 3,
+    "of": 3,
+    "day": 3
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "telop": "Day3",
+     "telop_style": "label",
+     "pause": 0.7,
+     "se": "pi"
+    },
+    {
+     "who": "narrator",
+     "text": "Day3。観察対象、ふり返りノートを、つけはじめる。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……おやつの時間、1日に、5回ある。",
+     "telop": "おやつの時間　1日5回",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "おやつの時間が、ほぼ、時計だね。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Day6。観察対象、気づく。お菓子を食べるのは、だいたい、テレビの前。",
+     "telop": "お菓子は、だいたいテレビの前",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Day9。観察対象、もうひとつ、気づく。大きい袋のときほど、止まらない。",
+     "telop": "大きい袋ほど、止まらない",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……袋が、大きいと、ぼくも、大きくなる。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "うまいこと、言わなくていいよ。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru"
+   ],
+   "image": "ゲームのステータス画面のようなボード。左に「Day1のまさる」（こたつで体重計から目をそらしている）、右に「Day10のまさる」（ふり返りノートを持っている）",
+   "id": "S8",
+   "chapter": "観察結果",
+   "hud": {
+    "page": 1,
+    "memo": 3,
+    "of": 3,
+    "day": 3
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "観察、最初の10日間。体重より、大事な発見が、ふたつありました。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "テレビの前と、大きい袋。",
+     "telop": "お菓子は、だいたいテレビの前",
+     "se": "pon",
+     "shot": {
+      "zoom": 1.25,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "次のページで、ひとつずつ、見ていきます。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "card": {
+    "kind": "point",
+    "title": "まさるの体重編 ステータス（Day1〜10）\nふり返りノート　10日中8日つけた\n気づいたこと①　お菓子は、だいたいテレビの前\n気づいたこと②　大きい袋ほど、止まらない\n体重計　お正月休み、終了",
+    "sub": "※物語上の記録です"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 3.5,
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.1　年末年始の体重",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "年末年始の増え方は、\n平均では小さい",
+      "open": true
+     },
+     {
+      "text": "平均では春になっても\n戻っていなかった",
+      "open": true
+     },
+     {
+      "text": "数字より、\nまず生活をふり返る",
+      "open": true
+     }
+    ]
+   },
+   "chapter": "本日のメモ・次回予告",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "本日のメモ。年末年始の体重は、平均では小さく増えて、戻りにくいこともある。まずは、数字より、生活をふり返る。"
+    }
+   ]
+  },
+  {
+   "manual": {
+    "mode": "memo",
+    "title": "p.1　年末年始の体重",
+    "sub": "今日のメモ　3つ",
+    "current": 0,
+    "memos": [
+     {
+      "text": "年末年始の増え方は、\n平均では小さい",
+      "open": true
+     },
+     {
+      "text": "平均では春になっても\n戻っていなかった",
+      "open": true
+     },
+     {
+      "text": "数字より、\nまず生活をふり返る",
+      "open": true
+     }
+    ],
+    "stamp": "完成"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 1.3,
+     "sub": "",
+     "se": "stamp"
+    }
+   ]
+  },
+  {
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "image": "夜10時のリビング。ソファのまさるが、パーティーサイズのポテトチップスの袋を両手で抱えている。カイヌシさんが、小皿を差し出している",
+   "id": "S9",
+   "hud": {
+    "page": 1,
+    "memo": 3,
+    "of": 3,
+    "day": 3
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "次回、Day11。観察対象、パーティーサイズの袋を、ひとりで開ける。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……ひとりで、パーティー。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "それ、睡眠編の最終回でも、聞いた。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "次回、大袋のお菓子が、気づくと空になる理由を、見ていきます。",
+     "shot": {
+      "zoom": 1.12,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  }
+ ]
+}
