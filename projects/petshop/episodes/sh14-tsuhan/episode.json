@@ -1,0 +1,123 @@
+{
+ "v": 3,
+ "format": "short",
+ "title": "夜ふかしはダイエットになる？",
+ "headline": "夜ふかしは\nダイエット？",
+ "speed": 1.05,
+ "bgm": "yuru",
+ "bgm_volume": 0.14,
+ "prev_run": 52109819936,
+ "endcard": {
+  "title": "本編：寝不足の夜、つい食べたくなるのはなぜ？睡眠と食欲の関係",
+  "sub": "続きは本編で"
+ },
+ "scenes": [
+  {
+   "id": "A",
+   "image": "夜中にカップめんをすするまさる",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s2e04/build/s01_raw.png",
+   "lines": [
+    {
+     "who": "masaru",
+     "text": "……起きてると、カロリーを使う。つまり、夜ふかしは、ダイエット。",
+     "telop": "夜ふかしは、ダイエット？",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "その手に持ってるのは、なに。",
+     "shot": {
+      "zoom": 1.1,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……燃料。",
+     "shot": {
+      "zoom": 1.1,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "image": "天びんのイメージ図",
+   "chars": [],
+   "prev": "petshop/episodes/s2e04/build/s05_raw.png",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "眠れる時間を5時間にした実験。使ったエネルギーは約5％増えた。でも、夕食のあとに、それ以上食べていた。",
+     "telop": "使ったエネルギー　約5％増　でも、それ以上に食べた",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "夜ふかしは、ダイエットに、なりません。",
+     "telop": "夜ふかしは、ダイエットではない",
+     "telop_style": "label",
+     "shot": {
+      "zoom": 1.1,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "image": "深夜の通販番組を見る店長",
+   "chars": [
+    "mofu"
+   ],
+   "prev": "petshop/episodes/s2e04/build/s09_raw.png",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "その夜。店長も、起きていた。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "in"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "……この、何でも切れる包丁が、気になって。",
+     "telop": "店長、深夜の通販番組",
+     "shot": {
+      "zoom": 1.1,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "endcard": true,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 2.2,
+     "sub": ""
+    }
+   ]
+  }
+ ]
+}
