@@ -1,0 +1,111 @@
+{
+ "v": 3,
+ "format": "short",
+ "title": "元日の朝、まず何をする？",
+ "headline": "元日の朝、\nまず何をする？",
+ "speed": 1.05,
+ "bgm": "yuru",
+ "bgm_volume": 0.14,
+ "prev_run": 50509060368,
+ "endcard": {
+  "title": "本編：大晦日に夜ふかししたら、元日はどう過ごす？",
+  "sub": "続きは本編で"
+ },
+ "scenes": [
+  {
+   "image": "スーツのまま布団に倒れているまさる",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e10/build/s01_raw.png",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "元日の朝。観察対象、年越しの夜ふかしで、布団に、沈む。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……今年は、夕方から、始める。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "image": "自分でカーテンを開けるまさる",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e10/build/s07_raw.png",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "まず、カーテン。朝の光で、体内時計がリセットされて、夜に眠くなりやすくなります。",
+     "telop": "起きたら、まずカーテン",
+     "telop_style": "label",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "睡眠をけずってまで、早起きしなくていい。お昼までに起きて、光を浴びる。",
+     "telop": "お昼までに起きて、光",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "image": "夜11時の寝室で布団に入るまさる",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e10/build/s10_raw.png",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "その夜。観察対象、いつもの時間に、布団へ。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……1年の計は、カーテンに、あり。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "endcard": true,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 2.2,
+     "sub": ""
+    }
+   ]
+  }
+ ]
+}
