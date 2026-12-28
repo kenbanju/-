@@ -1,0 +1,381 @@
+{
+ "v": 3,
+ "format": "long",
+ "title": "睡眠の○×クイズ 年末スペシャル（前編）眠れない夜・いびき・寝酒・お風呂",
+ "speed": 1,
+ "bgm": "yuru",
+ "bgm_volume": 0.16,
+ "prev_run": 50503221261,
+ "endcard": {
+  "title": "後編：明日20時",
+  "sub": "チャンネル登録"
+ },
+ "scenes": [
+  {
+   "image": "クイズ番組のセットになった店内",
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "prev": "petshop/episodes/s1e09/build/s01_raw.png",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "年末スペシャル。睡眠の、まるばつクイズです。睡眠編で、まさるくんが学んだことを、おさらいします。",
+     "telop": "年末スペシャル　睡眠の○×クイズ（前編）",
+     "telop_style": "label",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "ここは、人間を観察するお店。",
+     "telop": "人間を観察するお店（フィクション）",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "解答者は、睡眠編を100日がんばった、まさるです！",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……全問正解、したら、寝正月。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "寝正月の条件は、あとで決めます。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ],
+   "chapter": "オープニング"
+  },
+  {
+   "image": "布団の中で眉間にしわを寄せるまさる",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e09/build/s05_raw.png",
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "第1問。眠れない夜は、布団の中で、じっとがまんするのがいい。まるか、ばつか。",
+     "telop": "Q1　眠れない夜は、布団でじっとがまん？",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……まる。がまんは、美徳。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ],
+   "chapter": "Q1 眠れない夜"
+  },
+  {
+   "image": "布団を出てソファで過ごす図解",
+   "chars": [],
+   "prev": "petshop/episodes/s1e09/build/s06_raw.png",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "ばつ。眠くないのに、無理に眠ろうとすると、かえって目がさえてしまいます。",
+     "telop": "A1　×　無理に眠ろうとすると、目がさえる",
+     "telop_style": "num",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "寝つけないときは、いちど布団を出て、静かで暗めの場所で過ごし、眠くなってから戻る。国の睡眠ガイドにも、そう書いてあります。",
+     "telop": "眠くなってから布団へ（睡眠ガイド2023）",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ],
+   "note": "※わかりやすくしたイメージ図です"
+  },
+  {
+   "image": "リビングで写真集をめくるまさる",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e09/build/s07_raw.png",
+   "lines": [
+    {
+     "who": "masaru",
+     "text": "……ぼくは、ネコの写真集で、眠くなった。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "スマホじゃなくて、紙の本ね。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "image": "いびきの記事を見せるカイヌシさん",
+   "chars": [
+    "kainushi",
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e09/build/s09_raw.png",
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "第2問。大きないびきは、ぐっすり眠れている証拠。まるか、ばつか。",
+     "telop": "Q2　大きないびきは、ぐっすりの証拠？",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……ネットに、そう、書いてあった。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ],
+   "chapter": "Q2 いびき"
+  },
+  {
+   "image": "のどの空気の通り道が細くなる図解",
+   "chars": [],
+   "prev": "petshop/episodes/s1e09/build/s10_raw.png",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "ばつ。大きないびきは、眠っているあいだに、のどの空気の通り道が狭くなっているサインのことがあります。",
+     "telop": "A2　×　のどの通り道が狭くなっているサインのことも",
+     "telop_style": "num",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "とくに注意したいのが、睡眠時無呼吸。太っていなくても起こることがあります。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ],
+   "note": "※わかりやすくしたイメージ図です"
+  },
+  {
+   "image": "こんなときは医療機関へ、のカード",
+   "chars": [],
+   "prev": "petshop/episodes/s1e09/build/s11_raw.png",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "大きないびきや、呼吸が止まっていると言われたとき、昼間の強い眠気が続くときは、医療機関に相談してください。",
+     "telop": "いびき・呼吸が止まる・強い眠気　→　医療機関へ",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "image": "〇の札を上げるまさる",
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "prev": "petshop/episodes/s1e09/build/s04_raw.png",
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "第3問。寝る前のお酒、寝酒を飲むと、朝までぐっすり眠れる。まるか、ばつか。",
+     "telop": "Q3　寝酒で、朝までぐっすり？",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……まる。年末は、とくに、まる。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ],
+   "chapter": "Q3 寝酒"
+  },
+  {
+   "card": {
+    "kind": "point",
+    "title": "寝酒で寝つきは早くなることも\nでも、夜の後半の眠りが浅くなる\n量が増えるほど、夜中に目が覚めやすい",
+    "sub": "A3　×（健康づくりのための睡眠ガイド2023）"
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "ばつ。お酒で、寝つきが早くなることはあります。でも、夜の後半の眠りが、浅くなります。飲む量が増えるほど、夜中に目が覚めやすくなります。",
+     "telop": "A3　×　後半の眠りが浅くなる",
+     "telop_style": "num",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "寝酒が習慣になると、量も増えやすい。睡眠の質のためには、寝る前のお酒は、ひかえめに。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "image": "最後の問題のカードを読むカイヌシさん",
+   "chars": [
+    "kainushi",
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e09/build/s14_raw.png",
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "前編、最後の問題。お風呂は、寝る直前に入るのが、いちばん寝つきやすい。まるか、ばつか。",
+     "telop": "Q4　お風呂は寝る直前がいちばん？",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……ばつ。第8話で、やった。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ],
+   "chapter": "Q4 お風呂"
+  },
+  {
+   "card": {
+    "kind": "point",
+    "title": "寝る1〜2時間前の入浴で\n寝つきやすくなったという報告\n熱すぎるお湯は、寝つきを遅らせることも",
+    "sub": "A4　×（健康づくりのための睡眠ガイド2023）"
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "正解。寝る1〜2時間前にお風呂に入ると、寝つきやすくなった、という報告があります。熱すぎるお湯は、かえって寝つきを遅らせることがあります。",
+     "telop": "A4　×　寝る1〜2時間前",
+     "telop_style": "num",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "まさる、前編、4問中3問正解！",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……寝正月まで、あと、少し。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "後編は、明日です。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "endcard": true,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 3.0,
+     "sub": ""
+    }
+   ]
+  }
+ ]
+}
