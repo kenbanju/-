@@ -1,0 +1,112 @@
+{
+ "v": 3,
+ "format": "short",
+ "title": "本には終わりがある。スマホには、ない。",
+ "headline": "年末年始の\n「あと1本」",
+ "speed": 1.05,
+ "bgm": "yuru",
+ "bgm_volume": 0.14,
+ "prev_run": 50503092213,
+ "endcard": {
+  "title": "本編：寝る前のスマホがやめられない人へ",
+  "sub": "続きは本編で"
+ },
+ "scenes": [
+  {
+   "image": "布団の中でスマホを見るまさる",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e06/build/s01_raw.png",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "年末年始。観察対象、動画の「あと1本」が、止まらない。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……あと、1本、だけ。",
+     "telop": "あと1本だけ",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "image": "本には終わりがありスマホは続く図解",
+   "chars": [],
+   "prev": "petshop/episodes/s1e06/build/s08_raw.png",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "本には、最後のページがあります。でも、動画やSNSには、終わりがありません。",
+     "telop": "本には終わりがある。スマホには、ない",
+     "telop_style": "label",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "止まる場所は、自分で作るしかない。いちばん簡単なのは、スマホを寝室の外へ。",
+     "telop": "スマホは寝室の外へ",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ],
+   "note": "※わかりやすくしたイメージ図です"
+  },
+  {
+   "image": "ネコの写真集をこっそり読む店長",
+   "chars": [
+    "mofu",
+    "kainushi"
+   ],
+   "prev": "petshop/episodes/s1e06/build/s23_raw.png",
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "店長は、何を読んでるんですか。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "……紙の、ネコの写真集です。最後のページで、ちゃんと終わります。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "endcard": true,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 2.2,
+     "sub": ""
+    }
+   ]
+  }
+ ]
+}
