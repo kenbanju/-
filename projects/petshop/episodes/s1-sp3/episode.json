@@ -1,0 +1,386 @@
+{
+ "v": 3,
+ "format": "long",
+ "title": "大晦日に夜ふかししたら、元日はどう過ごす？生活リズムの戻し方",
+ "speed": 1,
+ "bgm": "yuru",
+ "bgm_volume": 0.16,
+ "prev_run": 50509060368,
+ "endcard": {
+  "title": "1月1日：体重編スタート",
+  "sub": "チャンネル登録"
+ },
+ "scenes": [
+  {
+   "image": "夜の繁華街で年越しの看板を見上げるまさる",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e10/build/s03_raw.png",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "大晦日に夜ふかしをしたら、元日は、昼まで寝て取り返すより、いつもに近い時間に起きて、光を浴びるほうが、立て直しやすくなります。",
+     "telop": "夜ふかしの翌日：昼まで寝るより、いつもに近い時間に起きて光",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "ここは、人間を観察するお店。",
+     "telop": "人間を観察するお店（フィクション）",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "今日は、大晦日。観察対象、年越しの予定を、発表する。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……朝まで、起きてる。そして、元日は、夕方まで、寝る。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "1年の計が、夕方から始まっちゃうよ。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ],
+   "chapter": "今日の結論"
+  },
+  {
+   "image": "睡眠日誌の束を抱えてぼうぜんとするカイヌシさん",
+   "chars": [
+    "kainushi"
+   ],
+   "prev": "petshop/episodes/s1e10/build/s04_raw.png",
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "店長、まさるが、年越しで、100日の成果を、ぜんぶ使いきろうとしてます！",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "1晩の夜ふかしで、ぜんぶは、なくなりません。大事なのは、次の日です。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ],
+   "chapter": "夕方まで寝ると、どうなる？"
+  },
+  {
+   "image": "取扱説明書のページがカードのように並ぶボード",
+   "chars": [],
+   "prev": "petshop/episodes/s1e10/build/s06_raw.png",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "夕方まで寝ると、体内時計が大きくずれて、元日の夜に、眠れなくなりやすい。そうすると、2日の朝も、つらくなります。",
+     "telop": "夕方まで寝る → 元日の夜に眠れない → 2日の朝もつらい",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "睡眠編の第5話で見た、体の時差ボケです。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ],
+   "note": "※わかりやすくしたイメージ図です"
+  },
+  {
+   "image": "自分でカーテンを開けるまさる",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e10/build/s07_raw.png",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "おすすめは、3つ。ひとつ目。睡眠をけずってまで早起きしなくていいので、お昼までには起きて、カーテンを開ける。",
+     "telop": "①お昼までには起きて、カーテン",
+     "telop_style": "label",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……初日の出は。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "見られたら、ラッキーです。光は、昼前でも、ちゃんと届きます。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ],
+   "chapter": "元日の過ごし方 3つ"
+  },
+  {
+   "image": "ソファでタイマーをセットするまさる",
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "prev": "petshop/episodes/s1e10/build/s09_raw.png",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "ふたつ目。眠いなら、午後の早い時間に、短く昼寝。夕方の長い昼寝は、夜の眠気を、使ってしまいます。",
+     "telop": "②眠いなら、午後の早い時間に短く",
+     "telop_style": "label",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "目覚ましは、手の届かないところ、ね。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……第2話。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "image": "夜11時の寝室で布団に入るまさる",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e10/build/s10_raw.png",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "みっつ目。元日の夜は、いつもの時間に、布団へ。スマホは、廊下で充電。",
+     "telop": "③夜は、いつもの時間に布団へ",
+     "telop_style": "label",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "つまり、元日の夜に、もう、ふだんに戻る。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……お正月、1日で、終わる。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "お正月は、終わらないよ。体内時計だけ、戻すの。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "image": "スーツのまま布団に倒れているまさる",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e10/build/s01_raw.png",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "それと、年末年始は、お酒の席も増えます。寝る前のお酒は、夜の後半の眠りを浅くします。",
+     "telop": "寝る前のお酒は、後半の眠りを浅くする",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "飲みすぎた日や、強い眠気がある日は、車の運転を、しないでください。",
+     "telop": "眠気がある日は、運転しない",
+     "telop_style": "label",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ],
+   "chapter": "お酒の日の注意"
+  },
+  {
+   "image": "店長に目覚まし時計をプレゼントするまさる",
+   "chars": [
+    "masaru",
+    "mofu"
+   ],
+   "prev": "petshop/episodes/s1e10/build/s19_raw.png",
+   "lines": [
+    {
+     "who": "masaru",
+     "text": "……店長、来年の、目標。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "聞きましょう。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……くずれても、次の日に、戻る。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "睡眠編の、最終回と、同じです。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……2年目も、同じで、いい。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "観察対象、来年も、ぶれない。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ],
+   "chapter": "来年の目標"
+  },
+  {
+   "image": "目覚まし時計が鳴る横で眠る店長",
+   "chars": [
+    "mofu"
+   ],
+   "prev": "petshop/episodes/s1e10/build/s20_raw.png",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "よいお年を。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "……店長は、たぶん、元日の夕方に、起きる。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "endcard": true,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 3.0,
+     "sub": ""
+    }
+   ]
+  }
+ ]
+}
