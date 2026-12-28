@@ -1,0 +1,111 @@
+{
+ "v": 3,
+ "format": "short",
+ "title": "冬のお風呂上がり、寒くて湯船に戻る人間",
+ "headline": "冬のお風呂上がり\n寒すぎる",
+ "speed": 1.05,
+ "bgm": "yuru",
+ "bgm_volume": 0.14,
+ "prev_run": 50503195350,
+ "endcard": {
+  "title": "本編：寝つきが悪い人へ。お風呂は寝る何時間前がいい？",
+  "sub": "続きは本編で"
+ },
+ "scenes": [
+  {
+   "image": "脱衣所で寒さに固まるまさる",
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "prev": "petshop/episodes/s1e08/build/s14_raw.png",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "冬の夜10時半。観察対象、お風呂を出た瞬間、固まる。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……寒い。湯船に、帰る。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "それ、永遠に出られないやつ！",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "image": "冬の暗い寝室の図解",
+   "chars": [],
+   "prev": "petshop/episodes/s1e08/build/s10_raw.png",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "冬は、布団の中が暖かければ、寝室が少し寒くても、眠りへの影響は、はっきりしていません。",
+     "telop": "布団の中が暖かければOK",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "ただ、夜の寒さは血圧を上げます。脱衣所や寝室は、寒くなりすぎないように。",
+     "telop": "寒すぎる部屋は、血圧が上がる",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ],
+   "note": "※わかりやすくしたイメージ図です"
+  },
+  {
+   "image": "あくびをしながら布団に入るまさる",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e08/build/s15_raw.png",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "脱衣所に、小さなヒーター。観察対象、無事、布団へ。",
+     "telop": "無事、布団へ",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "endcard": true,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 2.2,
+     "sub": ""
+    }
+   ]
+  }
+ ]
+}
