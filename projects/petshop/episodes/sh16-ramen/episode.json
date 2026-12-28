@@ -1,0 +1,102 @@
+{
+ "v": 3,
+ "format": "short",
+ "title": "忘年会の帰りのラーメン、体内時計に影響する？",
+ "headline": "忘年会の帰り、\nラーメン？",
+ "speed": 1.05,
+ "bgm": "yuru",
+ "bgm_volume": 0.14,
+ "prev_run": 50503129312,
+ "endcard": {
+  "title": "本編：寝酒で夜中に目が覚める？お酒と睡眠の関係",
+  "sub": "続きは本編で"
+ },
+ "scenes": [
+  {
+   "image": "ラーメンが時計の針を引っぱる図解",
+   "chars": [],
+   "prev": "petshop/episodes/s1e07/build/s10_raw.png",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "忘年会の帰り、夜11時のラーメン。",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "寝る前の夜食は、体内時計を、後ろにずらすことがあります。朝ごはんを抜いたときと、同じように。",
+     "telop": "寝る前の夜食は、体内時計を後ろにずらす",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ],
+   "note": "※わかりやすくしたイメージ図です"
+  },
+  {
+   "image": "会社の休憩室でおにぎりを食べるまさる",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e07/build/s13_raw.png",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "帰りが遅くなる日は、夕方に、おにぎりなどの主食を先に食べておく。家では、軽いおかずだけ。",
+     "telop": "遅くなる日は、主食を夕方に先に",
+     "telop_style": "label",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……夕方の、おにぎり作戦。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "image": "ぐっすり眠るまさる",
+   "chars": [
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e07/build/s15_raw.png",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "その夜、観察対象、夜中に、起きず。",
+     "telop": "夜中に起きず",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "endcard": true,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 2.2,
+     "sub": ""
+    }
+   ]
+  }
+ ]
+}
