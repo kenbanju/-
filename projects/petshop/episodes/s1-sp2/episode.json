@@ -1,0 +1,378 @@
+{
+ "v": 3,
+ "format": "long",
+ "title": "睡眠の○×クイズ 年末スペシャル（後編）スマホ・寝だめ・朝の光・6時間睡眠",
+ "speed": 1,
+ "bgm": "yuru",
+ "bgm_volume": 0.16,
+ "prev_run": 50503221261,
+ "endcard": {
+  "title": "次回：大晦日の夜ふかし、元日はどう過ごす？",
+  "sub": "チャンネル登録"
+ },
+ "scenes": [
+  {
+   "image": "クイズ番組のセットになった店内",
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "prev": "petshop/episodes/s1e09/build/s01_raw.png",
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "睡眠の、まるばつクイズ。年末スペシャル、後編です。",
+     "telop": "年末スペシャル　睡眠の○×クイズ（後編）",
+     "telop_style": "label",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "ここは、人間を観察するお店。",
+     "telop": "人間を観察するお店（フィクション）",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "前編は、4問中3問、正解でした！",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……全問正解で、寝正月。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ],
+   "chapter": "オープニング"
+  },
+  {
+   "image": "〇の札を上げるまさる",
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "prev": "petshop/episodes/s1e09/build/s04_raw.png",
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "第5問。寝る前のスマホは、画面を暗くすれば、大丈夫。まるか、ばつか。",
+     "telop": "Q5　スマホは画面を暗くすれば大丈夫？",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……まる。いちばん、暗くした。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ],
+   "chapter": "Q5 寝る前のスマホ"
+  },
+  {
+   "card": {
+    "kind": "point",
+    "title": "夜の光は、眠りの準備をおくらせる\n動画やSNSは「あと1本」に終わりがない\nスマホは、寝室の外へ",
+    "sub": "A5　×（睡眠ガイド2023・Chang 2015 ほか）"
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "ばつ。夜の明るい光は、眠りの準備をおくらせます。でも、問題は光だけではありません。",
+     "telop": "A5　×　光だけじゃない",
+     "telop_style": "num",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "動画やSNSは、「あと1本」に、終わりがない。いちばん効くのは、スマホを寝室に持ちこまないことです。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "image": "最後の問題のカードを読むカイヌシさん",
+   "chars": [
+    "kainushi",
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e09/build/s14_raw.png",
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "第6問。休みの日に、昼まで寝れば、平日の寝不足は、取り返せる。まるか、ばつか。",
+     "telop": "Q6　休日に昼まで寝れば取り返せる？",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……まる。お正月は、そのために、ある。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ],
+   "chapter": "Q6 休日の寝だめ"
+  },
+  {
+   "card": {
+    "kind": "point",
+    "title": "休日に起きる時刻が大きく遅れると\n体内時計がずれて、時差ボケのような状態に\n寝不足をためないことが大事",
+    "sub": "A6　×（健康づくりのための睡眠ガイド2023）"
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "ばつ。休みの日に起きる時刻が、大きく遅れると、体内時計がずれて、時差ボケのような状態になります。月曜の朝がつらいのは、そのせいかもしれません。",
+     "telop": "A6　×　体の時差ボケに",
+     "telop_style": "num",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "いつもより少し遅いくらいに起きて、カーテンを開ける。それより大事なのは、平日に寝不足をためないことです。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "image": "お客さんの会社員が相談に来ている",
+   "chars": [
+    "kyaku"
+   ],
+   "prev": "petshop/episodes/s1e09/build/s15_raw.png",
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "第7問。朝、光を浴びると、夜、眠くなりやすくなる。まるか、ばつか。",
+     "telop": "Q7　朝の光で、夜眠くなりやすい？",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……まる。毎朝、カーテン、開けてる。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ],
+   "chapter": "Q7 朝の光"
+  },
+  {
+   "card": {
+    "kind": "point",
+    "title": "朝の光で、体内時計がリセットされる\n夜に眠くなるタイミングが整う\n起きたら、まずカーテン",
+    "sub": "A7　○（健康づくりのための睡眠ガイド2023）"
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "まる。朝の光で、体内時計がリセットされて、夜に眠くなるタイミングが、整いやすくなります。",
+     "telop": "A7　○",
+     "telop_style": "num",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "kainushi",
+     "text": "まさる、2問連続、ばつを、まるって言ってたのに！",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……最後に、本気を、出した。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "image": "最後の問題のカードを読むカイヌシさん",
+   "chars": [
+    "kainushi",
+    "masaru"
+   ],
+   "prev": "petshop/episodes/s1e09/build/s14_raw.png",
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "最終問題。6時間しか寝ていなくても、本人が平気なら、睡眠は足りている。まるか、ばつか。",
+     "telop": "Q8　本人が平気なら、6時間でも足りている？",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……ばつ。第1話の、いちばん最初の問題。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ],
+   "chapter": "Q8 平気は足りている？"
+  },
+  {
+   "card": {
+    "kind": "point",
+    "title": "寝床にいられる時間を6時間にした実験\n注意力は下がり続けたのに\n本人の眠気の感じ方は、あまり変わらなかった",
+    "sub": "A8　×（Van Dongen ほか 2003）"
+   },
+   "lines": [
+    {
+     "who": "mofu",
+     "text": "正解。寝床にいられる時間を6時間にした2週間の実験では、注意力は下がり続けたのに、本人の眠気の感じ方は、あまり変わりませんでした。",
+     "telop": "A8　×　平気は、足りている証拠ではない",
+     "telop_style": "num",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "平気だと感じることは、睡眠が足りている証拠には、なりません。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ]
+  },
+  {
+   "image": "クイズ番組のセットになった店内",
+   "chars": [
+    "masaru",
+    "kainushi"
+   ],
+   "prev": "petshop/episodes/s1e09/build/s01_raw.png",
+   "lines": [
+    {
+     "who": "kainushi",
+     "text": "結果発表！　8問中、6問正解！",
+     "shot": {
+      "zoom": 1.0,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……寝正月は。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "mofu",
+     "text": "いつもの時間に寝て、いつもの時間に起きる。それが、いちばんの寝正月です。",
+     "telop": "いつもの時間に寝て、いつもの時間に起きる",
+     "telop_style": "label",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "masaru",
+     "text": "……それ、ふつうの、日。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "明日は、大晦日。",
+     "shot": {
+      "zoom": 1.08,
+      "focus": "center",
+      "move": "none"
+     }
+    }
+   ],
+   "chapter": "結果発表"
+  },
+  {
+   "endcard": true,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "",
+     "pause": 3.0,
+     "sub": ""
+    }
+   ]
+  }
+ ]
+}
